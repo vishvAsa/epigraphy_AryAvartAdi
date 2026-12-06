@@ -1,0 +1,17 @@
++++
+title = "Hērun1Je perpetual-lamp endowment inscription (No. 133)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.unlocated.south-kanara.herun1je-perpetual-lamp-endowment-inscription-no-133`](https://indike.org/pramana/inp.epigraphy.unlocated.south-kanara.herun1je-perpetual-lamp-endowment-inscription-no-133) · **Language:** `kn` · **Date:** 1455
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ श्री नमस्तुंग शिरस्तुंबि चंद्रचाम[र*] चारवे । त्रयि- ⟨२⟩ लोक्य नगरारंभ मूलस्तंभाय शंभवे ॥ स्वस्ति ⟨३⟩ श्री जयाभ्युदय शकवरुष १३७७ नॆय युवसंव[त्सर] ⟨४⟩ कार्त्तिक शुद्ध १ आदिवारदलु श्रीमंन्महाराजाधिराज राज[परमे] ⟨५⟩ श्वर श्रीवीरप्रताप हिंदुरायसुरत्राण श्रीमतु य • • • • • ⟨६⟩ ल्लिकार्जुनमहारायरु विजयनगरद स्तिरसिंहा • • • • • ⟨७⟩ लु सकल धर्मव प्रतिपालिसुतिद्दल्लि अवर आग्ना • • • • • ⟨८⟩ मप्प बारकू[र*] सिंहासनाधिपति पंडरसवॊडॆय निरूपदिं बार[कू] ⟨९⟩ र श्रीमहादेवर अम्रुतपडिगॆ नंदादी[वि*]गॆ कॊट्ट भूमिय विवर • • ⟨१०⟩ शवकल्कट्टन चतुस्सीमॆय विवर नारण मू[डॆ]य गडियिं प ⟨११⟩ डुव शिवमूडॆय गडियिं मूड कॊडमक्कॆय गडियिं बडग ⟨१२⟩ किंन्यरु कल्कट्टन गडियिं तॆंक वॊळगाद बीजवरि ४ मूर्डॆ ⟨१३⟩ • मूऱुहाळॆ वॊंदुमनॆ • • सह आरुवार मूलवागि • • ⟨१४⟩ सीमॆय[क्रु] • देवरिगॆ नडौदं हानॆ • • • ४ • मूडॆ अक्कि • ⟨१५⟩ सियहॊन्नु ४ अक्षरदलु अक्कि नाल्कुवरॆ मूडॆ हॊंनु नाल्कु ⟨१६⟩ आचंद्रार्क आ बाळिनल्लि नडौदु महादेवरिगॆ या[रु] • • ⟨१७⟩ • माडिदवरु यॆत्तु बळिय दुगक्क सॆट्टिति[य मक्कळु] ⟨१८⟩ बॊंमक कलुसॆ[टि*]ति सावंणसॆटि जक्कंण मूलि हॆग्गडॆ[य म] ⟨१९⟩ ंमगळु अळियंदिरु माडिद धर्ंम सूर्य्योपराग [पु]- ⟨२०⟩ ण्य कालदलि माडिद धर्ंमक्कॆ साक्षिगळु ब्रंह्मणरु • • • • • ⟨२१⟩ क्कलु हॆग्गडॆ मादाळितिय यिबरवॊप्प बाळिन कर्त[नवॊप्प] ⟨२२⟩ यिंतप्पुदक्कॆ बरह | पॆंमरसर बरह || बार • • • • • ⟨२३⟩ क्त मनोदत्त धारादत्तक अळुपिदवरु [तंदॆ] ⟨२४⟩ तायनु कपिलॆ[नु] वारणासि • • ⟨२५⟩ ंद पापक्कॆ होहरु | आ भूमि • • • • • ⟨२६⟩ ति मंगळ महा श्री श्री श्री
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ śrī namastuṁga śirastuṁbi caṁdracāma[ra*] cāravē [|*] trayi- ⟨2⟩ lōkya nagarāraṁbha mūlastaṁbhāya śaṁbhavē [||*] svasti ⟨3⟩ śrī jayābhyudaya śakavaruṣa 1377 neya yuvasaṁva[tsara] ⟨4⟩ kārttika śuddha 1 Ādivāradalu śrīmaṁnmahārājādhirāja rāja[paramē] ⟨5⟩ śvara śrīvīrapratāpa hiṁdurāyasuratrāṇa śrīmatu ya • • • • • ⟨6⟩ llikārjunamahārāyaru vijayanagarada stirasiṁhā • • • • • ⟨7⟩ lu sakala dharmava pratipālisutiddalli Avara Āgnā • • • • • ⟨8⟩ mappa bārakū[ra*] siṁhāsanādhipati paṁḍarasavoḍeya nirūpadiṁ bāra[kū] ⟨9⟩ ra śrīmahādēvara Amrutapaḍige naṁdādī[vi*]ge koṭṭa bhūmiya vivara • • ⟨10⟩ śavakalkaṭṭana catussīmeya vivara nāraṇa mū[ḍe]ya gaḍiyiṁ pa ⟨11⟩ ḍuva śivamūḍeya gaḍiyiṁ mūḍa koḍamakkeya gaḍiyiṁ baḍaga ⟨12⟩ kiṁnyaru kalkaṭṭana gaḍiyiṁ teṁka voḷagāda bījavari 4 mūrḍe ⟨13⟩ • mūṟuhāḷe voṁdumane • • saha Āruvāra mūlavāgi • • ⟨14⟩ sīmeya[kru] • dēvarige naḍaudaṁ hāne • • • 4 • mūḍe Akki • ⟨15⟩ siyahonnu 4 Akṣaradalu Akki nālkuvare mūḍe hoṁnu nālku ⟨16⟩ Ācaṁdrārka Ā bāḷinalli naḍaudu mahādēvarige yā[ru] • • ⟨17⟩ • māḍidavaru yettu baḷiya dugakka seṭṭiti[ya makkaḷu] ⟨18⟩ boṁmaka kaluse[ṭi*]ti sāvaṁṇaseṭi jakkaṁṇa mūli heggaḍe[ya ma] ⟨19⟩ ṁmagaḷu Aḷiyaṁdiru māḍida dharṁma sūryyōparāga [pu]- ⟨20⟩ ṇya kāladali māḍida dharṁmakke sākṣigaḷu braṁhmaṇaru • • • • • ⟨21⟩ kkalu heggaḍe mādāḷitiya yibaravoppa bāḷina karta[navoppa] ⟨22⟩ yiṁtappudakke baraha | peṁmarasara baraha || bāra • • • • • ⟨23⟩ kta manōdatta dhārādattaka Aḷupidavaru [taṁde] ⟨24⟩ tāyanu kapile[nu] vāraṇāsi • • ⟨25⟩ ṁda pāpakke hōharu | Ā bhūmi • • • • • ⟨26⟩ ti maṁgaḷa mahā śrī śrī śrī
+</details>

@@ -1,0 +1,17 @@
++++
+title = "Surāla donative (No. 197)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.unlocated.south-kanara.surala-donative-no-197`](https://indike.org/pramana/inp.epigraphy.unlocated.south-kanara.surala-donative-no-197) · **Language:** `kn` · **Date:** 1563
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ • • • • • • • • • • चंद्र चामर चारवे • • ⟨२⟩ [लोक्य] नगरारंभ मूलस्तंभाय शंभवे । स्वस्तिश्री जयाभ्युदय • • • ⟨३⟩ • • • • • १४८५ [संदु] वर्तमान रुधिरोद्गारि संवछरद कार्ति ⟨४⟩ • • • • • श्री मन्महामंडलेश्वर श्रीमत्सदाशिवराय महा- ⟨५⟩ [रायरु] राज्यवनाळुव कालदलि आ रायर आग्ञाधारकराद कॆळदिसदाशिव- ⟨६⟩ [राय] नायकरु सकळ राज्यवनु प्रतिपालिसुव समयदलि सकलगुणसंपंन- ⟨७⟩ रप्प [चॆ]नॆय अरस तॊळहरु सूराल महालिंगदेवरलि नडव सोणॆ • ⟨८⟩ • • • • • यदलि • ळॆयर बळियवर बाळगदॆ • • • यागि • • ⟨९⟩ • • • अक्किमुडि [४५] यगेणि बाळनु अ मूलगळ कॆय्यलि गो ⟨१०⟩ • • • • • • • • • • अ बाळिगॆ • • • • • सोणॆयरम • ⟨११⟩ • • • • • कवागि बिट्टबाळिन विवर मू | • • • यलि बालॆय • य ⟨१२⟩ • • • • • • • • • • गोलकनु अरमनॆ • [हरतकि]या ⟨१३⟩ • • • • • • • • • • णॆय • • रुसा • • • यिसुव गेणि अक्किमूडॆ ६ हा [१¢१] ⟨१४⟩ • • • • • • • • • • ⟨१५⟩ • • • • • अक्किमु[डॆ] १३ कॊळकॆ • • गदॆय • • • • • ⟨१६⟩ • • • • • यनमनॆ • • • गदॆ [हक्कलु] सह • • • • • मू • ९ ⟨१७⟩ बाळनु [सो]णि धर्मक्कॆ बिट्टॆवॆंदु बरसिद शासन १ ⟨१८⟩ मु[डॆ] १ कॆ • • यणकॆ • • • • • • • • • • ⟨१९⟩ म • सॆनबोवगॆ धारापूर्व्वकवागि कॊटु आ बाळिगॆ प्र ⟨२०⟩ ति बगॆयागि यि धर्मकॆ बिट्ट • • न विवर कॆळ • • • गॊड • ⟨२१⟩ वॊळगॆ कॊळकॆ गद्दॆगेणि अक्किमुडॆ ५ बळिगद्दॆ मु ४ उ- ⟨२२⟩ भयं मु ९ पुराणिकर [ब]गि [बा]ंकन गद्दॆगेणि मु ७ क- ⟨२३⟩ टिन गद्दॆय मु ४ बॆट्टु मु १ उभयं मु १२ आ ग्रा • ⟨२४⟩ • गदॆ मु ९ अंतु अकिमु ३० म यिबर छत्र • • • • • रु ⟨२५⟩ द्रपूजॆगॆ यि बाळनु बिटरु यॆंदु चॆमय्य ⟨२६⟩ अरस तॊळहरु बरसिद शासन
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ • • • • • • • • • • caṁdra cāmara cāravē • • ⟨2⟩ [lōkya] nagarāraṁbha mūlastaṁbhāya śaṁbhavē [|*] svastiśrī jayābhyudaya • • • ⟨3⟩ • • • • • 1485 [saṁdu] vartamāna rudhirōdgāri saṁvacharada kārti ⟨4⟩ • • • • • śrī manmahāmaṁḍalēśvara śrīmatsadāśivarāya mahā- ⟨5⟩ [rāyaru] rājyavanāḷuva kāladali Ā rāyara Āgñādhārakarāda keḷadisadāśiva- ⟨6⟩ [rāya] nāyakaru sakaḷa rājyavanu pratipālisuva samayadali sakalaguṇasaṁpaṁna- ⟨7⟩ rappa [ce]neya Arasa toḷaharu sūrāla mahāliṁgadēvarali naḍava sōṇe • ⟨8⟩ • • • • • yadali • ḷeyara baḷiyavara bāḷagade • • • yāgi • • ⟨9⟩ • • • Akkimuḍi [45] yagēṇi bāḷanu A mūlagaḷa keyyali gō ⟨10⟩ • • • • • • • • • • A bāḷige • • • • • sōṇeyarama • ⟨11⟩ • • • • • kavāgi biṭṭabāḷina vivara mū | • • • yali bāleya • ya ⟨12⟩ • • • • • • • • • • gōlakanu Aramane • [harataki]yā ⟨13⟩ • • • • • • • • • • ṇeya • • rusā • • • yisuva gēṇi Akkimūḍe 6 hā [1¢1] ⟨14⟩ • • • • • • • • • • ⟨15⟩ • • • • • Akkimu[ḍe] 13 koḷake • • gadeya • • • • • ⟨16⟩ • • • • • yanamane • • • gade [hakkalu] saha • • • • • mū • 9 ⟨17⟩ bāḷanu [sō]ṇi dharmakke biṭṭeveṁdu barasida śāsana 1 ⟨18⟩ mu[ḍe] 1 ke • • yaṇake • • • • • • • • • • ⟨19⟩ ma • senabōvage dhārāpūrvvakavāgi koṭu Ā bāḷige pra ⟨20⟩ ti bageyāgi yi dharmake biṭṭa • • na vivara keḷa • • • goḍa • ⟨21⟩ voḷage koḷake gaddegēṇi Akkimuḍe 5 baḷigadde mu 4 U- ⟨22⟩ bhayaṁ mu 9 purāṇikara [ba]gi [bā]ṁkana gaddegēṇi mu 7 ka- ⟨23⟩ ṭina gaddeya mu 4 beṭṭu mu 1 Ubhayaṁ mu 12 Ā grā • ⟨24⟩ • gade mu 9 Aṁtu Akimu 30 ma yibara chatra • • • • • ru ⟨25⟩ drapūjege yi bāḷanu biṭaru yeṁdu cemayya ⟨26⟩ Arasa toḷaharu barasida śāsana
+</details>
