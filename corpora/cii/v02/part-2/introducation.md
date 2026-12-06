@@ -1,0 +1,28 @@
++++
+title = "Introducation"
+unicode_script = "devanagari"
+tags = ["CII", "India"]
+region = "India"
+corpus = "CII"
+volume = "v02"
+source = "whatisindia"
++++
+
+\[
+
+**CORPUS INSCRIPTIONUM INDICARUM**  
+  
+VOL. II  
+PART II
+
+**BRĀHMĪ INSCRIPTIONS FROM BHĀRHUT**
+
+|                                        |
+|----------------------------------------|
+| [*Page 2 - \>\>*](introducation2.html) |
+
+|                                                |
+|------------------------------------------------|
+| **[*Home Page*](https://www.whatisindia.com)** |
+
+\]
