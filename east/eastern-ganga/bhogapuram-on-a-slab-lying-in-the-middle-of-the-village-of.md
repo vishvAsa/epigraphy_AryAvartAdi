@@ -4,6 +4,6 @@ unicode_script = "devanagari"
 +++
 
 - **Pramāṇa:** [`inp.epigraphy.east.eastern-ganga.bhogapuram-on-a-slab-lying-in-the-middle-of-the-village-of`](https://indike.org/pramana/inp.epigraphy.east.eastern-ganga.bhogapuram-on-a-slab-lying-in-the-middle-of-the-village-of) · **Language:** `te` · **Date:** 1283
-- **Published edition:** [No. 719 — Inscription No. 719](/epigraphy_corpora/sii/v10/no_719_inscription_no_719/)
+- **Published edition:** [No. 719 — Inscription No. 719](/epigraphy_dramiDAdi/corpora/sii/v10/no_719_inscription_no_719/)
 
-<div class="js_include" url="/epigraphy_corpora/sii/v10/no_719_inscription_no_719" newLevelForH1="2"></div>
+<div class="js_include" url="/epigraphy_dramiDAdi/corpora/sii/v10/no_719_inscription_no_719" newLevelForH1="2"></div>

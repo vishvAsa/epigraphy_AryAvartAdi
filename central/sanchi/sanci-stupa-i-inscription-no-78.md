@@ -4,6 +4,6 @@ unicode_script = "devanagari"
 +++
 
 - **Pramāṇa:** [`inp.epigraphy.central.sanchi.sanci-stupa-i-inscription-no-78`](https://indike.org/pramana/inp.epigraphy.central.sanchi.sanci-stupa-i-inscription-no-78) · **Language:** `pra`
-- **Published edition:** [No. 78 — Inscription No. 78](/epigraphy_corpora/ei/v02/no_078_inscription_no_78/)
+- **Published edition:** [No. 78 — Inscription No. 78](/epigraphy_AryAvartAdi/corpora/ei/v02/no_078_inscription_no_78/)
 
-<div class="js_include" url="/epigraphy_corpora/ei/v02/no_078_inscription_no_78" newLevelForH1="2"></div>
+<div class="js_include" url="/epigraphy_AryAvartAdi/corpora/ei/v02/no_078_inscription_no_78" newLevelForH1="2"></div>
