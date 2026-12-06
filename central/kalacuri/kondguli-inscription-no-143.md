@@ -1,0 +1,17 @@
++++
+title = "Koṇḍguḷi inscription (No. 143)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.central.kalacuri.kondguli-inscription-no-143`](https://indike.org/pramana/inp.epigraphy.central.kalacuri.kondguli-inscription-no-143) · **Language:** `kn` · **Date:** 1166
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ © स्वस्ति श्रीमतु भुवनाश्रय प्रि- ⟨२⟩ थ्वीवल्लभ महाराजाधिराज पर- ⟨३⟩ मेश्वर परमभट्टारक कळचुरिय कु- ⟨४⟩ ळतिळक स[क][ळ*]ळोकाभरण श्रीम- ⟨५⟩ द्भुजबऴचक्रवर्त्तियर विजयराज्यमु- ⟨६⟩ त्तरोत्तराभिव्ड़्[द्धि]प्रवर्द्धमानमाचंद्रा- ⟨७⟩ र्क्कतारंबरं सलुत्तमिरॆ [कंगार]द ⟨८⟩ नॆलॆवीडिनलु सुखसंकथाविनोददिं राज्यं ⟨९⟩ गॆ[य्यु]त्तमि[र्द्दु] भुजबळ चक्रव- ⟨१०⟩ र्त्तियर ११ नॆय ब्यय संवत्सरद ⟨११⟩ स्रावण सुद्ध चतुर्द्दसि ब्रहस्पतिवा- ⟨१२⟩ • • • • • • • • • • पर्ब्बदंदु श्रीमतु ⟨१३⟩ • • नमस्यदग्रहार कॊंडगुळिय ⟨१४⟩ • • • महाजनंगळिगॆ पादपू- ⟨१५⟩ • • • • • श्रीमतु कुमार मलुगि- ⟨१६⟩ • • • • • मनॆवॆर्ग्गडॆ महाप्रधान ⟨१७⟩ • • • • • • • • • • नायकर ⟨१८⟩ • • • • • • • • • • ⟨१९⟩ • • • • • • • • • • रु नखरंगळु ⟨२०⟩ • • गॆ मूलॆवत सट्टुग आ- ⟨२१⟩ ळ सॊट्टिगॆ यॆण्नॆ[य] कॊट्टरु ⟨२२⟩ इ धर्मवं आरसुगळुं महा- ⟨२३⟩ जनंगळुं महेश्वररु तळद ब- ⟨२४⟩ ळंजिगरुं नखरंगळुं शासनमा- ⟨२५⟩ र्ग्गदलु नडॆसलवरिगॆ पुण्यद फ- ⟨२६⟩ ळवावुदॆ[ं]दडॆ प्रिथिविय मेग- ⟨२७⟩ ण श्रीग[ंगॆ*]गॆ मॊदलागि दिव्य तीर्त्थग- ⟨२८⟩ ळलु दिव्यक्षेत्रंगळलु दिव्य दे- ⟨२९⟩ वतास्थानंगळलॆल्ल नित्यानीक सह- १ ⟨३०⟩ स्रलिंगवं प्रतिष्ठॆयं माडि ब्रा- ⟨३१⟩ ह्मणरिगॆ भूमिदान सुवर्ण्नदानवं ⟨३२⟩ कॊट्ट फल इ धर्म्मवं किडिसिद पापि- ⟨३३⟩ गळु घोरवप्प नरकंगळलु बीळ्वरू © © ⟨३४⟩ सामान्योयं धर्म्मसेतु न्रिपाणा[ं*] ⟨३५⟩ काले काले पालनीयो भवद्भिः सर्व्वानेतान् ⟨३६⟩ भाविनः पार्त्थिवेंद्रा[न्*] भूयो भूयो या- ⟨३७⟩ चते रामभद्र स्वदत्तं परदत्तं वा यो ⟨३८⟩ हरेतु वसुंधरां षष्ठिर्व्वर्षसह- ⟨३९⟩ स्राणि विष्टायां जायते क्रिमि ||
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ © svasti śrīmatu bhuvanāśraya pri- ⟨2⟩ thvīvallabha mahārājādhirāja para- ⟨3⟩ mēśvara paramabhaṭṭāraka kaḷacuriya ku- ⟨4⟩ ḷatiḷaka sa[ka][ḷa*]ḷōkābharaṇa śrīma- ⟨5⟩ dbhujabaḻacakravarttiyara vijayarājyamu- ⟨6⟩ ttarōttarābhivṛ[ddhi]pravarddhamānamācaṁdrā- ⟨7⟩ rkkatāraṁbaraṁ saluttamire [kaṁgāra]da ⟨8⟩ nelevīḍinalu sukhasaṁkathāvinōdadiṁ rājyaṁ ⟨9⟩ ge[yyu]ttami[rddu] bhujabaḷa cakrava- ⟨10⟩ rttiyara 11 neya byaya saṁvatsarada ⟨11⟩ srāvaṇa suddha caturddasi brahaspativā- ⟨12⟩ • • • • • • • • • • parbbadaṁdu śrīmatu ⟨13⟩ • • namasyadagrahāra koṁḍaguḷiya ⟨14⟩ • • • mahājanaṁgaḷige pādapū- ⟨15⟩ • • • • • śrīmatu kumāra malugi- ⟨16⟩ • • • • • maneverggaḍe mahāpradhāna ⟨17⟩ • • • • • • • • • • nāyakara ⟨18⟩ • • • • • • • • • • ⟨19⟩ • • • • • • • • • • ru nakharaṁgaḷu ⟨20⟩ • • ge mūlevata saṭṭuga Ā- ⟨21⟩ ḷa soṭṭige yeṇne[ya] koṭṭaru ⟨22⟩ I dharmavaṁ Ārasugaḷuṁ mahā- ⟨23⟩ janaṁgaḷuṁ mahēśvararu taḷada ba- ⟨24⟩ ḷaṁjigaruṁ nakharaṁgaḷuṁ śāsanamā- ⟨25⟩ rggadalu naḍesalavarige puṇyada pha- ⟨26⟩ ḷavāvude[ṁ]daḍe prithiviya mēga- ⟨27⟩ ṇa śrīga[ṁge*]ge modalāgi divya tīrtthaga- ⟨28⟩ ḷalu divyakṣētraṁgaḷalu divya dē- ⟨29⟩ vatāsthānaṁgaḷalella nityānīka saha- 1 ⟨30⟩ sraliṁgavaṁ pratiṣṭheyaṁ māḍi brā- ⟨31⟩ hmaṇarige bhūmidāna suvarṇnadānavaṁ ⟨32⟩ koṭṭa phala I dharmmavaṁ kiḍisida pāpi- ⟨33⟩ gaḷu ghōravappa narakaṁgaḷalu bīḷvarū © © ⟨34⟩ sāmānyōyaṁ dharmmasētu nripāṇā[ṁ*] ⟨35⟩ kālē kālē pālanīyō bhavadbhiḥ sarvvānētān ⟨36⟩ bhāvinaḥ pārtthivēṁdrā[n*] bhūyō bhūyō yā- ⟨37⟩ catē rāmabhadra svadattaṁ paradattaṁ vā yō ⟨38⟩ harētu vasuṁdharāṁ ṣaṣṭhirvvarṣasaha- ⟨39⟩ srāṇi viṣṭāyāṁ jāyatē krimi ||
+</details>
