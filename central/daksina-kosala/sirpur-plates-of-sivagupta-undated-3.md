@@ -1,0 +1,150 @@
++++
+title = "Sirpur Plates of Śivagupta, undated"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.central.daksina-kosala.sirpur-plates-of-sivagupta-undated-3`](https://indike.org/pramana/inp.epigraphy.central.daksina-kosala.sirpur-plates-of-sivagupta-undated-3) · **Language:** `sa` · **Date:** 600
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+राज्ञ⟨ः⟩ श्रीहर्षगुप्तस्य सूनो⟨ः⟩ सद्गुणशालिन⟨ः⟩ शासनं शिवगुप्तस्य स्थितम् आ भुवनस्थिते⟨ः⟩
+
+* स्वस्त्य् अशेषक्षितीषविद्याभ्यासविशेषासादित{ः}महनीयवि
+
+नयसम्पत्स⟨ं⟩पादितसकलविजिगीषुगुणो गुणवत्समाश्र
+
+य⟨ः⟩ प्रकृष्टतरशौर्य्यप्रज्ञाप्रभावसम्भावितमहाभ्युदयः का
+
+⟨र्त्⟩तिकेय इ व कृत्तिवाससो राज्ञः शृईहर्षदेवस्य सूनु⟨ः⟩ सोमव
+
+ङ्शसम्भवः परममाहेश्वरो मातापितृपादानुध्यातः श्रीमहाशि
+
+वगुप्तराजः कुशली. रोहासीमाभोगीयचोरपद्रके ब्राह्म
+
+णां स{ं}म्पूज्य सप्रधानात् प्रतिवासिनोन्याङ्श् च यथाकालाध्यासिन
+
+स् समाहर्तृसन्निधातृप्रभृतीत् सर्व्वराजपुरुषा⟨न्⟩ समाज्ञा
+
+पयति विदितम् अस्तु भवता⟨ं⟩ यथास्माभिर् अय⟨ं⟩ ग्रामस् सनिधि
+
+स् सोपनिधिर् अचाटभटप्रवेशस् सर्व्वकरादानसमेतस् सर्व्व
+
+पीडा⟨वि⟩व र्ज्जितस् सदशापराध⟨ः⟩ कन्यकुब्जविनिर्ग्गताय कौशि
+
+कसगोत्त्राय {च्}छान्दोगकौथुनभट्टजेज्जटायोदकपूर्व्व⟨ं⟩ मा
+
+तापित्त्रोर् आत्मनश् च पुण्याभिबृद्धये ताम्{व्}रशासनेनाचन्द्रार्क्कस
+
+मकालोपभोगार्थ⟨ं⟩ प्रतिपादित इत्य् अवगम्यास्य विधेयैर् भूत्वा
+
+समुचित⟨ं⟩ भोगभागादिकम् उपनयद्भि⟨ः⟩ भवद्भि⟨ः⟩ सुख⟨ं⟩ प्रतिवस्त
+
+व्यम् इति. भाविनश् च भूमिपालान् उद्⟨द्⟩इश्येदम् अभिधीयते भूमि
+
+प्रदा दिवि ललन्ति पतन्ति हन्त हृत्वा मही⟨ं⟩ नृपतयो न
+
+रके नृश ङ्सात्. एतद् ⟨द्⟩वय⟨ं⟩ परिकलय्य चलाञ् च लक्ष्मी
+
+म् आयुस् तथा कुरुत यद् भवताम् अभीष्ट⟨ं⟩ अपि च रक्षापालन
+
+योस् तावत् फलं सुगतिदुर्ग्गती को नाम स्वर्ग्गम् उच्छ्रिज्य नरकं
+
+प्रतिपद्यते. व्यासगीता⟨ं⟩श् चात्{त्}र श्लोकान् उदाहरन्ति अग्नेर् अपत्यं
+
+प्रथम⟨ं⟩ सुवर्ण्णं भूर् व्वैष्णवी सूर्य्यसुताश् च गाव⟨ः⟩ दत्ता⟨स्⟩ त्रयस् तेन
+
+भवन्ति लोका य⟨ः⟩ काञ्चन⟨ं⟩ गाञ् च महीञ् च दद्यात्. षष्टिवर्षस
+
+हस्राणि स्वर्ग्गे मोदति भूमिद⟨ः⟩ आच्छेत्⟨त्⟩आ चानुमन्ता च तान्य् एव न
+
+रके वसे⟨त्⟩ बहुभिर् व्वसुधा दत्ता राजभि⟨ः⟩ सगरादिभि⟨ः⟩ यस्य यस्य
+
+यदा भूमिस् तस्य तस्य तदा फलं स्वदत्⟨त्⟩आं परदत्ताम् वा यत्ना
+
+द् रक्ष{ः} युधि⟨ष्ठि⟩र मही⟨ं⟩ महीमता⟨ं⟩ श्रेष्ठ{ः} दाना⟨त्⟩ श्रेयो ऽनुपालनम् इति.
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+rājña⟨ḥ⟩ śrīharṣaguptasya sūno⟨ḥ⟩ sadguṇaśālina⟨ḥ⟩ śāsanaṁ śivaguptasya sthitam ā bhuvanasthite⟨ḥ⟩
+
+* svasty aśeṣakṣitīṣavidyābhyāsaviśeṣāsādita{ḥ}mahanīyavi
+
+nayasampatsa⟨ṁ⟩pāditasakalavijigīṣuguṇo guṇavatsamāśra
+
+ya⟨ḥ⟩ prakr̥ṣṭataraśauryyaprajñāprabhāvasambhāvitamahābhyudayaḥ kā
+
+⟨rt⟩tikeya I va kr̥ttivāsaso rājñaḥ śr̥īharṣadevasya sūnu⟨ḥ⟩ somava
+
+ṅśasambhavaḥ paramamāheśvaro mātāpitr̥pādānudhyātaḥ śrīmahāśi
+
+vaguptarājaḥ kuśalī. rohāsīmābhogīyacorapadrake brāhma
+
+ṇāṁ sa{ṁ}mpūjya sapradhānāt prativāsinonyāṅś ca yathākālādhyāsina
+
+s samāhartr̥sannidhātr̥prabhr̥tīt sarvvarājapuruṣā⟨n⟩ samājñā
+
+payati viditam astu bhavatā⟨ṁ⟩ yathāsmābhir aya⟨ṁ⟩ grāmas sanidhi
+
+s sopanidhir acāṭabhaṭapraveśas sarvvakarādānasametas sarvva
+
+pīḍā⟨vi⟩va rjjitas sadaśāparādha⟨ḥ⟩ kanyakubjavinirggatāya kauśi
+
+kasagottrāya {c}chāndogakauthunabhaṭṭajejjaṭāyodakapūrvva⟨ṁ⟩ mā
+
+tāpittror ātmanaś ca puṇyābhibr̥ddhaye tām{v}raśāsanenācandrārkkasa
+
+makālopabhogārtha⟨ṁ⟩ pratipādita Ity avagamyāsya vidheyair bhūtvā
+
+samucita⟨ṁ⟩ bhogabhāgādikam upanayadbhi⟨ḥ⟩ bhavadbhi⟨ḥ⟩ sukha⟨ṁ⟩ prativasta
+
+vyam iti. bhāvinaś ca bhūmipālān ud⟨d⟩iśyedam abhidhīyate bhūmi
+
+pradā divi lalanti patanti hanta hr̥tvā mahī⟨ṁ⟩ nr̥patayo na
+
+rake nr̥śa ṅsāT. Etad ⟨d⟩vaya⟨ṁ⟩ parikalayya calāñ ca lakṣmī
+
+m āyus tathā kuruta yad bhavatām abhīṣṭa⟨ṁ⟩ Api ca rakṣāpālana
+
+yos tāvat phalaṁ sugatidurggatī ko nāma svarggam ucchrijya narakaṁ
+
+pratipadyate. vyāsagītā⟨ṁ⟩ś cāt{t}ra ślokān udāharanti Agner apatyaṁ
+
+prathama⟨ṁ⟩ suvarṇṇaṁ bhūr vvaiṣṇavī sūryyasutāś ca gāva⟨ḥ⟩ dattā⟨s⟩ trayas tena
+
+bhavanti lokā ya⟨ḥ⟩ kāñcana⟨ṁ⟩ gāñ ca mahīñ ca dadyāT. ṣaṣṭivarṣasa
+
+hasrāṇi svargge modati bhūmida⟨ḥ⟩ Ācchet⟨t⟩ā cānumantā ca tāny eva na
+
+rake vase⟨T⟩ bahubhir vvasudhā dattā rājabhi⟨ḥ⟩ sagarādibhi⟨ḥ⟩ yasya yasya
+
+yadā bhūmis tasya tasya tadā phalaṁ svadat⟨t⟩āṁ paradattām vā yatnā
+
+d rakṣa{ḥ} yudhi⟨ṣṭhi⟩ra mahī⟨ṁ⟩ mahīmatā⟨ṁ⟩ śreṣṭha{ḥ} dānā⟨t⟩ śreyo 'nupālanam iti.
+</details>
+
+<details open><summary>Translation (en) — English translation by Natasja Bosma</summary>
+
+The charter of Śivagupta, son of the illustrious king Harṣagupta, who is possessed of good qualities, endures as long as the existence of the world
+
+Success! Hail! The illustrious and great king Śivagupta who has been born in the Lunar Dynasty as the son of a king, the illustrious Harṣadeva, like Kārttikeya is of Kr̥ttivāsas i.e., Śiva; who is entirely devoted to Maheśvara; who is favoured by his father and mother; and who is in good health: He has acquired all the qualities of a conqueror through the perfection of praiseworthy discipline, effected in particular by implementing all the "political sciences"; he is a refuge for the virtuous; and his great prosperity has been brought about by his superior valour, intelligence, and strength! After having saluted the Brahmins in the village of Corapadraka situated in the Rohāsīmā bhoga, the king issues the following command to all royal officers, beginning with the collector and the receiver; to those who are temporarily posted in the village, and to the other inhabitants of that village with their headman:
+
+Let it be known to you that by means of this copperplate charter and preceded by a libation of water, this village has been granted by us for the increase of religious merit of father, mother, and ourselves, to bhaṭṭa Jejjaṭa belonging to the Kauthuma branch and the Chāndoga Sāmaveda of the lineage of Kauśika and coming originally from Kanyakubja. The grant, which is meant to be enjoyed as long as the moon and the sun will endure, comes along with the right to hidden treasures and deposits; the exemption from being entered by irregular or regular troops; the right to collect all taxes payable to the king; the exemption from all kinds of unpaid labour; and the right to punish and realise fines for the ten offences.
+
+Knowing this, you should be obedient to the received orders and render the proper shares of periodical offerings and produce to the donee, while living happily in this village. And this is said for the instruction of the future kings:
+
+Kings who donate land sport in heaven, but look, kings who have taken land fall into hell for their wickedness. After having taken to heart these two rules and taken hold of Lakṣmī, you should live you life as you wish!
+
+And also:
+Fortune and misfortune are truly the fruit of protecting and not protecting the land; who then discards heaven and resorts to hell?
+
+And in this respect they quote the following stanzas sung by Vyāsa:
+Gold is the first child of Agni, land is born of Viṣṇu, and cows are the offspring of Sūrya: Therefore, whoever would give gold, a cow, and land would give the three worlds
+
+A giver of land rejoices in heaven for sixty thousand years; he who confiscates it or allows another to confiscate it will dwell for the same period in hell!
+
+The earth has been granted by many kings, beginning with Sagara; whoever possesses the land at any time, to him belong the fruits at that time!
+
+O Yudhiṣṭhira, zealously protect the land which was given by yourself or by others! O best of kings, protection is superior to giving!
+</details>
