@@ -1,0 +1,17 @@
++++
+title = "Amaravati inscription (No. 215)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.unlocated.guntur.amaravati-inscription-no-215`](https://indike.org/pramana/inp.epigraphy.unlocated.guntur.amaravati-inscription-no-215) · **Language:** `kn`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ श्रीरम्यंबगु वारिजासन • • • ⟨२⟩ षट्कर्म्मधर्म्मारंभ्भुंडिल नप्पना[र्य्य] • • • ⟨३⟩ द्यन्मूर्त्तिगावानिकिं दाराकल्पवमास • • • • • ⟨४⟩ गुविद्दासानिकिं बुत्रकुं डारंगांजॆ • • ⟨५⟩ ट्टॆ | बुधुलत्यंत्तंबु वर्न्निंप्पगान् || गुण • • ⟨६⟩ ज्जनप्रभुंडु गॊंडॆनपॆद्दिकि सत्पतिव्रता • • ⟨७⟩ गुमांकमांबिककु मानुषपौरुषगौरवद्वि • • ⟨८⟩ निजभक्तितोषित विराजितचंद्रधरुंडु सत्य • ⟨९⟩ [णु]ंडुदयिंच्चॆ नूर्जितलसन्मति यप्पनपॆद्दियि[व्व] ⟨१०⟩ प्रस्तुत्यंबुगनिट्लु दानुदयम·इ भास्वद्दशा • ⟨११⟩ ंडै स्वस्ति श्रीविभुंगेतभूविभुनिजस्वामिनि सदासु • ⟨१२⟩ तस्तोत्रश्रवणीय्युंजेयुचुनु मित्रश्रेणिरक्षिंचुचो न • • ⟨१३⟩ ंडै यप्पदेवंडु समुद्यत्कीर्त्तिवर्व्वॆन्महिनि || विद्वत्सभा ⟨१४⟩ प्पंडगुनु सद्विजु रायूरिपूर्व्वशासनु श्रीभारद्वा[ज]- ⟨१५⟩ गोत्रु शिवुचरणद्वयपूजितुनि नप्पनंब्रधित • ⟨१६⟩ शुन् || अमलशकाब्दमुलु गरसहस्रकरक्षितिसंख्य ⟨१७⟩ ंगं बौष्यमु सितपक्ष शैवतिथि नारुदिनंबुन नुत्त- ⟨१८⟩ रायनंबमरिन संक्रमाणमुन नप्पनवॆट्टॆ नखंड ⟨१९⟩ दीपमुत्तमुं डमरेशुम्रोलशशितारकमॊप्पि वॆलु- ⟨२०⟩ ंगुचुंडंगान् || स्वस्ति शकवर्षंबुलु ११२२ गु[नें]- ⟨२१⟩ ट्टि पौष्य शुद्ध ११ मंग्गळवारमुन नुत्तराय[न]- ⟨२२⟩ संक्रांतिनिमित्तमुन श्रीमतु अप्पनपॆद्दि त[म] ⟨२३⟩ तल्लिदंड्रुलकुं दनकुनु धर्म्मार्त्थमुगा [श्री]- ⟨२४⟩ मदमरेश्वरमहादेवर काचंद्रार्क्कमुगा नखंड[व]- ⟨२५⟩ र्त्तिदीपमुनकुं बॆट्टिन इन्प·ऎड्लु ५५ वीनिं जेकॊनि ⟨२६⟩ मऱ्ऱबोयिनिकॊम्मनयु नितनि यल्लुंडु रा[म]- ⟨२७⟩ [न]बोयुंडुनुं दम पुत्रानुपौत्रिकमु नित्य ⟨२८⟩ [मा]नॆंडु नॆयि वॊयंग्गलवारु || स्वदत्तां परद[त्ता]ं ⟨२९⟩ वा यो हरेत वसुंद्धरां षष्ठिं वर्षसह[स्रा]- ⟨३०⟩ णि विष्ठायां जायते क्रिमि ||
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ śrīramyaṁbagu vārijāsana • • • ⟨2⟩ ṣaṭkarmmadharmmāraṁbhbhuṁḍila nappanā[ryya] • • • ⟨3⟩ dyanmūrttigāvānikiṁ dārākalpavamāsa • • • • • ⟨4⟩ guviddāsānikiṁ butrakuṁ ḍāraṁgāṁje • • ⟨5⟩ ṭṭe | budhulatyaṁttaṁbu varnniṁppagān || guṇa • • ⟨6⟩ jjanaprabhuṁḍu goṁḍenapeddiki satpativratā • • ⟨7⟩ gumāṁkamāṁbikaku mānuṣapauruṣagauravadvi • • ⟨8⟩ nijabhaktitōṣita virājitacaṁdradharuṁḍu satya • ⟨9⟩ [ṇu]ṁḍudayiṁcce nūrjitalasanmati yappanapeddiyi[vva] ⟨10⟩ prastutyaṁbuganiṭlu dānudayama·i bhāsvaddaśā • ⟨11⟩ ṁḍai svasti śrīvibhuṁgētabhūvibhunijasvāmini sadāsu • ⟨12⟩ tastōtraśravaṇīyyuṁjēyucunu mitraśrēṇirakṣiṁcucō na • • ⟨13⟩ ṁḍai yappadēvaṁḍu samudyatkīrttivarvvenmahini || vidvatsabhā ⟨14⟩ ppaṁḍagunu sadviju rāyūripūrvvaśāsanu śrībhāradvā[ja]- ⟨15⟩ gōtru śivucaraṇadvayapūjituni nappanaṁbradhita • ⟨16⟩ śuN || Amalaśakābdamulu garasahasrakarakṣitisaṁkhya ⟨17⟩ ṁgaṁ bauṣyamu sitapakṣa śaivatithi nārudinaṁbuna nutta- ⟨18⟩ rāyanaṁbamarina saṁkramāṇamuna nappanaveṭṭe nakhaṁḍa ⟨19⟩ dīpamuttamuṁ ḍamarēśumrōlaśaśitārakamoppi velu- ⟨20⟩ ṁgucuṁḍaṁgān || svasti śakavarṣaṁbulu 1122 gu[nēṁ]- ⟨21⟩ ṭṭi pauṣya śuddha 11 maṁggaḷavāramuna nuttarāya[na]- ⟨22⟩ saṁkrāṁtinimittamuna śrīmatu Appanapeddi ta[ma] ⟨23⟩ tallidaṁḍrulakuṁ danakunu dharmmārtthamugā [śrī]- ⟨24⟩ madamarēśvaramahādēvara kācaṁdrārkkamugā nakhaṁḍa[va]- ⟨25⟩ rttidīpamunakuṁ beṭṭina Inpa·eḍlu 55 vīniṁ jēkoni ⟨26⟩ maṟṟabōyinikommanayu nitani yalluṁḍu rā[ma]- ⟨27⟩ [na]bōyuṁḍunuṁ dama putrānupautrikamu nitya ⟨28⟩ [mā]neṁḍu neyi voyaṁggalavāru || svadattāṁ parada[ttā]ṁ ⟨29⟩ vā yō harēta vasuṁddharāṁ ṣaṣṭhiṁ varṣasaha[srā]- ⟨30⟩ ṇi viṣṭhāyāṁ jāyatē krimi ||
+</details>

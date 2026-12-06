@@ -1,0 +1,17 @@
++++
+title = "Bijāpur property grant (No. 144)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.unlocated.bijapur.bijapur-property-grant-no-144`](https://indike.org/pramana/inp.epigraphy.unlocated.bijapur.bijapur-property-grant-no-144) · **Language:** `kn` · **Date:** 1139
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ स्वस्ति श्रीजयाभ्युदयश्च || नमस्तुंगशिरश्चुं- ⟨२⟩ बिचंद्रचामरचारवे त्रैळोक्यनग[रा]- ⟨३⟩ रम्भ(ं) मूलस्तंभाय शंभवे || ⟨४⟩ स्वस्ति समस्तभुवनाश्रय श्रीप्रिथ्वीवल्लभ महाराजा- ⟨५⟩ धिराज [पर]मेस्वर परमभट्टारकं सत्यास्रयकु- ⟨६⟩ [ळतिळक]ं चा[ळु]क्याभरण श्रीमतु प्रतापचक्र- ⟨७⟩ वर्त्ति ज[गदे]कमल्लदेवर विजयराज्यमुत्तरोत्तरा- ⟨८⟩ भिप्रवर्द्धमानमाचंद्रार्क्कतारंबरं सलुत्तमिरॆ ⟨९⟩ © स्वस्ति समधिगतपंचमहा • • • • • मण्डळेस्वरं जगदेकमल्ल- ⟨१०⟩ देवर कट्टिदलगु कुमारं द • • • • • सरु || स्वस्ति श्री- ⟨११⟩ मतु प्रतापचक्रवर्त्ति • • • • • • • • • • द २ नॆय सिद्धा- ⟨१२⟩ र्त्तिसंवत्सरद कार्त्थिक [सु] • • • • • वारदंदु ⟨१३⟩ श्रीमतु राजधानि • • • • • • • • • • तळद सॆट्टिगु- ⟨१४⟩ त्त धल्लिसॆट्टियनाकिसॆ • • • • • • • • • • बम्मिसॆट्टियु ⟨१५⟩ सॆट्टि होलिसॆट्टियु चल • • • • • • • • • • वीचिसॆट्टियु ⟨१६⟩ मिण्ड[गुद्ध]लि नागिसॆट्टियु • • • • • • • • • • द्धिसॆट्टियु ⟨१७⟩ [सं]कर रामिसॆट्टियु धर • • • • • • • • • • सॆट्टियु मह ना- ⟨१८⟩ गिसॆट्टियु मल्लिसॆट्टियु यिन्ति • • • • • • • • • • गि ऐनूर्व्वरु ⟨१९⟩ नाडु नकरमुं देसियु श्रीचि[द्दे]स्वरदेवर नित्यनिवेद्य ⟨२०⟩ चैत्रपैयित्र अल्लिय तपोध • • र जीयर मग संक- ⟨२१⟩ • सिजीयर कालं कर्च्चि धारापूर्व्वकं माडिकॊट्ट धर्म्म मा- ⟨२२⟩ रिद जोळ दवसधान्यवावु[दा*]दडं [माऱिद]वरल्लि पॊंगॆ [मा] ⟨२३⟩ १ माऱुगॊंडवरल्लि पॊंगॆ • • • • • ळियलु नोडिकॊंबरु ⟨२४⟩ • • • धर्म्मव प्रतिपाळिसिदवर्ग्गॆ प्रयागॆ वारणासि कुरुक्षेत्र ⟨२५⟩ • • • • • तीर्त्थगळलु [वॊंदु] कोटि कविलॆय कोडुं कॊळगुमं ⟨२६⟩ • • • • • दलु कट्टिसि वेदपारग भ्रांभर्ग्गॆ दानद फल सव्व १
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ svasti śrījayābhyudayaśca || namastuṁgaśiraścuṁ- ⟨2⟩ bicaṁdracāmaracāravē traiḷōkyanaga[rā]- ⟨3⟩ rambha(ṁ) mūlastaṁbhāya śaṁbhavē || ⟨4⟩ svasti samastabhuvanāśraya śrīprithvīvallabha mahārājā- ⟨5⟩ dhirāja [para]mēsvara paramabhaṭṭārakaṁ satyāsrayaku- ⟨6⟩ [ḷatiḷaka]ṁ cā[ḷu]kyābharaṇa śrīmatu pratāpacakra- ⟨7⟩ vartti ja[gadē]kamalladēvara vijayarājyamuttarōttarā- ⟨8⟩ bhipravarddhamānamācaṁdrārkkatāraṁbaraṁ saluttamire ⟨9⟩ © svasti samadhigatapaṁcamahā • • • • • maṇḍaḷēsvaraṁ jagadēkamalla- ⟨10⟩ dēvara kaṭṭidalagu kumāraṁ da • • • • • saru || svasti śrī- ⟨11⟩ matu pratāpacakravartti • • • • • • • • • • da 2 neya siddhā- ⟨12⟩ rttisaṁvatsarada kārtthika [su] • • • • • vāradaṁdu ⟨13⟩ śrīmatu rājadhāni • • • • • • • • • • taḷada seṭṭigu- ⟨14⟩ tta dhalliseṭṭiyanākise • • • • • • • • • • bammiseṭṭiyu ⟨15⟩ seṭṭi hōliseṭṭiyu cala • • • • • • • • • • vīciseṭṭiyu ⟨16⟩ miṇḍa[guddha]li nāgiseṭṭiyu • • • • • • • • • • ddhiseṭṭiyu ⟨17⟩ [saṁ]kara rāmiseṭṭiyu dhara • • • • • • • • • • seṭṭiyu maha nā- ⟨18⟩ giseṭṭiyu malliseṭṭiyu yinti • • • • • • • • • • gi Ainūrvvaru ⟨19⟩ nāḍu nakaramuṁ dēsiyu śrīci[ddē]svaradēvara nityanivēdya ⟨20⟩ caitrapaiyitra Alliya tapōdha • • ra jīyara maga saṁka- ⟨21⟩ • sijīyara kālaṁ karcci dhārāpūrvvakaṁ māḍikoṭṭa dharmma mā- ⟨22⟩ rida jōḷa davasadhānyavāvu[dā*]daḍaṁ [māṟida]varalli poṁge [mā] ⟨23⟩ 1 māṟugoṁḍavaralli poṁge • • • • • ḷiyalu nōḍikoṁbaru ⟨24⟩ • • • dharmmava pratipāḷisidavargge prayāge vāraṇāsi kurukṣētra ⟨25⟩ • • • • • tīrtthagaḷalu [voṁdu] kōṭi kavileya kōḍuṁ koḷagumaṁ ⟨26⟩ • • • • • dalu kaṭṭisi vēdapāraga bhrāṁbhargge dānada phala savva 1
+</details>

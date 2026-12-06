@@ -1,0 +1,17 @@
++++
+title = "Animela donative (No. 199)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.unlocated.cuddapah.animela-donative-no-199`](https://indike.org/pramana/inp.epigraphy.unlocated.cuddapah.animela-donative-no-199) · **Language:** `kn` · **Date:** 1531
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ शुभमस्तु ॥ स्वस्तिश्री ॥ विजयाभ्युदय शालि- ⟨२⟩ वाहन शकवर्षंबुलु १४५[३] अगुनेटी ⟨३⟩ [ख]र संवत्सर वैशाख ब १० सो । श्रीमतुस्वस्ति ⟨४⟩ श्रीपर्वत श्रीस्वयंभू श्रीलिंग चक्रवर्ति ⟨५⟩ श्रीमल्लिकार्जनदेवरदिव्य श्रीपादपद्मारा- ⟨६⟩ धु(ध)कुलैन जैनगिरि नुन्न दिवाप्ड़्थुवी मह- ⟨७⟩ ं[तु] मुख्यमैन सिद्धबिक्षाव्ड़्त्ति अय्यमॊदलैन ⟨८⟩ स्वस्ति समस्त जनविनुत पंचाशत्कोटि भूमंड- ⟨९⟩ डल विस्तीर्नलब्थानेकैक भूरिगण गुणाल ⟨१०⟩ ंक्ड़्तु[लु*]न्नु सत्य·आचारचारित्र नयन वीर्यविपुल ⟨११⟩ विज्ञान वीरसिंह्यासन वीरभुज वीरब • • • • • ⟨१२⟩ • • • धर्म्म प्रतिपालकुलैन स्वस्ति समस्त नि- ⟨१३⟩ जनामांक माळिकाप्रशस्ति सहितुलैन श्री ⟨१४⟩ मद्गणौश्वर गौरीश्वर देवरदिव्यश्री पादपद्मा- ⟨१५⟩ राधकुलैन अय्या मुख्यमैन चालूमूल स- ⟨१६⟩ मस्त यांबैयारु देशाल शॆट्टि पॆक्कंड्ड़्न्नु ⟨१७⟩ श्रीमदनादि देवदेवता सार्यभौम सर्वतान- ⟨१८⟩ ंद परिपूर्नसप्तरुषि वरदुंडैन अनिमॆल ⟨१९⟩ [सं]गमेश्वरदेवुनिकिन्नि [जंगुलि]देव विशाल भुज ⟨२०⟩ [ज]ंगदेवरकु यज्ञविनाशनुंडैन भद्रकाळि ⟨२१⟩ मनोरंजितुडैन अनिमॆल श्रीवीरभद्र देवु ⟨२२⟩ निकिन्नि इच्चिन मगम इच्चिन धर्म शासनक्रम मॆ- ⟨२३⟩ ट्लन्ननु पुलिविंदलकनुम चिंतकनुम गंडिकनु- ⟨२४⟩ म पॆंड्लिमऱिनि नडिचे आदिमार्ग्गाण नडिचे ⟨२५⟩ दूदिकंट्लं मूलपॆरिकॆ • • वर्गानु पोकलु ⟨२६⟩ मिर्यालु • नुव्वलु जवुळि कज्यौय मुख्य- ⟨२७⟩ मैन बिय्यं जॊन्नलु रागुलु मॊदलैन • • • • • ⟨२८⟩ • • • संगमेश्वरुनिकि दीपाराधन निवेद्यानकु ⟨२९⟩ • • • • • धारवोसि इस्तिमि यीम- ⟨३०⟩ र्यादन तप्पक नडप • • • गलवारं आ[च*]ंद्रार्कंगा ⟨३१⟩ [सेस्तिमि] यिंदु यवरु तप्पिनानु वारिकि पशुल ⟨३२⟩ • • • • • • • • • •
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ śubhamastu [||*] svastiśrī [||*] vijayābhyudaya śāli- ⟨2⟩ vāhana śakavarṣaṁbulu 145[3] Agunēṭī ⟨3⟩ [kha]ra saṁvatsara vaiśākha ba 10 sō [|*] śrīmatusvasti ⟨4⟩ śrīparvata śrīsvayaṁbhū śrīliṁga cakravarti ⟨5⟩ śrīmallikārjanadēvaradivya śrīpādapadmārā- ⟨6⟩ dhu(dha)kulaina jainagiri nunna divāpṛthuvī maha- ⟨7⟩ ṁ[tu] mukhyamaina siddhabikṣāvṛtti Ayyamodalaina ⟨8⟩ svasti samasta janavinuta paṁcāśatkōṭi bhūmaṁḍa- ⟨9⟩ ḍala vistīrnalabthānēkaika bhūrigaṇa guṇāla ⟨10⟩ ṁkṛtu[lu*]nnu satya·ācāracāritra nayana vīryavipula ⟨11⟩ vijñāna vīrasiṁhyāsana vīrabhuja vīraba • • • • • ⟨12⟩ • • • dharmma pratipālakulaina svasti samasta ni- ⟨13⟩ janāmāṁka māḷikāpraśasti sahitulaina śrī ⟨14⟩ madgaṇauśvara gaurīśvara dēvaradivyaśrī pādapadmā- ⟨15⟩ rādhakulaina Ayyā mukhyamaina cālūmūla sa- ⟨16⟩ masta yāṁbaiyāru dēśāla śeṭṭi pekkaṁḍṛnnu ⟨17⟩ śrīmadanādi dēvadēvatā sāryabhauma sarvatāna- ⟨18⟩ ṁda paripūrnasaptaruṣi varaduṁḍaina Animela ⟨19⟩ [saṁ]gamēśvaradēvunikinni [jaṁguli]dēva viśāla bhuja ⟨20⟩ [ja]ṁgadēvaraku yajñavināśanuṁḍaina bhadrakāḷi ⟨21⟩ manōraṁjituḍaina Animela śrīvīrabhadra dēvu ⟨22⟩ nikinni Iccina magama Iccina dharma śāsanakrama me- ⟨23⟩ ṭlannanu puliviṁdalakanuma ciṁtakanuma gaṁḍikanu- ⟨24⟩ ma peṁḍlimaṟini naḍicē Ādimārggāṇa naḍicē ⟨25⟩ dūdikaṁṭlaṁ mūlaperike • • vargānu pōkalu ⟨26⟩ miryālu • nuvvalu javuḷi kajyauya mukhya- ⟨27⟩ maina biyyaṁ jonnalu rāgulu modalaina • • • • • ⟨28⟩ • • • saṁgamēśvaruniki dīpārādhana nivēdyānaku ⟨29⟩ • • • • • dhāravōsi Istimi yīma- ⟨30⟩ ryādana tappaka naḍapa • • • galavāraṁ Ā[ca*]ṁdrārkaṁgā ⟨31⟩ [sēstimi] yiṁdu yavaru tappinānu vāriki paśula ⟨32⟩ • • • • • • • • • •
+</details>
