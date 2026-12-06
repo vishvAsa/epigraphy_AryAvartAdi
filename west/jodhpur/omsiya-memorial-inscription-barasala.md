@@ -1,0 +1,12 @@
++++
+title = "Oṃsiyā Memorial Inscription: Barasala"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.west.jodhpur.omsiya-memorial-inscription-barasala`](https://indike.org/pramana/inp.epigraphy.west.jodhpur.omsiya-memorial-inscription-barasala) · **Language:** `und`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+१•स्वस्ति श्री संवत १ ४ ९ ० वर्षे भदवा वदि १० सोमवारे रठवड़ वंसे सध श्री सता सुत राज- २•श्र बरहसल सती गवड़ि लाछल दे सांषली कपूर दे सोल्यांकीणी कोडम ३•दे पड़िहरि सिरिया दे षिची जुघु दे चावहड़ी लकमा दे सती स॥ ४•पाछ जा लोकंतरे देवलोक भवतु सुभ भवत्रो
+</details>
