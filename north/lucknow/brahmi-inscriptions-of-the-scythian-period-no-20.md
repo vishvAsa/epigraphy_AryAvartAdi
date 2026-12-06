@@ -1,0 +1,9 @@
++++
+title = "Brahmi Inscriptions of the Scythian Period - No. 20"
+unicode_script = "devanagari"
++++
+
+- **Pramāṇa:** [`inp.epigraphy.north.lucknow.brahmi-inscriptions-of-the-scythian-period-no-20`](https://indike.org/pramana/inp.epigraphy.north.lucknow.brahmi-inscriptions-of-the-scythian-period-no-20) · **Language:** `sa`
+- **Published edition:** [No. 23 — New Brāhmī inscriptions of the Scythian Period](/epigraphy_corpora/ei/v10/no_023_new_br_hm_inscriptions_of_the_scythian_period/)
+
+<div class="js_include" url="/epigraphy_corpora/ei/v10/no_023_new_br_hm_inscriptions_of_the_scythian_period" newLevelForH1="2"></div>
