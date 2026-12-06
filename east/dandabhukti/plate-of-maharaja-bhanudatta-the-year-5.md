@@ -1,0 +1,97 @@
++++
+title = "Plate of Mahārāja Bhānudatta; the year 5"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.east.dandabhukti.plate-of-maharaja-bhanudatta-the-year-5`](https://indike.org/pramana/inp.epigraphy.east.dandabhukti.plate-of-maharaja-bhanudatta-the-year-5) · **Language:** `sa` · **Date:** 614
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+ॐ स्वस्ति। विरञ्जा-वासकान्=महाप्रतीहार-महाराज-भानुदत्तः कुशली
+
+सरेफ-आहार-विस्हये समुपगतान्=वर्त्तमान-भविस्ह्यन्-महासा-
+
+मन्त-महाराज-राजपुत्त्र-कुमारामात्य्-ओपरिक-विस्हयपति-
+
+तदायुक्तक-दाण्डवासिक-स्थानान्तरिकान्=अन्यांश्=छ छाट-भट-जाती-
+
+यान्=या(ता)द्-विस्हय-विनियुक्तकंश्=छ स-महामहत्तर-वृइ(बृइ)हद्भोगिक-
+
+कुटकोलस्-आद्य्-अधिकरणान्=यथार्हं=पूजयति मानयति छ्=आस्तु
+
+वो विदितम्=एतद्-विस्हय-सम्व(म्ब)द्ध-छिर-खिला(ल)-शून्य-व(ब)हिर्व्वाटक-
+
+ग्रामो=स्माभिः श्री-परमभट्टारक-पादानाम्=आ-छन्द्र्-आर्क-सम-
+
+कालं पुण्य्-आभिवृइद्धये वत्स-सगोत्त्र-वाजसनेय-छरणेभ्यः
+
+महामहत्तर-प्रियमित्रस्वामि-वाटमित्रस्वामि-ध्रुवमित्रस्वामि-
+
+अरुङ्गमित्रस्वामिनाम्=प्रतिपादितह् सर्व्व-पीडा-वर्जितः।
+
+तद्=एस्हां समुछित-ताम्र-पट्ट-दानं दत्वा(त्त्वा) भुञ्जानानां न केनछि-
+
+वा(बा)धा करणीया श्री-परमभट्टारक-पादानां=गौरवाछ्=छ्=आस्मद्-दत्तिः
+
+परिपालयितव्य्=एति संवत् ५ फाल्गु दि १० ७ ॥ उक्तञ्=छ धर्म्म-
+
+शास्त्रे। व(ब)हुभिर्=व्वसुधा दत्ता राजभिः सगर्-आदिभिः। यस्य
+
+यस्य यदा भूमिः(मिस्=)तस्य तस्य तदा फलं(लम्) ॥ [१*] मा भूद्=अफल-शङ्[का]-
+
+ङ्का वः पर-दत्त्=एति पार्थिवाः। स्व-दानात्=फलम्=आनन्त्यं पर-दान्-आ-
+
+नुपालनं(नम्) ॥ [२*] स्व-दत्तां पर-दत्ताम्=वा यो हरेत वसुन्धरां।
+
+स विस्ह्ठायां कृइमिर्=भूत्वा पितृइभिः सह पछ्यते=ति ॥ [३*] लिखितं
+
+सान्धिविग्रहिक्-अरुणदत्तेन तापितं पेडापालक-प्रति-
+
+स्ह्ठितछन्द्रेण्=एति ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+Ōṁ svasti[|*] Virañjā-vāsakān=mahāpratīhāra-mahārāja-Bhānudattaḥ kuśalī
+
+Sarēpha-āhāra-vishayē samupagatān=varttamāna-bhavishyan-mahāsā-
+
+manta-mahārāja-rājaputtra-kumārāmāty-ōparika-vishayapati-
+
+tadāyuktaka-dāṇḍavāsika-sthānāntarikān=anyāṁś=cha chāṭa-bhaṭa-jātī-
+
+yān=yā(tā)d-vishaya-viniyuktakaṁś=cha sa-mahāmahattara-vṛi(bṛi)hadbhōgika-
+
+kuṭakōlas-ādy-adhikaraṇān=yathārhaṁ=pūjayati mānayati ch=āstu
+
+vō viditam=ētad-vishaya-samva(mba)ddha-chira-khilā(la)-śūnya-Va(Ba)hirvvāṭaka-
+
+grāmō=smābhiḥ śrī-Paramabhaṭṭāraka-pādānām=ā-chandr-ārka-sama-
+
+kālaṁ puṇy-ābhivṛiddhayē Vatsa-sagōttra-Vājasanēya-charaṇēbhyaḥ
+
+mahāmahattara-Priyamitrasvāmi-Vāṭamitrasvāmi-Dhruvamitrasvāmi-
+
+Aruṅgamitrasvāminām=pratipāditah sarvva-pīḍā-varjitaḥ[|*]
+
+tad=ēshāṁ samuchita-tāmra-paṭṭa-dānaṁ datvā(ttvā) bhuñjānānāṁ na kēnachi-
+
+vā(bā)dhā karaṇīyā śrī-Paramabhaṭṭāraka-pādānāṁ=gauravāch=ch=āsmad-dattiḥ
+
+paripālayitavy=ēti saṁvat 5 Phālgu di 10 7 || uktañ=cha dharmma-
+
+śāstrē[|*] Va(Ba)hubhir=vvasudhā dattā rājabhiḥ Sagar-ādibhiḥ[|*] yasya
+
+yasya yadā bhūmiḥ(mis=)tasya tasya tadā phalaṁ(lam) || [1*] Mā bhūd=aphala-śaṅ[kā]-
+
+ṅkā vaḥ para-datt=ēti pārthivāḥ[|*] sva-dānāt=phalam=ānantyaṁ para-dān-ā-
+
+nupālanaṁ(nam) || [2*] Sva-dattāṁ para-dattām=vā yō harēta vasundharāṁ[|*]
+
+sa vishṭhāyāṁ kṛimir=bhūtvā pitṛibhiḥ saha pachyatē=ti || [3*] likhitaṁ
+
+sāndhivigrahik-Aruṇadattēna tāpitaṁ pēḍāpālaka-Prati-
+
+shṭhitachandrēṇ=ēti ||
+</details>
