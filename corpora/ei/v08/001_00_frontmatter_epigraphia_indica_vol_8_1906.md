@@ -1,0 +1,95 @@
++++
+title = "00 Frontmatter — Epigraphia Indica vol. 8 (1906)"
+unicode_script = "devanagari"
+tags = ["EI", "India"]
+region = "India"
+corpus = "EI"
+volume = "v08"
++++
+
+- **Corpus:** Epigraphia Indica vol. 8 (1906) · **Pramāṇa:** [`inp.epigraphy.corpora.ei.v8`](https://indike.org/pramana/inp.epigraphy.corpora.ei.v8)
+
+<details open><summary>00 Frontmatter — Epigraphia Indica vol. 8 (1906)</summary>
+
+GOVERNMENT OF INDIA
+
+ARCHAEOLOGICAL SURVEY OF INDIA
+
+Central Archaeological Library
+NEW DELHI
+
+ACC. NO. 67541
+CALL NO. R 417.05/E.I.
+
+D.G.A. 79
+
+.I
+
+EPIGRAPHIA INDICA
+
+Volume VIII (1905-06)
+
+PUBLISHED BY
+THE DIRECTOR GENERAL
+ARCHAEOLOGICAL SURVEY OF INDIA
+JANPATH, NEW DELHI-110011
+
+Reprinted 1981
+
+67511
+20 7 81
+R417.05/E.I.
+ASI
+केन्द्रीय पुरातत्व पुस्तकालय
+
+©
+ARCHAEOLOGICAL SURVEY OF INDIA
+GOVERNMENT OF INDIA
+1981
+
+Price : Rs. 80.00
+
+Printed at Pearl Offset Press, 5/33 Kirti Nagar Industrial Area New Delhi-110015.
+
+PUBLISHED UNDER THE AUTHORITY OF THE GOVERNMENT OF INDIA
+AS A SUPPLEMENT TO THE "INDIAN ANTIQUARY."
+
+EPIGRAPHIA INDICA
+
+AND
+
+RECORD OF THE ARCHÆOLOGICAL SURVEY OF INDIA.
+
+EDITED BY
+E. HULTZSCH, Ph.D.,
+LATE GOVERNMENT EPIGRAPHIST; PROF. IN THE UNIVERSITY OF HALLE;
+CORR. MEMB. OF THE BATAVIA SOCIETY OF ARTS AND SCIENCES
+AND OF THE ROYAL SOCIETY OF SCIENCES AT GOTTINGEN;
+MEMBRE ASSOCIÉ ÉTRANGER DE LA SOCIÉTÉ ASIATIQUE.
+
+VOL. VIII.—1905-06.
+
+CALCUTTA:
+OFFICE OF THE SUPERINTENDENT OF GOVERNMENT PRINTING, INDIA.
+BOMBAY: EDUCATION SOCIETY'S PRESS.
+LONDON: KEGAN PAUL, TRENCH, TRÜBNER
+& Co.
+NEW YORK: WESTERMANN & Co.
+CHICAGO: S D. PEET.
+LEIPZIG: OTTO HARRASSOWITZ.
+VIENNA: A. HÖLDER & Co.
+BERLIN: A. ASHER & Co.
+PARIS: E. LEROUX.
+
+CALCUTTA:
+GOVERNMENT OF INDIA CENTRAL PRINTING OFFICE,
+8, HASTINGS STREET.
+
+CONTENTS.
+————
+The names of contributors are arranged alphabetically.
+
+PAGE
+
+D. R. BHANDARKAR, M.A.:—
+</details>
