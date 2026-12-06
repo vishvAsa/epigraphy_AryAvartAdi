@@ -1,0 +1,17 @@
++++
+title = "Draksharama inscription (No. 1113)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.unlocated.varia.draksharama-inscription-no-1113`](https://indike.org/pramana/inp.epigraphy.unlocated.varia.draksharama-inscription-no-1113) · **Language:** `und` · **Date:** 1162
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ अस्ति श्रीवेलना[(ं)ण्टि]गोंक्कनृपति • • • • • • • • • • ⟨२⟩ त्रिकलिंगकुंतलपतीन्निर्ज्जित्य यस्संयुगे स्वाधीनाम्महतीम्महीमनुभवस्सांब्रा[ज्य]चिह्नै[ः] स्थितः [॥ १*] यस्याशाविजय- ⟨३⟩ प्रयाणजनितं रावं समाकर्ण्न्य यं भीताः कांच्चनकर्ण्नकुण्डलमणीनादाय पश्यंत्यलं । कालिंगा मगधाश्च कुंत्तल- ⟨४⟩ नृपास्तद्भक्तियुक्ताः प्रभुंदृप्यद्वैरिमदेभसिंहमचलं राजेंद्रचोडं रणे [॥ २*] रक्षार्त्थं भुवनस्य जन्मनि हरेर्ल्लक्ष्मीः प्रजा- ⟨५⟩ ता स्वयं नित्यं सर्व्वगुणास्पदेति विबुधैस्संक्कीर्त्त्यमानानिशं । श्रीमच्चोडमहीपते(ः)र्ब्बुधनिधेश्चित्तानुसंर[ं*]जिनी तस्याभून्महिषी ⟨६⟩ तपोभिरतुलैः पण्डांबिका भूतले [॥ ३*] आसीद्वेंगींद्रनामा सकलजननुतः कोनकण्ड्राडिमुख्यस्तस्माद्भूकल्पवृक्षस्सुरपतिसदृशो वीरराजः ⟨७⟩ प्रजातः । तस्मात्सद्वंशजातात्पशुपतिनृपतिर्य्यत्प्रिया पोतमांबा ताभ्यां राजेंद्रचोडक्षितिपतिमहिषी प[ण्ड]मांबाजनिष्ट [॥ ४*] ⟨८⟩ शाकाब्देशरनागभेंधुगणिते पुण्ये सुयाम्यायने सेयं चोडमहीपतेः प्रियतमा पण्डांबिकाभूरवि ।दाक्षारामनिवासिने भगवते भीमेश्वराया- ⟨९⟩ दिशद्दीपं दीप्रमखण्डमुज्वलशिखं धर्म्मार्त्थमुद्यन्मतिः [॥ ५*] शकवर्ष १०८५ नेंटि श्रीराजराजसंवत्सर [१]८ श्राहि दक्षि[णाय]नसंक्रांत्ति निमित्तमुन वेलनाण्टि श्रीमन्महा- ⟨१०⟩ मण्डलेश्वर कुलो[त्तु]ंगचोडगोंक्कराजुल कोड्कु श्रीमन्महामण्डलेश्वर राजेंद्रचोडयराजुल अर्द्धांगलक्ष्मीयैन श्रीमतु[प]ण्डमदेवुलु श्रीभीमेश्वरमाहादेवरकु ⟨११⟩ बेट्टिन अखण्डवर्त्ति लोहदण्डु दिविय १ ण्टिकि बोलु नलुवुरुं बूण्टुगा बादबोल • • • वसमुनं बेट्टिन इनुप·एड्लु ५० ण्टिकि नित्यपडि आचं- ⟨१२⟩ द्रार्क्कमु कोलवंग्गल त्रिभुवनांक्कुश ने मान १ लिखितं पेद्दनाचा • •
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ Asti śrīvelanā[(ṁ)ṇṭi]goṁkkanṛpati • • • • • • • • • • ⟨2⟩ trikaliṁgakuṁtalapatīnnirjjitya yassaṁyugē svādhīnāmmahatīmmahīmanubhavassāṁbrā[jya]cihnai[ḥ] sthitaḥ [|| 1*] yasyāśāvijaya- ⟨3⟩ prayāṇajanitaṁ rāvaṁ samākarṇnya yaṁ bhītāḥ kāṁccanakarṇnakuṇḍalamaṇīnādāya paśyaṁtyalaṁ [|*] kāliṁgā magadhāśca kuṁttala- ⟨4⟩ nṛpāstadbhaktiyuktāḥ prabhuṁdṛpyadvairimadēbhasiṁhamacalaṁ rājēṁdracōḍaṁ raṇē [|| 2*] rakṣārtthaṁ bhuvanasya janmani harērllakṣmīḥ prajā- ⟨5⟩ tā svayaṁ nityaṁ sarvvaguṇāspadēti vibudhaissaṁkkīrttyamānāniśaṁ | śrīmaccōḍamahīpatē(ḥ)rbbudhanidhēścittānusaṁra[ṁ*]jinī tasyābhūnmahiṣī ⟨6⟩ tapōbhiratulaiḥ paṇḍāṁbikā bhūtalē [|| 3*] Āsīdvēṁgīṁdranāmā sakalajananutaḥ kōnakaṇḍrāḍimukhyastasmādbhūkalpavṛkṣassurapatisadṛśō vīrarājaḥ ⟨7⟩ prajātaḥ [|*] tasmātsadvaṁśajātātpaśupatinṛpatiryyatpriyā pōtamāṁbā tābhyāṁ rājēṁdracōḍakṣitipatimahiṣī pa[ṇḍa]māṁbājaniṣṭa [|| 4*] ⟨8⟩ śākābdēśaranāgabhēṁdhugaṇitē puṇyē suyāmyāyanē sēyaṁ cōḍamahīpatēḥ priyatamā paṇḍāṁbikābhūravi [|*]dākṣārāmanivāsinē bhagavatē bhīmēśvarāyā- ⟨9⟩ diśaddīpaṁ dīpramakhaṇḍamujvalaśikhaṁ dharmmārtthamudyanmatiḥ [|| 5*] śakavarṣa 1085 nēṁṭi śrīrājarājasaṁvatsara [1]8 śrāhi dakṣi[ṇāya]nasaṁkrāṁtti nimittamuna velanāṇṭi śrīmanmahā- ⟨10⟩ maṇḍalēśvara kulō[ttu]ṁgacōḍagoṁkkarājula koḍku śrīmanmahāmaṇḍalēśvara rājēṁdracōḍayarājula Arddhāṁgalakṣmīyaina śrīmatu[pa]ṇḍamadēvulu śrībhīmēśvaramāhādēvaraku ⟨11⟩ beṭṭina Akhaṇḍavartti lōhadaṇḍu diviya 1 ṇṭiki bōlu naluvuruṁ būṇṭugā bādabōla • • • vasamunaṁ beṭṭina Inupa·eḍlu 50 ṇṭiki nityapaḍi Ācaṁ- ⟨12⟩ drārkkamu kolavaṁggala tribhuvanāṁkkuśa nē māna 1 likhitaṁ peddanācā • •
+</details>

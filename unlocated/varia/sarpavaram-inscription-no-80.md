@@ -1,0 +1,17 @@
++++
+title = "Sarpavaram inscription (No. 80)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.unlocated.varia.sarpavaram-inscription-no-80`](https://indike.org/pramana/inp.epigraphy.unlocated.varia.sarpavaram-inscription-no-80) · **Language:** `kn`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ © [श्रीमह्çओ]त्सवमुसेयुनाण्डु कॊम्मरा रट्ट- ⟨२⟩ डि[कमु] ऎम्मण्ड्रु नयकुलकु प्र • तिसंव(र)त्स(ं)- ⟨३⟩ रंबुलु दोयण्डेसि वुट्टमुलु प्रसादिचुवारु । ⟨४⟩ नट्टव सोमययय्य राजनराय ⟨५⟩ नित्यपेरायक चॆलुकभू ५ गरवुभुमि ख [४] [मिख]- ⟨६⟩ मेलुनायकमु सेयु मुच्चियक चॆलुक भूमि ख ४ ⟨७⟩ गरवुभूमि ख ४ गानोजु नॆऱियमकु चॆलुकभू- ⟨८⟩ मि ख ५ गरवुभूमि ख ५ [प]डयमुन पे- ⟨९⟩ रियकु चॆलुकभूमि ख ५ गरुवुभूमि ख ४ ⟨१०⟩ मद्दलिय मल्लनिकि चॆलुकभूमि ख ३ गरुवु- ⟨११⟩ भूमि ख ३ शंखमुन लोकनिकि चॆलुकभूमि ख ⟨१२⟩ ३ गरुवुभूमि ख ३ गण्टवाण्डुनु खाहाड्लवाण्ड्रु- ⟨१३⟩ नु [ज]गडवाण्डुनुका बॆरसि चॆलुकभूमि ख ८ ग- ⟨१४⟩ रुवुभूमि ख [८] कासियबूरण्डैन चालु- ⟨१५⟩ क्यसुंदरयाचरिकिं जॆलुकभूमि ख ७ गरु- ⟨१६⟩ वुभूमि ख ७ पिन्नबूरचारिकिं जॆलुकभूमि ⟨१७⟩ ख ५ गरुवुभूमि ख ५ मेडचारिकिं जॆलुकभू- ⟨१८⟩ मि ख ५ [गरु]वुभूमि ख ५ तोडचारिकिं चॆलुकभू- ⟨१९⟩ मि ख ५ गरुवुभूमि ख ५ कॊम्माऱ • • • ं जॆलु- ⟨२०⟩ कभूमि ख ३ गरुवुभूमि ख ३ परमेश्व[रु]न- ⟨२१⟩ [कु] श्रीमह्çओत्सवमुनण्डु शासनलेखुण्डै- ⟨२२⟩ न चॆन्नाचारिकि प्रतिसंवत्सरंबुलु दो·ऎण्डु ⟨२३⟩ वुट्टमुलु प्रसादिंचुवारु • • • • • चॆ- ⟨२४⟩ लुकभूमि ख • गरुवुभूमि [ख] • • • ⟨२५⟩ अ[स्यो]परि न केन चिद्भाधा कर्त्त- ⟨२६⟩ व्या यः करोति स पंचमाहापातक- ⟨२७⟩ युक्तो भवति त[था] चोक्तं भगवता व्या- ⟨२८⟩ सेन स्वदत्ता[ं] परदत्तां वा यो हरेत वसुन्ध- ⟨२९⟩ रां । षष्टिवर्षसहस्रणि विष्ठायां जायते ⟨३०⟩ क्रिमिः ॥ बहुभि[र्]व्वसुधा दत्ता बहुभिश्चानुपालि- ⟨३१⟩ ता । यस्य यस्य यदा भूमिस्तस्य तस्य तदा फल- ⟨३२⟩ मिति ॥ ⟨३३⟩ राजमाचारिकि चॆलुकभूमि खण्डु ५ ⟨३४⟩ अकसाल पोतोजुनकु चॆलुकभूमि ⟨३५⟩ खण्डु ५ ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ © [śrīmahçō]tsavamusēyunāṇḍu kommarā raṭṭa- ⟨2⟩ ḍi[kamu] Emmaṇḍru nayakulaku pra • tisaṁva(ra)tsa(ṁ)- ⟨3⟩ raṁbulu dōyaṇḍēsi vuṭṭamulu prasādicuvāru [|*] ⟨4⟩ naṭṭava sōmayayayya rājanarāya ⟨5⟩ nityapērāyaka celukabhū 5 garavubhumi kha [4] [mikha]- ⟨6⟩ mēlunāyakamu sēyu mucciyaka celuka bhūmi kha 4 ⟨7⟩ garavubhūmi kha 4 gānōju neṟiyamaku celukabhū- ⟨8⟩ mi kha 5 garavubhūmi kha 5 [pa]ḍayamuna pē- ⟨9⟩ riyaku celukabhūmi kha 5 garuvubhūmi kha 4 ⟨10⟩ maddaliya mallaniki celukabhūmi kha 3 garuvu- ⟨11⟩ bhūmi kha 3 śaṁkhamuna lōkaniki celukabhūmi kha ⟨12⟩ 3 garuvubhūmi kha 3 gaṇṭavāṇḍunu khāhāḍlavāṇḍru- ⟨13⟩ nu [ja]gaḍavāṇḍunukā berasi celukabhūmi kha 8 ga- ⟨14⟩ ruvubhūmi kha [8] kāsiyabūraṇḍaina cālu- ⟨15⟩ kyasuṁdarayācarikiṁ jelukabhūmi kha 7 garu- ⟨16⟩ vubhūmi kha 7 pinnabūracārikiṁ jelukabhūmi ⟨17⟩ kha 5 garuvubhūmi kha 5 mēḍacārikiṁ jelukabhū- ⟨18⟩ mi kha 5 [garu]vubhūmi kha 5 tōḍacārikiṁ celukabhū- ⟨19⟩ mi kha 5 garuvubhūmi kha 5 kommāṟa • • • ṁ jelu- ⟨20⟩ kabhūmi kha 3 garuvubhūmi kha 3 paramēśva[ru]na- ⟨21⟩ [ku] śrīmahçōtsavamunaṇḍu śāsanalēkhuṇḍai- ⟨22⟩ na cennācāriki pratisaṁvatsaraṁbulu dō·eṇḍu ⟨23⟩ vuṭṭamulu prasādiṁcuvāru • • • • • ce- ⟨24⟩ lukabhūmi kha • garuvubhūmi [kha] • • • ⟨25⟩ A[syō]pari na kēna cidbhādhā kartta- ⟨26⟩ vyā yaḥ karōti sa paṁcamāhāpātaka- ⟨27⟩ yuktō bhavati ta[thā] cōktaṁ bhagavatā vyā- ⟨28⟩ sēna svadattā[ṁ] paradattāṁ vā yō harēta vasundha- ⟨29⟩ rāṁ [|*] ṣaṣṭivarṣasahasraṇi viṣṭhāyāṁ jāyatē ⟨30⟩ krimiḥ [||*] bahubhi[r]vvasudhā dattā bahubhiścānupāli- ⟨31⟩ tā [|*] yasya yasya yadā bhūmistasya tasya tadā phala- ⟨32⟩ miti [||*] ⟨33⟩ rājamācāriki celukabhūmi khaṇḍu 5 ⟨34⟩ Akasāla pōtōjunaku celukabhūmi ⟨35⟩ khaṇḍu 5 [||*]
+</details>

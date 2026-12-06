@@ -1,0 +1,17 @@
++++
+title = "Draksharama inscription (No. 1308)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.unlocated.varia.draksharama-inscription-no-1308`](https://indike.org/pramana/inp.epigraphy.unlocated.varia.draksharama-inscription-no-1308) · **Language:** `kn`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ लक्ष्मीपतेर्वदनपद्मभुवामधि • • • • • • • • • • क • • डरित्य आसीदशेषगुणलब्धचतु • • • • • • • • • • ⟨२⟩ र्य्य इति काश्यपगोत्रसिंहः [|| १*] तस्य प्रिया • • • • • पुत्री तत्पुत्ररत्नखनिराश्रितकल्पवल्ली मान्या व • • • • • प[ति]- ⟨३⟩ देवतानां पत्नी प्रतीतविभवा भुवि वॆन्नमांबा [|| २*] ताभ्यां प्राभूदगस्त्यस्फुटमतिविमलः पीतविद्यासमुद्रस्सन्मार्गोपार्ज्जितश्री- ⟨४⟩ रतिशयरुचिराराधने चंद्रमौलेः । वैशारद्यं दधाना निजभुजतरसा पर्व्वतौन्नत्यरोधिश्रीमक्कीर्त्तीश्वरोयं निखिलगुणनिधि- ⟨५⟩ र्भ्भीमनार्य्यः प्रियार्य्यः [|| ३*] शाकाब्दानां प्रमाणे जगदुदधिवियच्चंद्रगॆ मासि चैत्रे राहुग्रस्ते शशांके त्रिभुवनविभवे भीमनार्य्यः प्र- ⟨६⟩ दीपं । दाक्षारामेभिरामे स्मदिशति दशदि[क्री*]ख्यातरायूरिनाथ[ः*] श्रीमान्बीमेश्वराय क्षपिततमतमष्टण्डमुच्छैरखण्डं [|| ४*] ⟨७⟩ शकवरुष[ं*]बुलु [१]०४३ स्वस्ति । समस्तभुवनाश्रय श्रीप्रिध्वीवल्लभ माहाराजाधिराज राजपरमेश्वर सत्याश्रयकुलतिल- ⟨८⟩ क(ं) चालुक्याभरण(ं) श्रीमत्त्रीभुवनमल्लदेवर प्रवर्धमानमाचंद्रर्क्कतारकं शीमच्चालुक्यविक्रमसंवत्स ४५ श्रहि गु- ⟨९⟩ द्दवदिनांटि पॆद्दडाकरेमि श्रीभीमेस्वरमाहादेवरकु रायूरि भीमनभट्लु सोमग्रहणनिमित्तमुनं बॆट्टिन अखण्डवर्त्ति लो- ⟨१०⟩ हदण्डुदिविय १ । दीनिकि नचंद्रर्कमु नॆयु सरियिंच्चुवारुगा श्रीभीमेश्वरमहादेवर किलरमुन नावबोल पोलण्डुनु- ⟨११⟩ ं गाटबोल पण्डण्डुनु ऎऱियबोल बादण्डुनुं दलरासि नावनि बॆरसिन बोलु नल्वुरुं बुंटगां गाटबोल पण्डनि अडपु- ⟨१२⟩ न दामबोल ऎऱियनि वसमुनं बॆट्टिन यिनुप·ऎड्लु ५० । दीनिकि नित्यपडि गॊलवंगलवारु त्रिभुवनांक्कुशमुन ⟨१३⟩ [ने मा]न १ । लिखीतं पॆद्दनसरिय |
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ lakṣmīpatērvadanapadmabhuvāmadhi • • • • • • • • • • ka • • ḍaritya Āsīdaśēṣaguṇalabdhacatu • • • • • • • • • • ⟨2⟩ ryya Iti kāśyapagōtrasiṁhaḥ [|| 1*] tasya priyā • • • • • putrī tatputraratnakhanirāśritakalpavallī mānyā va • • • • • pa[ti]- ⟨3⟩ dēvatānāṁ patnī pratītavibhavā bhuvi vennamāṁbā [|| 2*] tābhyāṁ prābhūdagastyasphuṭamativimalaḥ pītavidyāsamudrassanmārgōpārjjitaśrī- ⟨4⟩ ratiśayarucirārādhanē caṁdramaulēḥ [|*] vaiśāradyaṁ dadhānā nijabhujatarasā parvvataunnatyarōdhiśrīmakkīrttīśvarōyaṁ nikhilaguṇanidhi- ⟨5⟩ rbhbhīmanāryyaḥ priyāryyaḥ [|| 3*] śākābdānāṁ pramāṇē jagadudadhiviyaccaṁdrage māsi caitrē rāhugrastē śaśāṁkē tribhuvanavibhavē bhīmanāryyaḥ pra- ⟨6⟩ dīpaṁ [|*] dākṣārāmēbhirāmē smadiśati daśadi[krī*]khyātarāyūrinātha[ḥ*] śrīmānbīmēśvarāya kṣapitatamatamaṣṭaṇḍamucchairakhaṇḍaṁ [|| 4*] ⟨7⟩ śakavaruṣa[ṁ*]bulu [1]043 svasti [|*] samastabhuvanāśraya śrīpridhvīvallabha māhārājādhirāja rājaparamēśvara satyāśrayakulatila- ⟨8⟩ ka(ṁ) cālukyābharaṇa(ṁ) śrīmattrībhuvanamalladēvara pravardhamānamācaṁdrarkkatārakaṁ śīmaccālukyavikramasaṁvatsa 45 śrahi gu- ⟨9⟩ ddavadināṁṭi peddaḍākarēmi śrībhīmēsvaramāhādēvaraku rāyūri bhīmanabhaṭlu sōmagrahaṇanimittamunaṁ beṭṭina Akhaṇḍavartti lō- ⟨10⟩ hadaṇḍudiviya 1 [|*] dīniki nacaṁdrarkamu neyu sariyiṁccuvārugā śrībhīmēśvaramahādēvara kilaramuna nāvabōla pōlaṇḍunu- ⟨11⟩ ṁ gāṭabōla paṇḍaṇḍunu Eṟiyabōla bādaṇḍunuṁ dalarāsi nāvani berasina bōlu nalvuruṁ buṁṭagāṁ gāṭabōla paṇḍani Aḍapu- ⟨12⟩ na dāmabōla Eṟiyani vasamunaṁ beṭṭina yinupa·eḍlu 50 [|*] dīniki nityapaḍi golavaṁgalavāru tribhuvanāṁkkuśamuna ⟨13⟩ [nē mā]na 1 [|*] likhītaṁ peddanasariya |
+</details>

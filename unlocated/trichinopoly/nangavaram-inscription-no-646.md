@@ -1,0 +1,17 @@
++++
+title = "Nangavaram inscription (No. 646)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.unlocated.trichinopoly.nangavaram-inscription-no-646`](https://indike.org/pramana/inp.epigraphy.unlocated.trichinopoly.nangavaram-inscription-no-646) · **Language:** `ta`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ स्वस्ति श्री ॥ कॊप्परकॆ सरिवन्म ऱ्कु याण्टु १० - वतु तॆऩ्करै तॆवताऩ ब्रह्मदेय मऱिञ्चियच्चतु र्व्वे तिमङ्कल[त्*]तु मऱवऩिचरत्तु पॆरुमाऩटिकळुक्कु इव्वूर् पॆरु- ⟨२⟩ ङ्कुऱि सभै यॊम् चॆम्पियऩ् इरुक्कुवॆळारान पूति परान्तकऩार् तॆवियरान चॊऴ[प्*]पॆरुऩ्तॆवियाराऩ प्[ऎ]ऱऩङ्कै तिरुप्पिऱऩ्त नाळ् सूर्य्यग्रह्(आ)णमाह उद कम्पण्णि पॆरुमाऩ[टि]कळ् मॆलॆ- ⟨३⟩ ऱ्ऱिऩ माऱ्ऱिलि चॆम्पॊऩ् आयिरत् तॆण्पतिन् कऴञ्चु आति चण्डिश [र्*] तिरु[क्*]कैयाऱ् तिरक्कॊण्टु शन्त्रादि त्तवर् ऐ उपैयम् चॆलुत्त ऒट्टिकुटुत्त ऊऱ्पटि निलम् ३ - इऩाल् कुऴि पतिनालायिरमुम् अमुतु तिरुविऴा ⟨४⟩ अऱ्चऩैकळुक्कु निवन्त मट्[ऐ]त्तुक्कॊळ्ळ इऱ् ऐ युम् ऎच्चॊऱुम् वॆट्[टि] व्[ऎ]तिऩैयु[म्*] ऎऱ्पॆऱ्पट्ट[ऩ]वुम् इऱैयिलि इऱुत्तुक्कुटुक्क इचैन्तु ना[लु*] सि मैयुम् वकुति कु[ऱि*]त्तु• [चा]ट् पिटित्तुक्कॊ[ण्टु] पॊऩ्ऩुक्कु ⟨५⟩ कुटुत्त निलत्तुक्कु किऴ्पाऱ्कॆल्लै मतुरा न्त कवतिक्कु मॆऱ्कुन् तॆऩ्पाऱ्कॆल्[लै] इप्पॆरुमानटिकळ् तॆवतानत्तु चूलक्कल् वरम्पु[क्*]कु वटक्कुम् मॆल्पाऱ्कॆल्लै [न]ङ्कैकुटिप् पॆरुमाऩटिकळ् तॆवताऩत्तुक्कु किऴक्कुम् [व]टपाऱ्कॆल्- ⟨६⟩ लै पॊऩ्ऩॊटै परमॆचुर निलत्तुक्कुत् तॆऱ्कुन् तॊतवत्तिवतिक्कु किऴक्कु परमॆचुर वाक्कालुक्कुत् तॆऱ्कु किऴ्पाऱ्कॆल्लै इप्पॆरुमाऩ[टि]कळ् तॆवताऩत्तु चुऱ्ऱु वाक्कालुक्कु मॆऱ्कुन् तॆऱ्कॆल्लै चिपूति- ⟨७⟩ वाक्कालुक्कुत् तॆऱ्कु इव्विचैन्त पॆरुना[ऩ्]कॆल्लैयि लकप्पट्ट उण्निल[म्*] उऴिविऩ्ऱि इऩ्निल [ऊ]ऱ्पट मुऩ्ऱरैक्कुम् इप्पॆरुमाऩटिक ळिऱैअऱियक्कटवरिल्लराकवुम् । इऱैकाट्टिऩारैत् तण्टम् पऩ्मा- ⟨८⟩ हेश्व रर् इऩ्निल मऱि[न्]तु आयिरम् पॊऩ् कॊण्टुम् इऩ्निल मिऱैयिल् अऩुपॊविक्कप् पॊऩ् ऩुपैयङ्कॊण्टु कूट्टक् कुऱैवऱक् कूटिइरुन्तु पणिप्पणियाल् पणित्तु कल्मॆल् वॆट्टिक्कुटुत्तॊम् इव्वऱिञ्चिय
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ svasti śrī [||*] kopparake sarivanma ṟku yāṇṭu 10 - vatu teṉkarai tevatāṉa brahmadēya maṟiñciyaccatu rvvē timaṅkala[t*]tu maṟavaṉicarattu perumāṉaṭikaḷukku Ivvūr peru- ⟨2⟩ ṅkuṟi sabhai yom cempiyaṉ Irukkuveḷārāna pūti parāntakaṉār teviyarāna coḻa[p*]peruṉteviyārāṉa p[e]ṟaṉaṅkai tiruppiṟaṉta nāḷ sūryyagrah(ā)ṇamāha Uda kampaṇṇi perumāṉa[ṭi]kaḷ mele- ⟨3⟩ ṟṟiṉa māṟṟili cempoṉ Āyirat teṇpatin kaḻañcu Āti caṇḍiśa [r*] tiru[k*]kaiyāṟ tirakkoṇṭu śantrādi ttavar ai Upaiyam celutta Oṭṭikuṭutta Ūṟpaṭi nilam 3 - Iṉāl kuḻi patinālāyiramum Amutu tiruviḻā ⟨4⟩ Aṟcaṉaikaḷukku nivanta maṭ[ai]ttukkoḷḷa Iṟ ai yum Eccoṟum veṭ[ṭi] v[e]tiṉaiyu[m*] Eṟpeṟpaṭṭa[ṉa]vum Iṟaiyili Iṟuttukkuṭukka Icaintu nā[lu*] si maiyum vakuti ku[ṟi*]ttu• [cā]ṭ piṭittukko[ṇṭu] poṉṉukku ⟨5⟩ kuṭutta nilattukku kiḻpāṟkellai maturā nta kavatikku meṟkun teṉpāṟkel[lai] Ipperumānaṭikaḷ tevatānattu cūlakkal varampu[k*]ku vaṭakkum melpāṟkellai [na]ṅkaikuṭip perumāṉaṭikaḷ tevatāṉattukku kiḻakkum [va]ṭapāṟkel- ⟨6⟩ lai poṉṉoṭai paramecura nilattukkut teṟkun totavattivatikku kiḻakku paramecura vākkālukkut teṟku kiḻpāṟkellai Ipperumāṉa[ṭi]kaḷ tevatāṉattu cuṟṟu vākkālukku meṟkun teṟkellai cipūti- ⟨7⟩ vākkālukkut teṟku Ivvicainta perunā[ṉ]kellaiyi lakappaṭṭa Uṇnila[m*] Uḻiviṉṟi Iṉnila [ū]ṟpaṭa muṉṟaraikkum Ipperumāṉaṭika ḷiṟaiaṟiyakkaṭavarillarākavum [|*] Iṟaikāṭṭiṉārait taṇṭam paṉmā- ⟨8⟩ hēśva rar Iṉnila maṟi[n]tu Āyiram poṉ koṇṭum Iṉnila miṟaiyil Aṉupovikkap poṉ ṉupaiyaṅkoṇṭu kūṭṭak kuṟaivaṟak kūṭiiruntu paṇippaṇiyāl paṇittu kalmel veṭṭikkuṭuttom Ivvaṟiñciya
+</details>

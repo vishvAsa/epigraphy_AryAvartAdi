@@ -1,0 +1,17 @@
++++
+title = "Kantavara inscription (No. 230)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.unlocated.varia.kantavara-inscription-no-230`](https://indike.org/pramana/inp.epigraphy.unlocated.varia.kantavara-inscription-no-230) · **Language:** `kn` · **Date:** 1432
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ स्वस्ति । नमस्तुंगशिरस्तुंबिचंद्रचामरचारवे । त्त्रैलोक्य नगरारंभ- ⟨२⟩ मूलस्तंभाय शंभवे || स्वस्ति श्री [||] शकवरुष १३५५ नॆय प्रमा- ⟨३⟩ दि संवत्सरद आशाढ शु ११ लू श्री मं[न्म]हा राजाधिराज राजपरमे- ⟨४⟩ श्वर श्री वीरप्रताप देवराय महारायर निरूपदिं देवराज वॊडॆय- ⟨५⟩ रु मंगलूर राज्यव प्रतिपालिसुत्तं यिहल्लि आवर आग्ञाधारकरुम- ⟨६⟩ प्प मंगलूर प्रधान देवर्सरू आवर तमंदिरु बिदिरॆय नाळुव तिं- ⟨७⟩ मर्सरू कांतारद बडगण मठद राजराजेश्वर तीर्थ्थ श्रीपादंगळ ⟨८⟩ [भिक्षा] स्वास्थॆगॆ कॊट्ट [व्रु]त्तिय शिलाशासनद क्रमवॆंतॆंदरॆ कांता- ⟨९⟩ रद नाडॊळगॆ सालिय बळिय सुळकांतुविन आळिय पीलुम- ⟨१०⟩ ठ देवरुसॆट्टिय ब्रंहदाय मूलद भूमि वुळ्ळिरडियंब ⟨११⟩ बॆट्टिन गद्दॆगळु सगरॆयॆंब बागिलगद्दॆ बियलॊळगॆ पुळॆमर- ⟨१२⟩ नॆंब ग[द्दॆ] विक्रांत[वॆ]ंब गद्दॆ कळॆयितथॆ ऎंब गद्दॆ बिप्पितिमरु ऎंब ग- ⟨१३⟩ द्दॆय बॆ[ट्टु] बियलु बित्तुव बिदॆकारु मुडिताडॆ ऒ ३० र लॆक्कद मूडॆ १७ ⟨१४⟩ हदिनेळु मूडॆ गद्दॆ अदक्कॆ सलुव मनॆ बावि तोट तॆंगिनमर हलसिनमर यी ⟨१५⟩ भूमिगॆ सलुव कॆरॆ मॊरॆ सह यिदक्कॆ सलुव समुदाय गं [९]७ || कं सिद्धाय कं- ⟨१६⟩ दाय २ कं १७ हदिनेळु हॊंननू राज[श्री] राजेश्वर तीर्थ्थ श्रीपदंगळ भव्य ⟨१७⟩ स्वास्थॆगॆ सहिरंण्योधक दनधारा पूर्व्वकवागि आचंद्रार्क्क स्थायिया- ⟨१८⟩ गि सर्व्वमान्यवागि कॊट्टॆ·उ यिदक्कॆ आकांत्तारद हदिनारर कट्ट[ळॆ]यवर वचन ⟨१९⟩ कांतेशरदवरु साक्षि । देवरसन बरह तिंमर्सन बरह । यि धर्ंम्म ⟨२०⟩ अ (व)ळु[पॆ]दवरिगॆ वारणासियलु साविर कविलॆगळ कॊंद दोश || दानपा- ⟨२१⟩ लनयम्वदि दानाच्छ्रेयनु पालनं । दानात्सर्ग्गमवाप्नोति पालनादच्यु- ⟨२२⟩ तं पदं ||
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ svasti [|*] namastuṁgaśirastuṁbicaṁdracāmaracāravē [|*] ttrailōkya nagarāraṁbha- ⟨2⟩ mūlastaṁbhāya śaṁbhavē || svasti śrī [||] śakavaruṣa 1355 neya pramā- ⟨3⟩ di saṁvatsarada Āśāḍha śu 11 lū śrī maṁ[nma]hā rājādhirāja rājaparamē- ⟨4⟩ śvara śrī vīrapratāpa dēvarāya mahārāyara nirūpadiṁ dēvarāja voḍeya- ⟨5⟩ ru maṁgalūra rājyava pratipālisuttaṁ yihalli Āvara Āgñādhārakaruma- ⟨6⟩ ppa maṁgalūra pradhāna dēvarsarū Āvara tamaṁdiru bidireya nāḷuva tiṁ- ⟨7⟩ marsarū kāṁtārada baḍagaṇa maṭhada rājarājēśvara tīrththa śrīpādaṁgaḷa ⟨8⟩ [bhikṣā] svāsthege koṭṭa [vru]ttiya śilāśāsanada kramaveṁteṁdare kāṁtā- ⟨9⟩ rada nāḍoḷage sāliya baḷiya suḷakāṁtuvina Āḷiya pīluma- ⟨10⟩ ṭha dēvaruseṭṭiya braṁhadāya mūlada bhūmi vuḷḷiraḍiyaṁba ⟨11⟩ beṭṭina gaddegaḷu sagareyeṁba bāgilagadde biyaloḷage puḷemara- ⟨12⟩ neṁba ga[dde] vikrāṁta[ve]ṁba gadde kaḷeyitathe Eṁba gadde bippitimaru Eṁba ga- ⟨13⟩ ddeya be[ṭṭu] biyalu bittuva bidekāru muḍitāḍe O 30 ra lekkada mūḍe 17 ⟨14⟩ hadinēḷu mūḍe gadde Adakke saluva mane bāvi tōṭa teṁginamara halasinamara yī ⟨15⟩ bhūmige saluva kere more saha yidakke saluva samudāya gaṁ [9]7 || kaṁ siddhāya kaṁ- ⟨16⟩ dāya 2 kaṁ 17 hadinēḷu hoṁnanū rāja[śrī] rājēśvara tīrththa śrīpadaṁgaḷa bhavya ⟨17⟩ svāsthege sahiraṁṇyōdhaka danadhārā pūrvvakavāgi Ācaṁdrārkka sthāyiyā- ⟨18⟩ gi sarvvamānyavāgi koṭṭe·u yidakke Ākāṁttārada hadinārara kaṭṭa[ḷe]yavara vacana ⟨19⟩ kāṁtēśaradavaru sākṣi [|*] dēvarasana baraha tiṁmarsana baraha [|*] yi dharṁmma ⟨20⟩ A (va)ḷu[pe]davarige vāraṇāsiyalu sāvira kavilegaḷa koṁda dōśa || dānapā- ⟨21⟩ lanayamvadi dānācchrēyanu pālanaṁ [|*] dānātsarggamavāpnōti pālanādacyu- ⟨22⟩ taṁ padaṁ ||
+</details>

@@ -1,0 +1,17 @@
++++
+title = "Tanjore inscription (No. 51)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.unlocated.varia.tanjore-inscription-no-51`](https://indike.org/pramana/inp.epigraphy.unlocated.varia.tanjore-inscription-no-51) · **Language:** `ta`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ शुभमस्तु स्वस्ति ॥ श्रीमन्महामण्डले चुरऩ् [हरिरायविभा]टन् पा षैक्कुत् तप्पुवरायर् कण्टऩ् मुवरायर् कण्टऩ् कण्टनाटु कॊण्टु कॊण्टनाटु कुटाताऩ् पूऱुवतॆक्षण पश्चिम [ उत्त र ] समुत्रा तिपति श्रीविरप्पिऱताप विरनर सिंह तॆव क्ड़्ष्णतेवमा हा रा यर् प्ड़्थिविराज्यम् पण्णिअरुळानिऩ्ऱ शकाप्तम् ⟨२⟩ १४३५ - ऩ्मॆल् चॆल्लानिऩ्ऱ [श्रीमुखसम्व]त्सर त्तु सिं हना••• ••• युम् चुक्किऱवारमुम् पॆऱ्ऱ इरॆवतिन क्षत्र त्तु नाळ् तिरुविरिञ्चिपुरम् उटैयार् वऴित्तुणै[ना]यिऩार् श्रीपण्टारत्तार् वण्टुवरापतिनाट्टु तिरुविरिञ्चिपुरम् कॊपालचॆट्टियळिल् ऎऴुम्पॊक्ककॊऩ् पच्चैनायऩ् काग्कैय कच्चिप्पॆरुमाळ्चॆट्टिया- ⟨३⟩ [प्]पर्[चॊ]ऴक्कॊऩ्••••• माळ् कारक••• ••• ण्टाऩ् कॊपाल•• ळुक्कुम् तिरुच्चान्तु उपयम् कुटुत्तपटि उटैयार्•• णैनयिऩार् तिरुनाळ् न•• क्कुम् इऩिमॆल् वरुकिऱ नाळुक्कुम् तिरुनाळ् [ऒ]ऩ्ऱुक्कु कट्टळै एऴान्तिरुनाळुक्कु तिरुच्चान्तु मुक्कऴञ्चुम् ऒऩ्पतान्तिरु- ⟨४⟩ ना••••• ऴु कऴञ्चुम्••••• तिरुनाळुक्कु उपैयम् मुक्कुऱुणि अमुतुपटियुम् [तिरुनाळ्] तिरुनाळ्तॊऱुम् इम्मरिचाति चन्ति•••• त्तिवरक्कटवर्कळ् आकवुम् इतुक्कु इयातॊरुवर् अकितम् पण्णिऩवर्कळ् गङ् कैक्करैयिल् काराम्पचुवैक् कॊऩ्ऱ पावत्तिलॆ पॊकक्कट- ⟨५⟩ •••• इप्पटिक्कु श्रीमन् तिरुवुण्णाऴिकै स पैयॊ[म्]••• •• श्वररक्षै इवै तॆक्षिणा मूर् त्ति भट्टन् ऎऴुत्तु इवै पालऩुक्कु इऱङ्किऩनम्पि ऎऴुत्तु इवै पॆरियना•• ऎऴुत्तु इवै तिरुच्चिऱ्ऱम्पलपट्टर् ऎऴुत्तु इवै चैवातिरायर् ऎऴुत्तु इवै वऴित्तुणैनम्पि ऎऴुत्तु ⟨६⟩ इवै तऴुवक्कुऴैन्ताम्पट्टर् ऎऴुत्तु इवै माऱ्क सहा यपट्टर्••• प अरचपट्टर् ऎऴुत्तु इवै अप्पराऩ्[प*]ट्टर् ऎऴुत्तु इवै चमैयमन्तिरि ऎऴुत्तु इवै कॊयिल्कणक्कु मणिमङ्कलमुटैयार् अणळच्चि ऎऴुत्तु इवै कॊयिल्कणक्कु पॆरुम्पूतूरुटैयार् चिङ्कळरायर् ऎऴुत्तु ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ śubhamastu svasti [||*] śrīmanmahāmaṇḍalē curaṉ [harirāyavibhā]ṭan pā ṣaikkut tappuvarāyar kaṇṭaṉ muvarāyar kaṇṭaṉ kaṇṭanāṭu koṇṭu koṇṭanāṭu kuṭātāṉ pūṟuvatekṣaṇa paścima [ Utta ra ] samutrā tipati śrīvirappiṟatāpa viranara siṁha teva kṛṣṇatēvamā hā rā yar pṛthivirājyam paṇṇiaruḷāniṉṟa śakāptam ⟨2⟩ 1435 - ṉmel cellāniṉṟa [śrīmukhasamva]tsara ttu siṁ hanā••• ••• yum cukkiṟavāramum peṟṟa Irevatina kṣatra ttu nāḷ tiruviriñcipuram Uṭaiyār vaḻittuṇai[nā]yiṉār śrīpaṇṭārattār vaṇṭuvarāpatināṭṭu tiruviriñcipuram kopālaceṭṭiyaḷil Eḻumpokkakoṉ paccaināyaṉ kāgkaiya kaccipperumāḷceṭṭiyā- ⟨3⟩ [p]par[co]ḻakkoṉ••••• māḷ kāraka••• ••• ṇṭāṉ kopāla•• ḷukkum tiruccāntu Upayam kuṭuttapaṭi Uṭaiyār•• ṇainayiṉār tirunāḷ na•• kkum Iṉimel varukiṟa nāḷukkum tirunāḷ [o]ṉṟukku kaṭṭaḷai Ēḻāntirunāḷukku tiruccāntu mukkaḻañcum Oṉpatāntiru- ⟨4⟩ nā••••• ḻu kaḻañcum••••• tirunāḷukku Upaiyam mukkuṟuṇi Amutupaṭiyum [tirunāḷ] tirunāḷtoṟum Immaricāti canti•••• ttivarakkaṭavarkaḷ Ākavum Itukku Iyātoruvar Akitam paṇṇiṉavarkaḷ gaṅ kaikkaraiyil kārāmpacuvaik koṉṟa pāvattile pokakkaṭa- ⟨5⟩ •••• Ippaṭikku śrīman tiruvuṇṇāḻikai sa paiyo[m]••• •• śvararakṣai Ivai tekṣiṇā mūr tti bhaṭṭan Eḻuttu Ivai pālaṉukku Iṟaṅkiṉanampi Eḻuttu Ivai periyanā•• Eḻuttu Ivai tirucciṟṟampalapaṭṭar Eḻuttu Ivai caivātirāyar Eḻuttu Ivai vaḻittuṇainampi Eḻuttu ⟨6⟩ Ivai taḻuvakkuḻaintāmpaṭṭar Eḻuttu Ivai māṟka sahā yapaṭṭar••• pa Aracapaṭṭar Eḻuttu Ivai Apparāṉ[pa*]ṭṭar Eḻuttu Ivai camaiyamantiri Eḻuttu Ivai koyilkaṇakku maṇimaṅkalamuṭaiyār Aṇaḷacci Eḻuttu Ivai koyilkaṇakku perumpūtūruṭaiyār ciṅkaḷarāyar Eḻuttu [||*]
+</details>

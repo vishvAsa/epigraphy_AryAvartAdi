@@ -1,0 +1,17 @@
++++
+title = "Draksharama inscription (No. 1153)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.unlocated.varia.draksharama-inscription-no-1153`](https://indike.org/pramana/inp.epigraphy.unlocated.varia.draksharama-inscription-no-1153) · **Language:** `und`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ ¿ जयति विनयवर्त्ती त्यागसत्यप्रसू तस्थिरतरगुणलक्ष्मी[र्*]द्धर्म्मनिर्म्माणदक्षः निजविशदयश[ः*] श्री • • • • • • • • • • ⟨२⟩ म केस्मिन्निजवंशवारिधिलसच्छीतांशुरंसस्थलभ्राजद्वीररमारिरंसुरनघ[*ः] श्रीबुद्धवर्म्मा नृपः जि • • • भुजासिखण्डितरिपुस्तोम • • • • • • • • • • ⟨३⟩ नी दानसमुद्र इत्यतुलितप्रख्यातनामोन्नतः [॥ *२] तद्वंशजेष्वथगुणव्रजसंयुतेघ गच्छत्स्वनेकधरणीजनवल्लभेषु । श्रीकोण्ड्यदेस[टि]रभूद्विपुलेषु तेषु श्री- ⟨४⟩ दुर्ज्जयान्वयलसद्गृहरत्नदीपः [॥ ३*] कण्ड्रवाडिविषयंच्च स कोण्डः कोनराष्ट्रमलभद्दलितारिः । राजलांच्छनसमुन्नतमुद्यद्राजभीमधरणीश्वररत्नात् [॥ ४*] तस्मात् ख्यात- ⟨५⟩ विचारश्च जातः पोतस्सुतोत्तमः । तस्यानुजो महातेजा भीमो भिमपराक्रमः [॥ ५*] रायः कोण्डोनखोगण्डः केतः [पोत]स्सुतोत्तमः । बादः पशुपतिर्ग्गुण्ड इत्यासुस्तनया- ⟨६⟩ स्ततः [॥ ६*] तत्रासीन्महनीयकीर्त्तिलतिकाकंद्दालवालोल्लसत्सौजन्यादिमहागुणैकवसतिः श्रीकोनपोतः कृती । जित्वा यस्त्रिकलिंग्गवल्लभमह्çओ राजेंद्रचोडाय वै प्रादा- ⟨७⟩ द्दुर्ज्जयवंशराजतिलकः कालिंगगण्डद्विपान् [॥ ७*] यः कुलोत्तुंग्गचोडस्य कारुण्येनालभद्विभुः । वेंग्गींद्रनामदेयं च वेंगीग्रामसहस्रकं [॥ ८*] तस्य जेष्ठो महातेजा राजराज- ⟨८⟩ नृपोत्तमः । तत्पुत्रः पोतभूपालश्शत्रुहंत्ताभवद्भुवि [॥ ९*] पुत्रौ तस्य यशोधनस्यसुमतेः पोतस्य चूडामणेर्भ्भूप • • व दुर्ज्जयान्वयवतां श्रीराजराजाधिपः । तोण्ड- ⟨९⟩ • • रितो • येष्ववधिक[ः*] क्रूरारिनिर्द्दारणस्तोण्डश्चण्ड[प]राक्रमो वितनुते कीर्त्त्यानघोर्व्वीम्मुदा [॥ १०*] लक्ष्मीरिव प्रियतमा • • • • • व शश्वदुरगाधिपभूषणस्य पेद्दांबिकास्य धरणीश्व- ⟨१०⟩ • • • • • • • • • • निजकुलांबुधिचंद्रलेखा । जातः प्रताप • • • • •
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ ¿ jayati vinayavarttī tyāgasatyaprasū tasthirataraguṇalakṣmī[r*]ddharmmanirmmāṇadakṣaḥ nijaviśadayaśa[ḥ*] śrī • • • • • • • • • • ⟨2⟩ ma kēsminnijavaṁśavāridhilasacchītāṁśuraṁsasthalabhrājadvīraramāriraṁsuranagha[*ḥ] śrībuddhavarmmā nṛpaḥ ji • • • bhujāsikhaṇḍitaripustōma • • • • • • • • • • ⟨3⟩ nī dānasamudra Ityatulitaprakhyātanāmōnnataḥ [|| *2] tadvaṁśajēṣvathaguṇavrajasaṁyutēgha gacchatsvanēkadharaṇījanavallabhēṣu | śrīkoṇḍyadēsa[ṭi]rabhūdvipulēṣu tēṣu śrī- ⟨4⟩ durjjayānvayalasadgṛharatnadīpaḥ [|| 3*] kaṇḍravāḍiviṣayaṁcca sa koṇḍaḥ kōnarāṣṭramalabhaddalitāriḥ | rājalāṁcchanasamunnatamudyadrājabhīmadharaṇīśvararatnāt [|| 4*] tasmāt khyāta- ⟨5⟩ vicāraśca jātaḥ pōtassutōttamaḥ | tasyānujō mahātējā bhīmō bhimaparākramaḥ [|| 5*] rāyaḥ koṇḍōnakhōgaṇḍaḥ kētaḥ [pōta]ssutōttamaḥ | bādaḥ paśupatirgguṇḍa Ityāsustanayā- ⟨6⟩ stataḥ [|| 6*] tatrāsīnmahanīyakīrttilatikākaṁddālavālōllasatsaujanyādimahāguṇaikavasatiḥ śrīkōnapōtaḥ kṛtī | jitvā yastrikaliṁggavallabhamahçō rājēṁdracōḍāya vai prādā- ⟨7⟩ ddurjjayavaṁśarājatilakaḥ kāliṁgagaṇḍadvipāN [|| 7*] yaḥ kulōttuṁggacōḍasya kāruṇyēnālabhadvibhuḥ | veṁggīṁdranāmadēyaṁ ca vēṁgīgrāmasahasrakaṁ [|| 8*] tasya jēṣṭhō mahātējā rājarāja- ⟨8⟩ nṛpōttamaḥ [|*] tatputraḥ pōtabhūpālaśśatruhaṁttābhavadbhuvi [|| 9*] putrau tasya yaśōdhanasyasumatēḥ pōtasya cūḍāmaṇērbhbhūpa • • va durjjayānvayavatāṁ śrīrājarājādhipaḥ | toṇḍa- ⟨9⟩ • • ritō • yēṣvavadhika[ḥ*] krūrārinirddāraṇastoṇḍaścaṇḍa[pa]rākramō vitanutē kīrttyānaghōrvvīmmudā [|| 10*] lakṣmīriva priyatamā • • • • • va śaśvaduragādhipabhūṣaṇasya peddāṁbikāsya dharaṇīśva- ⟨10⟩ • • • • • • • • • • nijakulāṁbudhicaṁdralēkhā | jātaḥ pratāpa • • • • •
+</details>

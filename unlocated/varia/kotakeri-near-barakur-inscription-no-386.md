@@ -1,0 +1,17 @@
++++
+title = "Kotakeri Near Barakur inscription (No. 386)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.unlocated.varia.kotakeri-near-barakur-inscription-no-386`](https://indike.org/pramana/inp.epigraphy.unlocated.varia.kotakeri-near-barakur-inscription-no-386) · **Language:** `kn`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ श्री श्रीगणाधिपतये नम[ः |*] श्रीसरस्वत्यॆ नम[ः |*] श्रीगुरुभ्यो ⟨२⟩ [नमः] निर्विघ्नमस्तु । नमस्तुंगशिरस्तुंबिचंद्रचामरचारवे । ⟨३⟩ त्रयिलोक्यनगरारंभमूलस्तंभाय संभवे ॥ स्वस्ति श्री ॥ ⟨४⟩ विजयादुभुदय शालिवाहन शकवरुष १४[९]० त्तु सं- ⟨५⟩ द वर्त्तमान सुकल संवत्सरद कार्त्तिक शुध १२ सोमवार श्री- ⟨६⟩ म[त्]महाराज राजाधिराज राजपरमेश्वर श्रीवीरप्रता[प] ⟨७⟩ श्रीसदाशिवरायमहारायरु विजॆयनागरद सिंह्वासनदि- ⟨८⟩ ं प्रतिपालिसुव कालदिं दवर निरुपदिंद दळवायि[लिं]- ⟨९⟩ गर्सरा[ज]वॊडॆयरु बारकूरराज्यव नाळुव कालदल्लि को- ⟨१०⟩ टियकेरिय पंचलिंगदेवर मुंभागद करॆय मूडक[डॆ]- ⟨११⟩ यल्लि • • • • • य अ[किल]सॆटिय मॊंमगळ मग ⟨१२⟩ अनाड तिरुमसॆटि [मॆकॆ मकि] धर्(ं)मव माडिद • • • • • ⟨१३⟩ क • • अक्कॆ मू ३० सनिवारद यॆंणॆ अक्कि मु १३ • ⟨१४⟩ • • • • • • • • • • बॆल्लक्कॆ अक्कि मु ४ उभयं मु • ⟨१५⟩ • ई बाळ विवर ब्रंह्मुरग्रामद पडुवभागिय • • • ⟨१६⟩ • यि बाळ [च]तुसीमॆ मूडलु तोटद बॆट्टिं पडुवलु ⟨१७⟩ तॆंक[लु] मय्यक्कळ गडिंद बडगलु पडुवलु हॊळॆयिंद ⟨१८⟩ [मू]डलु बडगलु मठद हॆदारियिं तॆंकलु यिंती नाल्कुग- ⟨१९⟩ डियिंद बडग तॆंकलु बित्तुव गदॆ ह २[६] कॆ कोटॆयकेरिय ⟨२०⟩ • • • गॆ गदॆ वरह ग १३ कळदु मठकॆ सुद अकि मु ५४ म- ⟨२१⟩ • • रहादियवॊळगॆ पंचाम्ड़्तद बाळिन कॊळकॆ गदॆ मु ⟨२२⟩ ६ • गॆ अक्कि मु • • अंतु तॆरु देवस्व कळदु अकि मुडि • • • ⟨२३⟩ र्थ्थपरित्सेदवागि कॊंडु मूलपरित्सेदवागि स[हिरण्योद]- ⟨२४⟩ कधारापुर्व्वकवागि धारॆय नॆरद बाळु । यी ध(ं)र्मवनु ⟨२५⟩ आचंद्रार्कवागि नडसिबहरु । यी ध(ं)र्मकॆ आरॊब्बरु ⟨२६⟩ अळुपिदरॆ कासिक्षेत्रदलि कविलॆय कॊंद पापकॆ होहरु ⟨२७⟩ मंगळ महाश्री श्री
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ śrī śrīgaṇādhipatayē nama[ḥ |*] śrīsarasvatye nama[ḥ |*] śrīgurubhyō ⟨2⟩ [namaḥ] nirvighnamastu [|*] namastuṁgaśirastuṁbicaṁdracāmaracāravē [|*] ⟨3⟩ trayilōkyanagarāraṁbhamūlastaṁbhāya saṁbhavē [||*] svasti śrī [||*] ⟨4⟩ vijayādubhudaya śālivāhana śakavaruṣa 14[9]0 ttu saṁ- ⟨5⟩ da varttamāna sukala saṁvatsarada kārttika śudha 12 sōmavāra śrī- ⟨6⟩ ma[t]mahārāja rājādhirāja rājaparamēśvara śrīvīrapratā[pa] ⟨7⟩ śrīsadāśivarāyamahārāyaru vijeyanāgarada siṁhvāsanadi- ⟨8⟩ ṁ pratipālisuva kāladiṁ davara nirupadiṁda daḷavāyi[liṁ]- ⟨9⟩ garsarā[ja]voḍeyaru bārakūrarājyava nāḷuva kāladalli kō- ⟨10⟩ ṭiyakēriya paṁcaliṁgadēvara muṁbhāgada kareya mūḍaka[ḍe]- ⟨11⟩ yalli • • • • • ya A[kila]seṭiya moṁmagaḷa maga ⟨12⟩ Anāḍa tirumaseṭi [meke maki] dhar(ṁ)mava māḍida • • • • • ⟨13⟩ ka • • Akke mū 30 sanivārada yeṁṇe Akki mu 13 • ⟨14⟩ • • • • • • • • • • bellakke Akki mu 4 Ubhayaṁ mu • ⟨15⟩ • Ī bāḷa vivara braṁhmuragrāmada paḍuvabhāgiya • • • ⟨16⟩ • yi bāḷa [ca]tusīme mūḍalu tōṭada beṭṭiṁ paḍuvalu ⟨17⟩ teṁka[lu] mayyakkaḷa gaḍiṁda baḍagalu paḍuvalu hoḷeyiṁda ⟨18⟩ [mū]ḍalu baḍagalu maṭhada hedāriyiṁ teṁkalu yiṁtī nālkuga- ⟨19⟩ ḍiyiṁda baḍaga teṁkalu bittuva gade ha 2[6] ke kōṭeyakēriya ⟨20⟩ • • • ge gade varaha ga 13 kaḷadu maṭhake suda Aki mu 54 ma- ⟨21⟩ • • rahādiyavoḷage paṁcāmṛtada bāḷina koḷake gade mu ⟨22⟩ 6 • ge Akki mu • • Aṁtu teru dēvasva kaḷadu Aki muḍi • • • ⟨23⟩ rththaparitsēdavāgi koṁḍu mūlaparitsēdavāgi sa[hiraṇyōda]- ⟨24⟩ kadhārāpurvvakavāgi dhāreya nerada bāḷu [|*] yī dha(ṁ)rmavanu ⟨25⟩ Ācaṁdrārkavāgi naḍasibaharu [|*] yī dha(ṁ)rmake Ārobbaru ⟨26⟩ Aḷupidare kāsikṣētradali kavileya koṁda pāpake hōharu ⟨27⟩ maṁgaḷa mahāśrī śrī
+</details>

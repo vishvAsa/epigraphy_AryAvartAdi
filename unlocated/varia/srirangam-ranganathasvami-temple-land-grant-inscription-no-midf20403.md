@@ -1,0 +1,17 @@
++++
+title = "Śrīraṅgam Raṅganāthasvāmi Temple land grant inscription (No. 392)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.unlocated.varia.srirangam-ranganathasvami-temple-land-grant-inscription-no-midf20403`](https://indike.org/pramana/inp.epigraphy.unlocated.varia.srirangam-ranganathasvami-temple-land-grant-inscription-no-midf20403) · **Language:** `und`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ • • • • • मेश्वर मूरुरायरगंड अरिरायविभाड अष्टदिक्कुराय मनोभयंकर भाषेगे तप्पुवरायरगंड्ड पूर्वदक्षिण पश्चिम समुद्राधीश्वर यवनराज्य स्थापनाचार्य गजपति विभाड श्रीवीरप्रताप श्रीवीरकृष्णदेवमहा ⟨२⟩ • • • • • कोनि प्रतापरुद्रगजपतिरायल कोमारुडु [नरहरि रायल] कोमार • वीरमहापात्रुकोडुकु नरहरिदेवंडु उद्द • • • • • • • नरहरिदेवु • • • रिमल्लुखानुंडु • • • कसवा पात्रुंडु ⟨३⟩ • • • • • विज • • • • • • • • • • विच्चेशि प्रिथिविनि सांम्राज्यं शेस्तुंनु मरिंनि कऌइंगदेश दिग्विजयार्थमै बेजवाडकु विच्चेशि कोंडवीडु दुर्ग्गमुंनु साधिंचि आ दुर्ग्गंमींद [नुन्नप्र •] राजु श्री [हरि]श्चंद्र महापात्रुंडु [पाद] • • • • • ⟨४⟩ • • • • • • • • • • सिंहाद्रि पा • रिकि विच्चेशि अक • • • • • • • महादानमुंन्नु शायनवधरिंचि तिरुग राजु • • • • • तम • • चिंन • • • • • बु • तिरुमल [देवंमं]गारि चेतनु • • • • • • • • • • ⟨५⟩ मा उभयंगानु सासिंच्चिन रथोत्सवानकु वर • • • • • [न्या] नकु वरहालु गऌइ [६०] • • • • • वरहालकु [देच्चिन]ग्रामालु वड्डगिरि मऌअ • • • • • • • • • • तंग • • मुतर्सनेलूरु । वेरुंगुडि । • • • • • • • • • • ग्रामालु • • • • • • • • • • • • • • • आ चंद्रार्क्क स्थायिगा • • • • • • • • • • • • • • • नु येंडु १कि ग १०० • • • • • • • • • • ⟨६⟩ य्यंगारि मटानकु शिष्यपरंपरगानु वैष्णवुल विर • • • • • • • • • • • • स्तिमि ॥ मरिंनि देवुनिकि मुत्यालु ४ नु माणिक्यालु ३ नु कूडिन पदकं १ मुत्याल सरप • • • • • • • • • • टि यी • • • • • • • डु समर्पिंचिरि ॥ • • • • • • • • • • तलयारिकं क[र्*]णिकं • • • • • • • • • • दि १४ कि विटवं विऌइ ⟨७⟩ १• • • • • • • • • •
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ • • • • • mēśvara mūrurāyaragaṁḍa Arirāyavibhāḍa Aṣṭadikkurāya manōbhayaṁkara bhāṣege tappuvarāyaragaṁḍḍa pūrvadakṣiṇa paścima samudrādhīśvara yavanarājya sthāpanācārya gajapati vibhāḍa śrīvīrapratāpa śrīvīrakṛṣṇadēvamahā ⟨2⟩ • • • • • koni pratāparudragajapatirāyala komāruḍu [narahari rāyala] komāra • vīramahāpātrukoḍuku naraharidēvaṁḍu Udda • • • • • • • naraharidēvu • • • rimallukhānuṁḍu • • • kasavā pātruṁḍu ⟨3⟩ • • • • • vija • • • • • • • • • • viccēśi prithivini sāṁmrājyaṁ śēstuṁnu mariṁni kaḷiṁgadēśa digvijayārthamai bejavāḍaku viccēśi koṁḍavīḍu durggamuṁnu sādhiṁci Ā durggaṁmīṁda [nunnapra •] rāju śrī [hari]ścaṁdra mahāpātruṁḍu [pāda] • • • • • ⟨4⟩ • • • • • • • • • • siṁhādri pā • riki viccēśi Aka • • • • • • • mahādānamuṁnnu śāyanavadhariṁci tiruga rāju • • • • • tama • • ciṁna • • • • • bu • tirumala [dēvaṁmaṁ]gāri cētanu • • • • • • • • • • ⟨5⟩ mā Ubhayaṁgānu sāsiṁccina rathōtsavānaku vara • • • • • [nyā] naku varahālu gaḷi [60] • • • • • varahālaku [deccina]grāmālu vaḍḍagiri maḷa • • • • • • • • • • taṁga • • mutarsanelūru | veruṁguḍi | • • • • • • • • • • grāmālu • • • • • • • • • • • • • • • Ā caṁdrārkka sthāyigā • • • • • • • • • • • • • • • nu yēṁḍu 1ki ga 100 • • • • • • • • • • ⟨6⟩ yyaṁgāri maṭānaku śiṣyaparaṁparagānu vaiṣṇavula vira • • • • • • • • • • • • stimi || mariṁni dēvuniki mutyālu 4 nu māṇikyālu 3 nu kūḍina padakaṁ 1 mutyāla sarapa • • • • • • • • • • ṭi yī • • • • • • • ḍu samarpiṁciri || • • • • • • • • • • talayārikaṁ ka[r*]ṇikaṁ • • • • • • • • • • di 14 ki viṭavaṁ viḷi ⟨7⟩ 1• • • • • • • • • •
+</details>

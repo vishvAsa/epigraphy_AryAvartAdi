@@ -1,0 +1,17 @@
++++
+title = "Śrīraṅgam Raṅganāthasvāmi Temple donative inscription (No. 280)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.unlocated.varia.srirangam-ranganathasvami-temple-donative-inscription-no-280`](https://indike.org/pramana/inp.epigraphy.unlocated.varia.srirangam-ranganathasvami-temple-donative-inscription-no-280) · **Language:** `ta`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ पत्तु इरण्टावतु ड़्षभना[य*]ऱ्ऱु अपर[प]क्षत्तु पा • ⟨२⟩ कुऩ्ऱकॊट्टत्तु कूरियूर् किऴवऩ् वळवतरैयऩ् मक ⟨३⟩ विट्टय[तॆ ?]ण्टनायकत्तिऱ्क्कु नाऩ् इऱ्ऱैनाळाल् [वि] ⟨४⟩ म्पङ्कुटिइल् कुऱुक्कैपाटियुटैयाऩ् अरैय[ऩ्] ⟨५⟩ णियाक पॆऱ्ऱु उटैयॆऩ्ऩाय् नाऩ् अनुपवित्तु वरुचि ⟨६⟩ [म]म् आक मिकुति कुऱैवु उ[ळ्]ळटङ्क पॊत्तकप्पटि रूपाय् (१/२) इ[न्] ⟨७⟩ [म्]आऩ्ऩॆऩ् यिन् निलम् अरैयुम् विऱ्ऱुक् कुटुत्तुक्कॊण्[ट] [फ़्रग्मॆन्त् नॊ. २. २] ⟨१⟩ वुम् इप् ••••• वम्पुक्कु नाङ्[क्]आ- ⟨२⟩ ण इचैवुत्तिट्टु कुटुत्तॊम् इ ⟨३⟩ म् तायिलु नल्लाऩुम् विश्वेश्वर ⟨४⟩ तु मुप्पतिऩायिरत्तु अऱुनूऱ्ऱु इरु ⟨५⟩ कॊण्ट पॆरुमाऩाऩ कळप्पाळ ⟨६⟩ कैपाटि उटैयाऩ् अरैयऩ् ऒऱ् ⟨७⟩ ळुक्कु मुतुकण्पट्टमैक्कुम् इवै [फ़्रग्मॆन्त् नॊ. ३] ⟨१⟩ तिरुव ••• कु ••• ••• •••• ⟨२⟩ तु ऒट्टुप्पटि वॆलि ऒऩ्ऱुक्कु नु ⟨३⟩ ऩार्क्कु तिरुवारातऩशेषमाक जि[य] ⟨४⟩ [नि]क्कि नॆल्लु इरुपतिऩ् कलमुम् ४ ⟨५⟩ इन्निलत्ताल् वरुम् तिऱप्पु कट ⟨६⟩ ळ् निलत्तुक्कुम् पुऩ्चॆय्क्कुम् [फ़्रग्मॆन्त् नॊ. ४] ⟨१⟩ इव्वयल् पलि विट्टयतॆण्टनायक्कर् ••••• ⟨२⟩ कॊळ्ळक् कटवराकवुम् इप्पटि चम्मतित्तु निलविलै ⟨३⟩ अरैयऩ् कळप्पाळरायऩुम् नन्तियरायऩूम् चिऱ्ऱा[ण्] ⟨४⟩ टाळुम् इव्वऩैवॊम् इप्पटि चम्मतित्तु इक्का • • ⟨५⟩ युम् विऱ्ऱुक्कुटुत्तमैक्कु इवै कुऱुक्कैपाटि उ ⟨६⟩ [कु] मुतुकण्पट्टु इऩ्ऩिलम् विऱ्ऱुक्कुटुत्तमैक्कु ⟨७⟩ इऩ्ऩिलम् विऱ्ऱुक्कुटुत्तमैक्कु ••••• [फ़्रग्मॆन्त् नॊ. ५] ⟨१⟩ टैयाऩ् ••• ••• •••• ⟨२⟩ ङ्करायऩॆऩ् || इप्पटि अऱिवॆऩ् इ ⟨३⟩ चॆऱ्ऱुटैयाऩ् आतिमूलमॆ • ट्ट ⟨४⟩ ऩॆऩ् || इप्पटि अऱिवॆऩ् ऎतिमलै उ ⟨५⟩ रायऩॆऩ् || इप्पटि अऱिवॆऩ् वॆऴप ⟨६⟩ ऩ् तिरुनियमकिऴाऩ् इराचमाणिक्कप्प ⟨७⟩ ••••• मुटैयाऩ् [आतित्ततॆ]वऩॆऩ्
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ pattu Iraṇṭāvatu ṛṣabhanā[ya*]ṟṟu Apara[pa]kṣattu pā • ⟨2⟩ kuṉṟakoṭṭattu kūriyūr kiḻavaṉ vaḷavataraiyaṉ maka ⟨3⟩ viṭṭaya[te ?]ṇṭanāyakattiṟkku nāṉ Iṟṟaināḷāl [vi] ⟨4⟩ mpaṅkuṭiil kuṟukkaipāṭiyuṭaiyāṉ Araiya[ṉ] ⟨5⟩ ṇiyāka peṟṟu Uṭaiyeṉṉāy nāṉ Anupavittu varuci ⟨6⟩ [ma]m Āka mikuti kuṟaivu U[ḷ]ḷaṭaṅka pottakappaṭi rūpāy (1/2) I[n] ⟨7⟩ [m]āṉṉeṉ yin nilam Araiyum viṟṟuk kuṭuttukkoṇ[ṭa] [Fragment No. 2. 2] ⟨1⟩ vum Ip ••••• vampukku nāṅ[k]ā- ⟨2⟩ ṇa Icaivuttiṭṭu kuṭuttom I ⟨3⟩ m tāyilu nallāṉum viśvēśvara ⟨4⟩ tu muppatiṉāyirattu Aṟunūṟṟu Iru ⟨5⟩ koṇṭa perumāṉāṉa kaḷappāḷa ⟨6⟩ kaipāṭi Uṭaiyāṉ Araiyaṉ Oṟ ⟨7⟩ ḷukku mutukaṇpaṭṭamaikkum Ivai [Fragment No. 3] ⟨1⟩ tiruva ••• ku ••• ••• •••• ⟨2⟩ tu Oṭṭuppaṭi veli Oṉṟukku nu ⟨3⟩ ṉārkku tiruvārātaṉaśēṣamāka ji[ya] ⟨4⟩ [ni]kki nellu Irupatiṉ kalamum 4 ⟨5⟩ Innilattāl varum tiṟappu kaṭa ⟨6⟩ ḷ nilattukkum puṉceykkum [Fragment No. 4] ⟨1⟩ Ivvayal pali viṭṭayateṇṭanāyakkar ••••• ⟨2⟩ koḷḷak kaṭavarākavum Ippaṭi cammatittu nilavilai ⟨3⟩ Araiyaṉ kaḷappāḷarāyaṉum nantiyarāyaṉūm ciṟṟā[ṇ] ⟨4⟩ ṭāḷum Ivvaṉaivom Ippaṭi cammatittu Ikkā • • ⟨5⟩ yum viṟṟukkuṭuttamaikku Ivai kuṟukkaipāṭi U ⟨6⟩ [ku] mutukaṇpaṭṭu Iṉṉilam viṟṟukkuṭuttamaikku ⟨7⟩ Iṉṉilam viṟṟukkuṭuttamaikku ••••• [Fragment No. 5] ⟨1⟩ ṭaiyāṉ ••• ••• •••• ⟨2⟩ ṅkarāyaṉeṉ || Ippaṭi Aṟiveṉ I ⟨3⟩ ceṟṟuṭaiyāṉ Ātimūlame • ṭṭa ⟨4⟩ ṉeṉ || Ippaṭi Aṟiveṉ Etimalai U ⟨5⟩ rāyaṉeṉ || Ippaṭi Aṟiveṉ veḻapa ⟨6⟩ ṉ tiruniyamakiḻāṉ Irācamāṇikkappa ⟨7⟩ ••••• muṭaiyāṉ [ātittate]vaṉeṉ
+</details>

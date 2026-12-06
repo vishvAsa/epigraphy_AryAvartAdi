@@ -1,0 +1,17 @@
++++
+title = "Tiruvalangadu inscription (No. 879)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.unlocated.varia.tiruvalangadu-inscription-no-879`](https://indike.org/pramana/inp.epigraphy.unlocated.varia.tiruvalangadu-inscription-no-879) · **Language:** `ta`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ स्वस्ति श्री ॥ कॊप्परकॆचरिपऩ्मराऩ तिरि भु वऩच्चक्करवत्तिकळ् श्रीपरा न्तकदे वऱ्कु याण्टु ऒऩ्प- ⟨२⟩ तावतु जयङ्कॊण्टचॊऴमण्टलत्तु मॆल्मलै पऴैयनूऱ्नाट्टु पऴैयनूराळुटै- ⟨३⟩ यार् तिरुवालङ्काटुटैयार् कॊयिलिल् देक्षि णामू र् त्ति दे वऱ्कु अमावा सि नाळ् अमुतुचॆत- ⟨४⟩ रुळ चॊ[ऴ]मण्[ट*]लत्तु कुलॊत्तुङ्कचॊ[ऴ]वळनाट्टुच् चॆऱ्ऱूऱ्कूऱ्ऱत्तु इट्[ऐ]क्कुऱुम्पूरुटै- ⟨५⟩ याऩ् अरैयऩ् राजराज दे वऩॆऩ् नटुविल्मलैप पॆरुमूर्नाट्टुप् पॊळिप्पाक्कत्तु ⟨६⟩ ऊरार्पक्कल् नाऩ् विलैयिट्टुक् कॊण्ट निलमा[व*]तु मॆऱ्पटियूर्क् कङ्कनॆरित्तूम्पुक्कु किऴ्पा- ⟨७⟩ ऱ् कॆल्लै तॊऴुक्कट्टै मट्टत्तुक्कु मॆऱ्कुम् तॆऩ्पाऱ् कॆल्लै अप्पुत्तलैक्कुण्टिलि[ऩ् वट]व- ⟨८⟩ [र*]म्पुक्कु वटक्कुम् मॆल्पाऱ् कॆल्लै पऴैय[नू] रॆल्लैक्कुक् किऴक्कुम् वटपाऱ् कॆल्लै कङ्कनॆ[रि]त् तूम्पुनिऩ्- ⟨९⟩ ऱुग् किऴक्कुनॊक्किप् पॊन कालुक्कुत् तॆऱ्कुम् इऩ्ऩाऱ्पा लॆल्लैक्कुम् नटवु[प]ट्ट तटि ऒऩ्ऱुम् मिकु[ति]क् कुऱै- ⟨१०⟩ वकप्पट कुऴि मुऩ्ऩुऱुम् कॊण्टु इत्तॆवऱ्कु विट्टु निम न्त म् पण्णिनपटियावतु तिरुवमिर्त- ⟨११⟩ रिचि कुऱुणि नाऩाऴिक्कु नॆल्लु मुक्कुऱुणिअऱुनाऴियुम् कऱिअमुतु मुऩ्ऱुक्कु नॆल्लु इरुनाऴियुम् तयिर- ⟨१२⟩ मुतु नाऴिक्कु नॆल्लु इरुनाऴियुम् अमुतु चॆय्तरुळवुम् तिरुविळक्कु इरण्टुक्कुम् नॆय् उऴक्कु[क्*]कुम् नॆ- ⟨१३⟩ ल्लुक् कुऱुणियुम् पाक्कु अञ्चुक्कुम् वॆ[ऱ्*]ऱिलै पतिनञ्चुक्कु[म्*] नॆल्लु नाऴि उरियुम् तिरुप्प[ळ्*]ळित्तामम् पऱिप्पा- ⟨१४⟩ नुक्कु नॆल्लु ऩाऴि उरियुम् तिरुमॆय्पूच्चुक्कु नॆल्लु मु[ऩ्*]ऩाऴियुम् आक नॆल्लुत् तूणिप्पतक्कु मुऩ्ऩाऴियु- ⟨१५⟩ म् अमावा सि तॊऱुम् अमिर्तुचॆय्तरुळक् कटवराक दक्षि णामुत्तिकळुक्कु इन्निलम् याऩ् विलैयिट्टु कॊण्- ⟨१६⟩ ट प्र माणत्तिलॆ तिरिविट्टुक्कुटुत्तॆऩ् [इ]रैक्कुऱुम्पूरुटैयाऩ् अरैयऩ् राजराजतॆव[नॆ]न् ||-
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ svasti śrī [||*] kopparakecaripaṉmarāṉa tiri bhu vaṉaccakkaravattikaḷ śrīparā ntakadē vaṟku yāṇṭu Oṉpa- ⟨2⟩ tāvatu jayaṅkoṇṭacoḻamaṇṭalattu melmalai paḻaiyanūṟnāṭṭu paḻaiyanūrāḷuṭai- ⟨3⟩ yār tiruvālaṅkāṭuṭaiyār koyilil dēkṣi ṇāmū r tti dē vaṟku Amāvā si nāḷ Amutuceta- ⟨4⟩ ruḷa co[ḻa]maṇ[ṭa*]lattu kulottuṅkaco[ḻa]vaḷanāṭṭuc ceṟṟūṟkūṟṟattu Iṭ[ai]kkuṟumpūruṭai- ⟨5⟩ yāṉ Araiyaṉ rājarāja dē vaṉeṉ naṭuvilmalaipa perumūrnāṭṭup poḷippākkattu ⟨6⟩ Ūrārpakkal nāṉ vilaiyiṭṭuk koṇṭa nilamā[va*]tu meṟpaṭiyūrk kaṅkanerittūmpukku kiḻpā- ⟨7⟩ ṟ kellai toḻukkaṭṭai maṭṭattukku meṟkum teṉpāṟ kellai Apputtalaikkuṇṭili[ṉ vaṭa]va- ⟨8⟩ [ra*]mpukku vaṭakkum melpāṟ kellai paḻaiya[nū] rellaikkuk kiḻakkum vaṭapāṟ kellai kaṅkane[ri]t tūmpuniṉ- ⟨9⟩ ṟug kiḻakkunokkip pona kālukkut teṟkum Iṉṉāṟpā lellaikkum naṭavu[pa]ṭṭa taṭi Oṉṟum miku[ti]k kuṟai- ⟨10⟩ vakappaṭa kuḻi muṉṉuṟum koṇṭu Ittevaṟku viṭṭu nima nta m paṇṇinapaṭiyāvatu tiruvamirta- ⟨11⟩ rici kuṟuṇi nāṉāḻikku nellu mukkuṟuṇiaṟunāḻiyum kaṟiamutu muṉṟukku nellu Irunāḻiyum tayira- ⟨12⟩ mutu nāḻikku nellu Irunāḻiyum Amutu ceytaruḷavum tiruviḷakku Iraṇṭukkum ney Uḻakku[k*]kum ne- ⟨13⟩ lluk kuṟuṇiyum pākku Añcukkum ve[ṟ*]ṟilai patinañcukku[m*] nellu nāḻi Uriyum tiruppa[ḷ*]ḷittāmam paṟippā- ⟨14⟩ nukku nellu ṉāḻi Uriyum tirumeypūccukku nellu mu[ṉ*]ṉāḻiyum Āka nellut tūṇippatakku muṉṉāḻiyu- ⟨15⟩ m Amāvā si toṟum Amirtuceytaruḷak kaṭavarāka dakṣi ṇāmuttikaḷukku Innilam yāṉ vilaiyiṭṭu koṇ- ⟨16⟩ ṭa pra māṇattile tiriviṭṭukkuṭutteṉ [i]raikkuṟumpūruṭaiyāṉ Araiyaṉ rājarājateva[ne]n ||-
+</details>

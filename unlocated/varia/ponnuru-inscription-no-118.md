@@ -1,0 +1,17 @@
++++
+title = "Ponnuru inscription (No. 118)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.unlocated.varia.ponnuru-inscription-no-118`](https://indike.org/pramana/inp.epigraphy.unlocated.varia.ponnuru-inscription-no-118) · **Language:** `kn`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ अनामतरुयूधस्य तुंग्गभ- ⟨२⟩ द्रा[न]दीतटे | येतत्रैलोक्यनाथस्य ⟨३⟩ भावस्य गरुडांच्चितं || भाव- ⟨४⟩ नारायणं द्देवं भक्तब्राह्म- ⟨५⟩ णसाक्षिणां | गोष्ठीवने मुनिवरै- ⟨६⟩ श्शेव्यमानमुपास्महे || स्वस्ति ॥ सुरा- ⟨७⟩ सुरमनुजराजेंद्रशेखरीक्ड़्तचरणा- ⟨८⟩ रविंद्दुंड्डुनु | सच्चितानंद्दुंड्डुनु | ⟨९⟩ सुरतरुसुधाकरसुधारसकम- ⟨१०⟩ लादिमहापदार्त्थसमुद्भूति कारणो- ⟨११⟩ द्ध्ड़्तमंद्दरुंड्डुनु | त्रैलोक्यसुंद्दरुं- ⟨१२⟩ ड्डुनु | प्रबलतरकठोरासुरवुंग्गव- ⟨१३⟩ कंद्धरागहनविपिनकुठारीभूतदोर्द्दं- ⟨१४⟩ ड्डुंड्डुनु | शकलितशंकरकोदंड्डुंड्डुनु | निज- ⟨१५⟩ [च]रणैकशरणद्विजोत्तमविराहविघ्नवि- ⟨१६⟩ घातार्त्थक्ड़्तसंनिधानुंड्डुनु | भक्तपरा- ⟨१७⟩ धिनुंड्डुनु | श्ड़्तिपथगोचरमात्रपवित्रि- ⟨१८⟩ तज[ग]त्रयनिजदिव्य[ना]मंड्डुनु | श्री- ⟨१९⟩ गोष्ठीवननाधुंड्डुनुनैन | श्रीपॊरनूरि ⟨२०⟩ श्रीभावनारायणदेवरकु शास्त्रार्थ्थमु- ⟨२१⟩ गानु सार्व्वकालमुन्नु पुष्पांज्जलि अवधरिं- ⟨२२⟩ च्चियट्टुगानु शकवरुषंबुलु १३३८ अगुनेंटि ⟨२३⟩ दु(ं)र्मुखिसंव्वत्सर माघ शु ५ स नांडु कूनवु- ⟨२४⟩ लि अनवोतानायिनिंगारु तम तल्लिदंड्ड़्लु गुंड्डा- ⟨२५⟩ नायिनिंगारिकि(ं)न्नि लक्कसानिंगारिकिन्नि पुण्यमुगानु ⟨२६⟩ ध(ं)र्मा[र्*]द्धकाम मोक्षमुलकॊ[ऱ]कु तुंग्गभद्र पश्चम- ⟨२७⟩ प्रवाहमुगां बाऱिन दक्षिणभागान निडुंब्रोलि पॊ ⟨२८⟩ लमुलोपलनु श्रीब्रिंद्दावनमु तोंटपलव्रिक्षालु ⟨२९⟩ सहितमु आचंद्रार्क्कस्तायिगानु समर्प्पिंस्तिमि || ⟨३०⟩ स्वदत्ताद्विगुणं पुण्यं प्परदत्तानुपालनं | परद- ⟨३१⟩ त्तापहारेण स्वदत्तं निष्फलं भवेत् || स्वदत्तां परद- ⟨३२⟩ त्तां व्वा यो हरेति वसुंद्धरा[ं*] | षष्ठिर्व्वरुषस- ⟨३३⟩ हस्राणि विष्ठायां जायति क्रिमिः || मंग्गळ- ⟨३४⟩ महाश्रीश्रीश्रीं जेयुन् ||
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ Anāmataruyūdhasya tuṁggabha- ⟨2⟩ drā[na]dītaṭē | yētatrailōkyanāthasya ⟨3⟩ bhāvasya garuḍāṁccitaṁ || bhāva- ⟨4⟩ nārāyaṇaṁ ddēvaṁ bhaktabrāhma- ⟨5⟩ ṇasākṣiṇāṁ | gōṣṭhīvanē munivarai- ⟨6⟩ śśēvyamānamupāsmahē || svasti [||*] surā- ⟨7⟩ suramanujarājēṁdraśēkharīkṛtacaraṇā- ⟨8⟩ raviṁdduṁḍḍunu | saccitānaṁdduṁḍḍunu | ⟨9⟩ suratarusudhākarasudhārasakama- ⟨10⟩ lādimahāpadārtthasamudbhūti kāraṇō- ⟨11⟩ ddhṛtamaṁddaruṁḍḍunu | trailōkyasuṁddaruṁ- ⟨12⟩ ḍḍunu | prabalatarakaṭhōrāsuravuṁggava- ⟨13⟩ kaṁddharāgahanavipinakuṭhārībhūtadōrddaṁ- ⟨14⟩ ḍḍuṁḍḍunu | śakalitaśaṁkarakōdaṁḍḍuṁḍḍunu | nija- ⟨15⟩ [ca]raṇaikaśaraṇadvijōttamavirāhavighnavi- ⟨16⟩ ghātārtthakṛtasaṁnidhānuṁḍḍunu | bhaktaparā- ⟨17⟩ dhinuṁḍḍunu | śṛtipathagōcaramātrapavitri- ⟨18⟩ taja[ga]trayanijadivya[nā]maṁḍḍunu | śrī- ⟨19⟩ gōṣṭhīvananādhuṁḍḍununaina | śrīporanūri ⟨20⟩ śrībhāvanārāyaṇadēvaraku śāstrārththamu- ⟨21⟩ gānu sārvvakālamunnu puṣpāṁjjali Avadhariṁ- ⟨22⟩ cciyaṭṭugānu śakavaruṣaṁbulu 1338 Agunēṁṭi ⟨23⟩ du(ṁ)rmukhisaṁvvatsara māgha śu 5 sa nāṁḍu kūnavu- ⟨24⟩ li Anavōtānāyiniṁgāru tama tallidaṁḍṛlu guṁḍḍā- ⟨25⟩ nāyiniṁgāriki(ṁ)nni lakkasāniṁgārikinni puṇyamugānu ⟨26⟩ dha(ṁ)rmā[r*]ddhakāma mōkṣamulako[ṟa]ku tuṁggabhadra paścama- ⟨27⟩ pravāhamugāṁ bāṟina dakṣiṇabhāgāna niḍuṁbrōli po ⟨28⟩ lamulōpalanu śrībriṁddāvanamu tōṁṭapalavrikṣālu ⟨29⟩ sahitamu Ācaṁdrārkkastāyigānu samarppiṁstimi || ⟨30⟩ svadattādviguṇaṁ puṇyaṁ pparadattānupālanaṁ | parada- ⟨31⟩ ttāpahārēṇa svadattaṁ niṣphalaṁ bhavēt || svadattāṁ parada- ⟨32⟩ ttāṁ vvā yō harēti vasuṁddharā[ṁ*] | ṣaṣṭhirvvaruṣasa- ⟨33⟩ hasrāṇi viṣṭhāyāṁ jāyati krimiḥ || maṁggaḷa- ⟨34⟩ mahāśrīśrīśrīṁ jēyuN ||
+</details>

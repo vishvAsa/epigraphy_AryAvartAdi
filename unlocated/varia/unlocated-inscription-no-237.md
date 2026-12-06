@@ -1,0 +1,17 @@
++++
+title = "Unlocated inscription (No. 237)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.unlocated.varia.unlocated-inscription-no-237`](https://indike.org/pramana/inp.epigraphy.unlocated.varia.unlocated-inscription-no-237) · **Language:** `te`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ श्रीसामान्योयं धम्मसेतु- ⟨२⟩ न्ड़्पाणां कालॆकालॆ पालनि- ⟨३⟩ य्योभवद्भि | स[र्]वानेतान्भाविनः ⟨४⟩ पार्धिवेंद्रान् भूयोभुयो- ⟨५⟩ याचते रामचंद्रः || स्वस्ति श्री ⟨६⟩ शकवर्षंबुलु १३४८ अगुनेंटि ⟨७⟩ पराभव संवत्सर माघ शु ११ गु ⟨८⟩ श्रीमंन्महामंडलेश्वर राजाधिरा- ⟨९⟩ ज राजपरमेश्वर श्रीवीरदेवराय ⟨१०⟩ महारायलकुंनु आदेवुलु दे- ⟨११⟩ मा अम्मंगारिकिंनि आपट्टं कुमा- ⟨१२⟩ रुंडु विजयबुक्करायमहा- ⟨१३⟩ रायलकुंनु पुण्यमुगानु श्री- ⟨१४⟩ मंन्महामंडलेश्वर त्रिभुवणोभि- ⟨१५⟩ रुदुल वॆन्नुसंबॆट आलमंदल नुं- ⟨१६⟩ कयदेवचोडमहाराजुल कु- ⟨१७⟩ मारुंडु वीर·अवुभळदेवचोड म- ⟨१८⟩ हाराजुलु कनुपऱ्ऱु श्रीपर्वत पूर्व्वा- ⟨१९⟩ परमुनु सहस्रलिंगस्थान ब्रंह्म- ⟨२०⟩ कुंडि सागरसंगम पुण्यक्षेत्र- ⟨२१⟩ मनिंन्नि अंदुलगलदेवब्रां- ⟨२२⟩ ह्मण व्रित्तुलवारिकि क्रितान क[ट्टं]- ⟨२३⟩ ·आयालु सहितं ए अवांतरा- ⟨२४⟩ लुं बुट्टकुंडानु सर्व्वमान्यं- ⟨२५⟩ गानु रायलु इच्चिन रायस प- ⟨२६⟩ त्र शासनमु सिलाशासनमुगानु ⟨२७⟩ धर्म्मसहायुंडै आचंद्रार्क्कस्ता- ⟨२८⟩ ·इगानु प्रतिष्टिंच्चि वुद्धरिंचिन इ ध- ⟨२९⟩ र्म्मशासनमुलोनि धर्म्ममुं बालि- ⟨३०⟩ ंचिन राजुलकु राज्याभिव्रिद्धिन्नि प्र- ⟨३१⟩ धानुलकु आयुरारोग्यश्वर्याभिव्ड़्द्धि- ⟨३२⟩ नि अधिकारुलकु धनकनकवस्तुवा- ⟨३३⟩ हन सम्रिद्धिन्नि प्रजलकुबुत्रपौ- ⟨३४⟩ त्राभिव्ड़्द्धिन्नि अवुनु | दानपालनयोर्म्मद्यदनाच्रेयोनुपालनं दाना- ⟨३५⟩ स्व(त्स्व)र्ग्गमवाप्नोति पालनादच्युतं- ⟨३६⟩ पदं | श्रीरामचंद्रायनमः ⟨३७⟩ इ धर्म्मानकु विरोधिंचिनवारु ब्रह्म- ⟨३८⟩ त्यादि पंच महापातकमु- ⟨३९⟩ लुंचेसिनवारु स्वदत्तं परदत्तां- ⟨४०⟩ व्वायोहरेति वसुंधरा षष्टि- ⟨४१⟩ र्व्वर्षसहस्राणि विष्टायां- ⟨४२⟩ जायते क्रिमिः ||
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ śrīsāmānyōyaṁ dhammasētu- ⟨2⟩ nṛpāṇāṁ kālekāle pālani- ⟨3⟩ yyōbhavadbhi | sa[r]vānētānbhāvinaḥ ⟨4⟩ pārdhivēṁdrān bhūyōbhuyō- ⟨5⟩ yācatē rāmacaṁdraḥ || svasti śrī ⟨6⟩ śakavarṣaṁbulu 1348 Agunēṁṭi ⟨7⟩ parābhava saṁvatsara māgha śu 11 gu ⟨8⟩ śrīmaṁnmahāmaṁḍalēśvara rājādhirā- ⟨9⟩ ja rājaparamēśvara śrīvīradēvarāya ⟨10⟩ mahārāyalakuṁnu Ādēvulu dē- ⟨11⟩ mā Ammaṁgārikiṁni Āpaṭṭaṁ kumā- ⟨12⟩ ruṁḍu vijayabukkarāyamahā- ⟨13⟩ rāyalakuṁnu puṇyamugānu śrī- ⟨14⟩ maṁnmahāmaṁḍalēśvara tribhuvaṇōbhi- ⟨15⟩ rudula vennusaṁbeṭa Ālamaṁdala nuṁ- ⟨16⟩ kayadēvacōḍamahārājula ku- ⟨17⟩ māruṁḍu vīra·avubhaḷadēvacōḍa ma- ⟨18⟩ hārājulu kanupaṟṟu śrīparvata pūrvvā- ⟨19⟩ paramunu sahasraliṁgasthāna braṁhma- ⟨20⟩ kuṁḍi sāgarasaṁgama puṇyakṣētra- ⟨21⟩ maniṁnni Aṁdulagaladēvabrāṁ- ⟨22⟩ hmaṇa vrittulavāriki kritāna ka[ṭṭaṁ]- ⟨23⟩ ·āyālu sahitaṁ Ē Avāṁtarā- ⟨24⟩ luṁ buṭṭakuṁḍānu sarvvamānyaṁ- ⟨25⟩ gānu rāyalu Iccina rāyasa pa- ⟨26⟩ tra śāsanamu silāśāsanamugānu ⟨27⟩ dharmmasahāyuṁḍai Ācaṁdrārkkastā- ⟨28⟩ ·igānu pratiṣṭiṁcci vuddhariṁcina I dha- ⟨29⟩ rmmaśāsanamulōni dharmmamuṁ bāli- ⟨30⟩ ṁcina rājulaku rājyābhivriddhinni pra- ⟨31⟩ dhānulaku Āyurārōgyaśvaryābhivṛddhi- ⟨32⟩ ni Adhikārulaku dhanakanakavastuvā- ⟨33⟩ hana samriddhinni prajalakubutrapau- ⟨34⟩ trābhivṛddhinni Avunu | dānapālanayōrmmadyadanācrēyōnupālanaṁ dānā- ⟨35⟩ sva(tsva)rggamavāpnōti pālanādacyutaṁ- ⟨36⟩ padaṁ | śrīrāmacaṁdrāyanamaḥ ⟨37⟩ I dharmmānaku virōdhiṁcinavāru brahma- ⟨38⟩ tyādi paṁca mahāpātakamu- ⟨39⟩ luṁcēsinavāru svadattaṁ paradattāṁ- ⟨40⟩ vvāyōharēti vasuṁdharā ṣaṣṭi- ⟨41⟩ rvvarṣasahasrāṇi viṣṭāyāṁ- ⟨42⟩ jāyatē krimiḥ ||
+</details>

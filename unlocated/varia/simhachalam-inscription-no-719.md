@@ -1,0 +1,17 @@
++++
+title = "Simhachalam inscription (No. 719)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.unlocated.varia.simhachalam-inscription-no-719`](https://indike.org/pramana/inp.epigraphy.unlocated.varia.simhachalam-inscription-no-719) · **Language:** `kn`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ स्वस्ति श्री वीरभानुन्ड़्पतेरभिवर्द्धमा- ⟨२⟩ ने अष्टादशांककळिते जयराज्यवर्षे श्रि- ⟨३⟩ ते कळिंग्गविषयं विजयावनींद्रे ⟨४⟩ धीरेभिरक्षति विचक्षणरक्षणज्ञॆ[१*]शा- ⟨५⟩ काब्दे व्योमयुग्मद्युमणिपरिण- ⟨६⟩ ते कार्त्तिके क्ड़्ष्णपक्षे दीपावळ्युत्सवे ⟨७⟩ श्रीनरहरिवपुषस्सिंहशैलालय- ⟨८⟩ [स्य] | दीपस्याखंड्डधाम्नस्सविधविव्ड़्तये ⟨९⟩ श्रीमदल्लाळनाधप्पॆर्म्माळाख्यात्मजातोवि- ⟨१०⟩ य • • • • • स्सोप्यदान्नव्यधेनूः [|| २*] वि- ⟨११⟩ श्वामित्राप्त[गो]त्रोसौ नायको द्रविडोत्त- ⟨१२⟩ मः [|] दीपदंड्डमपि प्रादाद्दिप्तलोहं ह- ⟨१३⟩ रेर्म्मुदे || [३*] आचंद्रार्क्कमयं धर्म्मो धन्यै- ⟨१४⟩ र्द्धर्म्मपरायणैः । वैष्णवैस्सिंहशैलस्थैः ⟨१५⟩ पालनीय[ः*] प्रयत्नतः || [४*] एषा न्ऱिसिंह- ⟨१६⟩ सुधियो रचिता प्रशस्तिः | स्वस्ति शक- ⟨१७⟩ वर्षंबुलु १२०० गुनेटि श्रीम- ⟨१८⟩ दनंत्तवम्म प्रतापवीर श्रीभा- ⟨१९⟩ नुदेव प्रवर्द्धमान विजयरा- ⟨२०⟩ ज्यसंवत्सरंबुलु १८ गु श्राहिय- ⟨२१⟩ ंदु विजयदेवपडिरायल कळि[ं]ग- ⟨२२⟩ परीक्ष मज्जितनमुन कार्त्तिक दीपाव- ⟨२३⟩ ळिमहोत्सवमुनांडु विश्वामित्र- ⟨२४⟩ गोत्रमुन द्राविडपॆरुमाळि कॊड्कु अ- ⟨२५⟩ ल्लाळनायकुंडु तनकु भगवत् भ- ⟨२६⟩ क्तिको[रि] श्रीसिंहगिरिनाथुनि दिव्यसन्नि- ⟨२७⟩ धियंदु अखंडदीपानकु पॆटिन ⟨२८⟩ धेनुवुलु ४[७] टिलो पामुबोयु ⟨२९⟩ कॊड्कु ऎऱ्यिबोयुनि गोचरान २४ नु ल- ⟨३०⟩ कुमनकोनारि गोचरमुन २३ नुंगा ४७ ⟨३१⟩ टिकि नॆऱदीपान नॆ·इ चल्लंगलदि वीरे पॆ- ⟨३२⟩ टिन दीपदंडु १ टि विस्यलु २४ टि वॆल ⟨३३⟩ गंडमाडलु १२ तिरु·अर्द्धजामुन ⟨३४⟩ पालु आरगिंचुटकु पॆट्टिन मोदालु ५ ⟨३५⟩ इ पालु स्वदेशिकि परदेशिकि विनियोगिंप- ⟨३६⟩ ंगलारु इ ध[र्*]म्मु अचंद्रार्क्कमु श्रीवैष्णव रक्ष ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ svasti śrī vīrabhānunṛpatērabhivarddhamā- ⟨2⟩ nē Aṣṭādaśāṁkakaḷitē jayarājyavarṣē śri- ⟨3⟩ tē kaḷiṁggaviṣayaṁ vijayāvanīṁdrē ⟨4⟩ dhīrēbhirakṣati vicakṣaṇarakṣaṇajñe[1*]śā- ⟨5⟩ kābdē vyōmayugmadyumaṇipariṇa- ⟨6⟩ tē kārttikē kṛṣṇapakṣē dīpāvaḷyutsavē ⟨7⟩ śrīnaraharivapuṣassiṁhaśailālaya- ⟨8⟩ [sya] | dīpasyākhaṁḍḍadhāmnassavidhavivṛtayē ⟨9⟩ śrīmadallāḷanādhappermmāḷākhyātmajātōvi- ⟨10⟩ ya • • • • • ssōpyadānnavyadhēnūḥ [|| 2*] vi- ⟨11⟩ śvāmitrāpta[gō]trōsau nāyakō draviḍōtta- ⟨12⟩ maḥ [|] dīpadaṁḍḍamapi prādāddiptalōhaṁ ha- ⟨13⟩ rērmmudē || [3*] Ācaṁdrārkkamayaṁ dharmmō dhanyai- ⟨14⟩ rddharmmaparāyaṇaiḥ [|*] vaiṣṇavaissiṁhaśailasthaiḥ ⟨15⟩ pālanīya[ḥ*] prayatnataḥ || [4*] Ēṣā nṟisiṁha- ⟨16⟩ sudhiyō racitā praśastiḥ | svasti śaka- ⟨17⟩ varṣaṁbulu 1200 gunēṭi śrīma- ⟨18⟩ danaṁttavamma pratāpavīra śrībhā- ⟨19⟩ nudēva pravarddhamāna vijayarā- ⟨20⟩ jyasaṁvatsaraṁbulu 18 gu śrāhiya- ⟨21⟩ ṁdu vijayadēvapaḍirāyala kaḷi[ṁ]ga- ⟨22⟩ parīkṣa majjitanamuna kārttika dīpāva- ⟨23⟩ ḷimahōtsavamunāṁḍu viśvāmitra- ⟨24⟩ gōtramuna drāviḍaperumāḷi koḍku A- ⟨25⟩ llāḷanāyakuṁḍu tanaku bhagavat bha- ⟨26⟩ ktikō[ri] śrīsiṁhagirināthuni divyasanni- ⟨27⟩ dhiyaṁdu Akhaṁḍadīpānaku peṭina ⟨28⟩ dhēnuvulu 4[7] ṭilō pāmubōyu ⟨29⟩ koḍku Eṟyibōyuni gōcarāna 24 nu la- ⟨30⟩ kumanakōnāri gōcaramuna 23 nuṁgā 47 ⟨31⟩ ṭiki neṟadīpāna ne·i callaṁgaladi vīrē pe- ⟨32⟩ ṭina dīpadaṁḍu 1 ṭi visyalu 24 ṭi vela ⟨33⟩ gaṁḍamāḍalu 12 tiru·arddhajāmuna ⟨34⟩ pālu Āragiṁcuṭaku peṭṭina mōdālu 5 ⟨35⟩ I pālu svadēśiki paradēśiki viniyōgiṁpa- ⟨36⟩ ṁgalāru I dha[r*]mmu Acaṁdrārkkamu śrīvaiṣṇava rakṣa [||*]
+</details>

@@ -1,0 +1,17 @@
++++
+title = "Tanjore inscription (No. 1408)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.unlocated.varia.tanjore-inscription-no-1408`](https://indike.org/pramana/inp.epigraphy.unlocated.varia.tanjore-inscription-no-1408) · **Language:** `ta`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ स्वस्ति श्री ॥ कॊप्प- ⟨२⟩ [रकॆ]चरिप न्म राऩ श्रीराजॆ न्द्र चॊऴ- ⟨३⟩ [दे] वऱ्क्कु याण्टु••• •• ⟨४-५⟩ ••••• ⟨६⟩ ••• र् पाला•• ⟨७⟩ ••••• ⟨८⟩ ••• [त्त] निल[विलैय्]आवणमा- ⟨९⟩ वतु तञ्चावूर्क्कूऱ्ऱत्[तु]त् त- ⟨१०⟩ ञ्चावूर्क् करु न्ति ट्टैकुटि म- ⟨११⟩ ह्[आ*] दे वर्क्कु मूल भ्ड़्त्य राऩ ⟨१२⟩ च ण्डेश्व र दे वर्क्कु नाऩ् ⟨१३⟩ विऱ्ऱुक्कुटुत्त निलमाव- ⟨१४⟩ तु इव्वूर् ऎऩ् निलम् मुळ्ळ- ⟨१५⟩ ङ्कालॆऩ्ऱु पॆर्कूवप्पटुम् ⟨१६⟩ निलम् पॊत्तकप्पटि नूऱ्ऱि- ⟨१७⟩ रुपत्तॆट्टुक् कुऴि कॊण्टतु ⟨१८⟩ ऒरुमावाक वन्त निलम्••• . तु मा मु[क्]काणि अरैक्का[णि]- ⟨१९⟩ मु न्ति रिकै निलमुम्••• वॆळ्ळाऩूर् निलत्तु- ⟨२०⟩ क्कु मॆर्क्कुम् तॆऩ्पार् क्कॆल्लै इच्चॆय्[क्कॆ]य् पुकुतप् पा न्त वाय्क्कालुक्कुम् वॆळ्ळा- ⟨२१⟩ ••••• ⟨२२⟩ लै काट्टक्कटवर- ⟨२३⟩ ल्लाताराक इप्परि- ⟨२४⟩ चु विलैक्कऱ विऱ्ऱु पॊरुळऱक् कॊ- ⟨२५⟩ ण्टु इक्काचु इरुपतुक्कुम् विऱ्ऱु ⟨२६⟩ विलैयावणञ् चॆय्तुकुटुत्तॆ- ⟨२७⟩ ऩ् श्रीच (ण्) ण्डेश्व र दे वर्क्कु पा[ला*] श्रिय- ⟨२८⟩ ऩ् परमॆ श्व रऩ् श्रीराकवऩॆऩ् ⟨२९⟩ इवर् पणिक्क इन्निल विलैया- ⟨३०⟩ वणम् ऎऴुतिऩॆऩ् इव्वूर् म ध्य- ⟨३१⟩ स्त ऩ् नाऩूऱ्ऱुवऩ् श्रीक्ड़्ष्ण ऩाऩ ⟨३२⟩ कऱ्पकप्पिरियऩॆऩ् इवै ऎ- ⟨३३⟩ ऩ् ऎऴुत्तु इ[प्*]पटि अऱिवॆऩ् ⟨३४⟩ वातुलऩ् कण्णऩ् ऒलॊकनातऩॆऩ् ⟨३५⟩ इप्पटि अऱिवॆऩ् पारतायऩ् कुञ्चर- ⟨३६⟩ मल्लऩ् निऩ्ऱाऩॆऩ् इप्पटि अ- ⟨३७⟩ ऱिवॆऩ् पारता[यऩ् नि]ऩ्ऱाऩक्क- ⟨३८⟩ ऩॆऩ् इप्पटि अऱिवॆऩ् ⟨३९⟩ वैकासऩऩ् पार [त्वा]जि वासुदे- ⟨४०⟩ वऩ् अप्पियॆऩ् इप्पटि अऱिवॆ- ⟨४१⟩ ऩ् पारतायऩ् काटऩ् चात्तऩॆऩ ⟨४२⟩ इप्पटि अऱिवॆऩ् पारतायऩ् परमॆ- ⟨४३⟩ श्व रऩ् तिरुवरङ्कऩॆऩ् ⟨४४⟩ इप्पटि अऱि- ⟨४५⟩ वॆऩ् पारता ⟨४६⟩ यऩ् पाण्ट- ⟨४७⟩ ऩ् पाण्ट- ⟨४८⟩ ऩऩ् ⟨४९⟩ इप्पटि अऱि- ⟨५०⟩ वॆऩ् वैका स- ⟨५१⟩ ऩऩ् कैचिकऩ् चि- ⟨५२⟩ तरऩ् अरुमॊ- ⟨५३⟩ ऴियॆऩ् ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ svasti śrī [||*] koppa- ⟨2⟩ [rake]caripa nma rāṉa śrīrāje ndra coḻa- ⟨3⟩ [dē] vaṟkku yāṇṭu••• •• ⟨4-5⟩ ••••• ⟨6⟩ ••• r pālā•• ⟨7⟩ ••••• ⟨8⟩ ••• [tta] nila[vilaiy]āvaṇamā- ⟨9⟩ vatu tañcāvūrkkūṟṟat[tu]t ta- ⟨10⟩ ñcāvūrk karu nti ṭṭaikuṭi ma- ⟨11⟩ h[ā*] dē varkku mūla bhṛtya rāṉa ⟨12⟩ ca ṇḍēśva ra dē varkku nāṉ ⟨13⟩ viṟṟukkuṭutta nilamāva- ⟨14⟩ tu Ivvūr Eṉ nilam muḷḷa- ⟨15⟩ ṅkāleṉṟu perkūvappaṭum ⟨16⟩ nilam pottakappaṭi nūṟṟi- ⟨17⟩ rupatteṭṭuk kuḻi koṇṭatu ⟨18⟩ Orumāvāka vanta nilam••• . tu mā mu[k]kāṇi Araikkā[ṇi]- ⟨19⟩ mu nti rikai nilamum••• veḷḷāṉūr nilattu- ⟨20⟩ kku merkkum teṉpār kkellai Iccey[kke]y pukutap pā nta vāykkālukkum veḷḷā- ⟨21⟩ ••••• ⟨22⟩ lai kāṭṭakkaṭavara- ⟨23⟩ llātārāka Ippari- ⟨24⟩ cu vilaikkaṟa viṟṟu poruḷaṟak ko- ⟨25⟩ ṇṭu Ikkācu Irupatukkum viṟṟu ⟨26⟩ vilaiyāvaṇañ ceytukuṭutte- ⟨27⟩ ṉ śrīca (ṇ) ṇḍēśva ra dē varkku pā[lā*] śriya- ⟨28⟩ ṉ parame śva raṉ śrīrākavaṉeṉ ⟨29⟩ Ivar paṇikka Innila vilaiyā- ⟨30⟩ vaṇam Eḻutiṉeṉ Ivvūr ma dhya- ⟨31⟩ sta ṉ nāṉūṟṟuvaṉ śrīkṛṣṇa ṉāṉa ⟨32⟩ kaṟpakappiriyaṉeṉ Ivai E- ⟨33⟩ ṉ Eḻuttu I[p*]paṭi Aṟiveṉ ⟨34⟩ vātulaṉ kaṇṇaṉ Olokanātaṉeṉ ⟨35⟩ Ippaṭi Aṟiveṉ pāratāyaṉ kuñcara- ⟨36⟩ mallaṉ niṉṟāṉeṉ Ippaṭi A- ⟨37⟩ ṟiveṉ pāratā[yaṉ ni]ṉṟāṉakka- ⟨38⟩ ṉeṉ Ippaṭi Aṟiveṉ ⟨39⟩ vaikāsaṉaṉ pāra [tvā]ji vāsudē- ⟨40⟩ vaṉ Appiyeṉ Ippaṭi Aṟive- ⟨41⟩ ṉ pāratāyaṉ kāṭaṉ cāttaṉeṉa ⟨42⟩ Ippaṭi Aṟiveṉ pāratāyaṉ parame- ⟨43⟩ śva raṉ tiruvaraṅkaṉeṉ ⟨44⟩ Ippaṭi Aṟi- ⟨45⟩ veṉ pāratā ⟨46⟩ yaṉ pāṇṭa- ⟨47⟩ ṉ pāṇṭa- ⟨48⟩ ṉaṉ ⟨49⟩ Ippaṭi Aṟi- ⟨50⟩ veṉ vaikā sa- ⟨51⟩ ṉaṉ kaicikaṉ ci- ⟨52⟩ taraṉ Arumo- ⟨53⟩ ḻiyeṉ [||*]
+</details>

@@ -1,0 +1,17 @@
++++
+title = "Simhachalam inscription (No. 1142)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.unlocated.varia.simhachalam-inscription-no-1142`](https://indike.org/pramana/inp.epigraphy.unlocated.varia.simhachalam-inscription-no-1142) · **Language:** `kn`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ ॐ | लीलावराहरूपो वः कल्याणमभिवर्ष्ष- ⟨२⟩ तु | यं प्राप्य धरणी नित्यमालिंगनसु- ⟨३⟩ खं दधौ || [१*] शाकाब्दे व्योमरत्नक्षीतिशशिगणि- ⟨४⟩ ते कार्त्तिके मासि शुक्ले पंचम्या[ं*] जीववारे ⟨५⟩ नरवारिभवने पंचचत्वारिमाडान् || ⟨६⟩ प्राधादख्तायिसेनापतिरमलय- ⟨७⟩ शाः पुष्पवाटीनिमित्तन्नित्यन्नानावि- ⟨८⟩ चित्रैः फलकुसुमदळैरर्च्चनार्त्थं ⟨९⟩ हरेस्सः || [२*] स्वस्ति श्री ॥ शकवर्षंबुलु ११- ⟨१०⟩ ९० अगुनेंटि कार्त्तिक शुक्ल पंचमियु ब्ड़्- ⟨११⟩ हस्पतिवारमुनांडु वीरश्रीनरसिंह- ⟨१२⟩ देवरु श्रीनरसिंहनाथदेवरकु नल्लऱाति ⟨१३⟩ श्रीविमानमु कट्टिंप नियोगिंचिन ⟨१४⟩ अख्ता·ईसेनापति राजुल आज्ञयंदु श्री- ⟨१५⟩ विमानमु नल्लऱात कट्टि कलशनिर्व्वाणमु ⟨१६⟩ चेशि मुखमंडपमु नाट्ट्यमंडप- ⟨१७⟩ मु तिरुचुट्टुमाल्य कट्टिंचिनवॆनक ⟨१८⟩ प्रतिदिनमु श्रीनरसिंहनाथदेवर- ⟨१९⟩ कु तन धर्म्मुगा नाराधिंप पुष्पवा- ⟨२०⟩ टिककु अदावरमुन चॆऱुलो पुट्टंडु सेनु- ⟨२१⟩ न्नु ई तोंट शेशॆडि दासर्ल्लु नलुवुरुन्नु ⟨२२⟩ पूविलु अलमालकारलु इद्दऱुं- ⟨२३⟩ गा पेळ्लु आऱु वीरकु कूडुजीतनिमि- ⟨२४⟩ त्तमु नरुवचॆऱुवॆनक आऱु पुट्टु- ⟨२५⟩ लुशेनुन्नुंगा पुट्ट्लु एडिंटिकि तस ध- ⟨२६⟩ र्म्मोपार्ज्जि[त] द्रव्यमु गंड नलुपै·ए- ⟨२७⟩ नु माडलु श्रीभंडरा प्रवेशमु शेशि ⟨२८⟩ देवरचे क्ड़्यमुगॊनि आचंद्रार्क्कस्तयि ⟨२९⟩ चॆल्लगलयिधि पॆट्टॆ | ई तोंटपरि- ⟨३०⟩ क्षगा नरहरिमंच नन्न·अल्तुदेवरा- ⟨३१⟩ जुन्नुपॆट्टि वीरिकि कूडुजीतान कु- ⟨३२⟩ म्मऱपल्लि पुट्टिन्नि ऒड्डधिपुट्टिकि कालो- ⟨३३⟩ चितमूल्यमु पॆट्टि विलिचि वीरिकि ⟨३४⟩ धार पोशि आचंद्रा[र्*]कस्थायि चॆल्लंगलय- ⟨३५⟩ दिगा निच्चॆ || ई धर्म्मु श्रीवैष्णव रक्ष || ⟨३६⟩ लिखितमिदं पॆरुमांडिपंडि- ⟨३७⟩ तेन || श्रीश्रीश्रीः ||
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ Ōṁ | līlāvarāharūpō vaḥ kalyāṇamabhivarṣṣa- ⟨2⟩ tu | yaṁ prāpya dharaṇī nityamāliṁganasu- ⟨3⟩ khaṁ dadhau || [1*] śākābdē vyōmaratnakṣītiśaśigaṇi- ⟨4⟩ tē kārttikē māsi śuklē paṁcamyā[ṁ*] jīvavārē ⟨5⟩ naravāribhavanē paṁcacatvārimāḍān || ⟨6⟩ prādhādakhtāyisēnāpatiramalaya- ⟨7⟩ śāḥ puṣpavāṭīnimittannityannānāvi- ⟨8⟩ citraiḥ phalakusumadaḷairarccanārtthaṁ ⟨9⟩ harēssaḥ || [2*] svasti śrī [||*] śakavarṣaṁbulu 11- ⟨10⟩ 90 Agunēṁṭi kārttika śukla paṁcamiyu bṛ- ⟨11⟩ haspativāramunāṁḍu vīraśrīnarasiṁha- ⟨12⟩ dēvaru śrīnarasiṁhanāthadēvaraku nallaṟāti ⟨13⟩ śrīvimānamu kaṭṭiṁpa niyōgiṁcina ⟨14⟩ Akhtā·īsēnāpati rājula Ājñayaṁdu śrī- ⟨15⟩ vimānamu nallaṟāta kaṭṭi kalaśanirvvāṇamu ⟨16⟩ cēśi mukhamaṁḍapamu nāṭṭyamaṁḍapa- ⟨17⟩ mu tirucuṭṭumālya kaṭṭiṁcinavenaka ⟨18⟩ pratidinamu śrīnarasiṁhanāthadēvara- ⟨19⟩ ku tana dharmmugā nārādhiṁpa puṣpavā- ⟨20⟩ ṭikaku Adāvaramuna ceṟulō puṭṭaṁḍu sēnu- ⟨21⟩ nnu Ī tōṁṭa śēśeḍi dāsarllu naluvurunnu ⟨22⟩ pūvilu Alamālakāralu Iddaṟuṁ- ⟨23⟩ gā pēḷlu Āṟu vīraku kūḍujītanimi- ⟨24⟩ ttamu naruvaceṟuvenaka Āṟu puṭṭu- ⟨25⟩ luśēnunnuṁgā puṭṭlu Ēḍiṁṭiki tasa dha- ⟨26⟩ rmmōpārjji[ta] dravyamu gaṁḍa nalupai·ē- ⟨27⟩ nu māḍalu śrībhaṁḍarā pravēśamu śēśi ⟨28⟩ dēvaracē kṛyamugoni Ācaṁdrārkkastayi ⟨29⟩ cellagalayidhi peṭṭe | Ī tōṁṭapari- ⟨30⟩ kṣagā naraharimaṁca nanna·altudēvarā- ⟨31⟩ junnupeṭṭi vīriki kūḍujītāna ku- ⟨32⟩ mmaṟapalli puṭṭinni Oḍḍadhipuṭṭiki kālō- ⟨33⟩ citamūlyamu peṭṭi vilici vīriki ⟨34⟩ dhāra pōśi Ācaṁdrā[r*]kasthāyi cellaṁgalaya- ⟨35⟩ digā nicce || Ī dharmmu śrīvaiṣṇava rakṣa || ⟨36⟩ likhitamidaṁ perumāṁḍipaṁḍi- ⟨37⟩ tēna || śrīśrīśrīḥ ||
+</details>

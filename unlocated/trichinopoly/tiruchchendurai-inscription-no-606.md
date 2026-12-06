@@ -1,0 +1,17 @@
++++
+title = "Tiruchchendurai inscription (No. 606)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.unlocated.trichinopoly.tiruchchendurai-inscription-no-606`](https://indike.org/pramana/inp.epigraphy.unlocated.trichinopoly.tiruchchendurai-inscription-no-606) · **Language:** `ta`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ स्वस्ति श्री ॥ विक्किरमचॊऴतॆवऱ्कु याण्टु ३- ⟨२⟩ आवतु राजमॆ न्त्र वळनाट्टु उऱैयूर्[क्]कू[ऱ्*]ऱत्तुप् पि- ⟨३⟩ र ह्मदे यम् विरुतरा[च*] पयङ्करच्चरुप्पॆतिमङ्कलत्तु उ- ⟨४⟩ टैया[र्*] तिरुच्चॆन्तुऱैयुटैयार् कॊयिलिल् ⟨५⟩ चिवप्पिरा ह्म णर् मॊकिलियन् उय्यवन्तान् उय्- ⟨६⟩ यनिऩ्ऱाटुवाऩाऩ ऒलॊकवि[ट]ङ्कपट्ट- ⟨७⟩ (न्)नुम् का श्य पन् तॆवन् पॊऱ्कारियान ति[ल्*]लै- ⟨८⟩ ना[य]कपट्टनुम् इव्विरुवॊम् इ दे वर्क्कु पण्- ⟨९⟩ टु उ भ यमा[य्*] वरुकिऱ उपैयङ्कळ् चॆलुत्त ऎ- ⟨१०⟩ ङ्कळुक्कु उटलिल्[आ]मैयिल् वाकूरुटै- ⟨११⟩ [य्]आन् चॊऱ्ऱुणै कङ्कैचटैक्करन्त्[आ]निटै नाङ्कळ् कॊण्[ट*] काचु ⟨१२⟩ पत्तु इक्काचु पत्तुक्कुम् इवाट्[टै वैकाचिमा]तम्मुत- ⟨१३⟩ ल् काचु १ - ऩुक्कु तिङ्कळ् काचु किरम पलिचै पॊलिवताक इक्काचु पत्तुक्कुम् तिग्- ⟨१४⟩ कळ् पॊलिवतान पलिचैत् तिरम• इ इत्तिरमम्•• [र्]ऐक्कुम् इत्तिङ्कळ्- ⟨१५⟩ मुतल् इत्तॆवर्क्कु ऒरु तिरु[न*] न्त ••• क ना[ळ्] ऒ[न्]ऱुक्कु ऎरि- ⟨१६⟩ यु[म्*] ऎण्णै उऴक्काक मासम् ऒऩ्[ऱु]•• रियु••• ऱुणि [इ]प्पटि सम्- ⟨१७⟩ ••••• इप्पटिक्कु इक्()- ⟨१८⟩ कॊयिलि[ल्*] चिवप्पिरामणन् मॊकि[लि]यन् उय्यवन्तान् उय्यनिन्ऱाटुवानान उलॊकविटग्- ⟨१९⟩ कपट्टनॆन्। इवै ऎन् ऎऴुत्तु । इप्पटिक्कु इक्कॊयिलिल् चिवप्पिरामणर् काचिपन् तॆवन्- ⟨२०⟩ पॊऱ्कारियान ति[ल्*][लै]नायकपट्टनॆन् । इवै ऎन् ऎऴुत्तु । इप्पटि अऱिवॊम् विरुतराजपयग्- ⟨२१⟩ करच्चरुप्पॆतिमङ्कलत्तु तिरु[प्*]पॆर् चॆन्तन् ⟨२२⟩ अन न्त नारायणपट्टन् ऎऴुत्तु । इप्पटिक्कु इवै ⟨२३⟩ तिरुच्चिऱ्ऱम्पलनम्पि ऎऴुत्तु । इतु पन् मा हॆ- ⟨२४⟩ श्वर रक्षै ௳ उण्णलाम् नॆय्यॊटु चॊ[ऱु] ऒ- ⟨२५⟩ वातॆ ऎप्पॊऴुतुम् पण्णॆलाम् पाटिइरुक्कला- ⟨२६⟩ म् मण्णॆला म[क]ल्माट निटुर् कूर् कङ्कैचटैक्कर न्ता न् पॊन्माटत् तॆप्पॊऴुतुम् पुक्कु ||—
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ svasti śrī [||*] vikkiramacoḻatevaṟku yāṇṭu 3- ⟨2⟩ āvatu rājame ntra vaḷanāṭṭu Uṟaiyūr[k]kū[ṟ*]ṟattup pi- ⟨3⟩ ra hmadē yam virutarā[ca*] payaṅkaraccaruppetimaṅkalattu U- ⟨4⟩ ṭaiyā[r*] tiruccentuṟaiyuṭaiyār koyilil ⟨5⟩ civappirā hma ṇar mokiliyan Uyyavantān Uy- ⟨6⟩ yaniṉṟāṭuvāṉāṉa Olokavi[ṭa]ṅkapaṭṭa- ⟨7⟩ (n)num kā śya pan tevan poṟkāriyāna ti[l*]lai- ⟨8⟩ nā[ya]kapaṭṭanum Ivviruvom I dē varkku paṇ- ⟨9⟩ ṭu U bha yamā[y*] varukiṟa Upaiyaṅkaḷ celutta E- ⟨10⟩ ṅkaḷukku Uṭalil[ā]maiyil vākūruṭai- ⟨11⟩ [y]ān coṟṟuṇai kaṅkaicaṭaikkarant[ā]niṭai nāṅkaḷ koṇ[ṭa*] kācu ⟨12⟩ pattu Ikkācu pattukkum Ivāṭ[ṭai vaikācimā]tammuta- ⟨13⟩ l kācu 1 - ṉukku tiṅkaḷ kācu kirama palicai polivatāka Ikkācu pattukkum tig- ⟨14⟩ kaḷ polivatāna palicait tirama• I Ittiramam•• [r]aikkum Ittiṅkaḷ- ⟨15⟩ mutal Ittevarkku Oru tiru[na*] nta ••• ka nā[ḷ] O[n]ṟukku Eri- ⟨16⟩ yu[m*] Eṇṇai Uḻakkāka māsam Oṉ[ṟu]•• riyu••• ṟuṇi [i]ppaṭi sam- ⟨17⟩ ••••• Ippaṭikku Ik()- ⟨18⟩ koyili[l*] civappirāmaṇan moki[li]yan Uyyavantān Uyyaninṟāṭuvānāna Ulokaviṭag- ⟨19⟩ kapaṭṭanen[|*] Ivai En Eḻuttu [|*] Ippaṭikku Ikkoyilil civappirāmaṇar kācipan tevan- ⟨20⟩ poṟkāriyāna ti[l*][lai]nāyakapaṭṭanen [|*] Ivai En Eḻuttu [|*] Ippaṭi Aṟivom virutarājapayag- ⟨21⟩ karaccaruppetimaṅkalattu tiru[p*]per centan ⟨22⟩ Ana nta nārāyaṇapaṭṭan Eḻuttu [|*] Ippaṭikku Ivai ⟨23⟩ tirucciṟṟampalanampi Eḻuttu [|*] Itu pan mā he- ⟨24⟩ śvara rakṣai ௳ Uṇṇalām neyyoṭu co[ṟu] O- ⟨25⟩ vāte Eppoḻutum paṇṇelām pāṭiirukkalā- ⟨26⟩ m maṇṇelā ma[ka]lmāṭa niṭur kūr kaṅkaicaṭaikkara ntā n ponmāṭat teppoḻutum pukku ||—
+</details>

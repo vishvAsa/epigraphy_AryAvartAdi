@@ -1,0 +1,17 @@
++++
+title = "Unlocated donative of the time of Achyutarāya (No. 572)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.unlocated.varia.unlocated-donative-of-the-time-of-achyutaraya-no-572`](https://indike.org/pramana/inp.epigraphy.unlocated.varia.unlocated-donative-of-the-time-of-achyutaraya-no-572) · **Language:** `kn` · **Date:** 1537
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ १ शुभमस्तु | श्री वीरभद्रदेवस्य | रथोत्सव सम्ऱुद्धिदः | अच्चुतेंद्रमहाराय | पुरनामांतरां१ ⟨२⟩ कितः | काळॆपल्लीति विख्यात | ग्रामः सीमासमन्वतः | लिख्यते ता(ं)म्रपट्टस्य | शासनेस्मिन् शिलामये | ⟨३⟩ स्वस्ति श्री जयाभ्युदय शालिवाहन शकवरुषंगळु १४५९ नॆय हेमळंबि संवत्सरद ⟨४⟩ कार्तिकवु १२ सोमवारवुथानद्वारशि पु(ं)ण्यकालदलू तुंगभद्रातीर श्रीविठलेश्व ⟨५⟩ रन संनिधियलु श्रीमन् महाराजाधिराज राजपरमेश्वर परराज भयंकर मूरुराय ⟨६⟩ र • • • • • [गॆ] तपुवरायरगंड हिंदुरायसुरत्राण षोडश महादानापरानिरत श्री ⟨७⟩ • • • • • [द्र] वरकुमार श्रीवीरप्रताप श्री·अच्चुतदे[व*] महाराय • • • [क्षि]वीरेश्वरदेवरिगॆ निजमा ⟨८⟩ • • • • • • • • • • दिलकिसॆटि मुद्दमांबावरकुमार पॆ[नु] • • • • • [ळ] राग • • • • • • • • • • • • • नित्यप्र ⟨९⟩ • • • • • वर परमेश्वर श्री लेपाक्ष वीरेस्वरदेव • • • • • म[दि]वैभवण ⟨१०⟩ ग • • • • • राज्य मा[लु]वूर स्तळ | तोटरॆ ग्राम हॊसहळि • • • • • • • • • • ⟨११⟩ • • • • • गॊंडनहळि यी यॆरडु ग्रामद • • • • • गॊंडनहळि हिरिय ⟨१२⟩ • • • • • [यि] यॆरडु ग्रामद हॊलकॆ पडुवलु | चिकहॊल मेरॆ • • ग्र • • • • • निरिसि ⟨१३⟩ • • • • • • • • • • ग तेजस्वाम्य • • • • • • • • • • वच ⟨१४⟩ • • • • • • • • • • वॆंब सर्व • • • वनु • • • [नि]म ⟨१५⟩ • • • • • वीरेश्वर • • • • • • • • • • [गळ] बिंनाहवनु प्रतिपालिसियी ⟨१६⟩ • • • • • राय महारायरु • • • • • वैभवंगळिगॆ सहिरंण्योदक ⟨१७⟩ दान धारापूर्वकवागि आ • [द्रा] • • • • • गि सर्वमांन्यवागि धारॆनॆरॆदु कॊटता ⟨१८⟩ म्रशासनद प्रति || स्वदत्ताद्वि[गु]णं पु(ं)ण्यं • • • दत्तानुपालनं | परदत्तापहा ⟨१९⟩ रेण • • • • • लं भवेत् ||
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ 1 śubhamastu | śrī vīrabhadradēvasya | rathōtsava samṟuddhidaḥ | Accutēṁdramahārāya | puranāmāṁtarāṁ1 ⟨2⟩ kitaḥ | kāḷepallīti vikhyāta | grāmaḥ sīmāsamanvataḥ | likhyatē tā(ṁ)mrapaṭṭasya | śāsanēsmin śilāmayē | ⟨3⟩ svasti śrī jayābhyudaya śālivāhana śakavaruṣaṁgaḷu 1459 neya hēmaḷaṁbi saṁvatsarada ⟨4⟩ kārtikavu 12 sōmavāravuthānadvāraśi pu(ṁ)ṇyakāladalū tuṁgabhadrātīra śrīviṭhalēśva ⟨5⟩ rana saṁnidhiyalu śrīman mahārājādhirāja rājaparamēśvara pararāja bhayaṁkara mūrurāya ⟨6⟩ ra • • • • • [ge] tapuvarāyaragaṁḍa hiṁdurāyasuratrāṇa ṣōḍaśa mahādānāparānirata śrī ⟨7⟩ • • • • • [dra] varakumāra śrīvīrapratāpa śrī·accutadē[va*] mahārāya • • • [kṣi]vīrēśvaradēvarige nijamā ⟨8⟩ • • • • • • • • • • dilakiseṭi muddamāṁbāvarakumāra pe[nu] • • • • • [ḷa] rāga • • • • • • • • • • • • • nityapra ⟨9⟩ • • • • • vara paramēśvara śrī lēpākṣa vīrēsvaradēva • • • • • ma[di]vaibhavaṇa ⟨10⟩ ga • • • • • rājya mā[lu]vūra staḷa | tōṭare grāma hosahaḷi • • • • • • • • • • ⟨11⟩ • • • • • goṁḍanahaḷi yī yeraḍu grāmada • • • • • goṁḍanahaḷi hiriya ⟨12⟩ • • • • • [yi] yeraḍu grāmada holake paḍuvalu | cikahola mēre • • gra • • • • • nirisi ⟨13⟩ • • • • • • • • • • ga tējasvāmya • • • • • • • • • • vaca ⟨14⟩ • • • • • • • • • • veṁba sarva • • • vanu • • • [ni]ma ⟨15⟩ • • • • • vīrēśvara • • • • • • • • • • [gaḷa] biṁnāhavanu pratipālisiyī ⟨16⟩ • • • • • rāya mahārāyaru • • • • • vaibhavaṁgaḷige sahiraṁṇyōdaka ⟨17⟩ dāna dhārāpūrvakavāgi Ā • [drā] • • • • • gi sarvamāṁnyavāgi dhāreneredu koṭatā ⟨18⟩ mraśāsanada prati || svadattādvi[gu]ṇaṁ pu(ṁ)ṇyaṁ • • • dattānupālanaṁ | paradattāpahā ⟨19⟩ rēṇa • • • • • laṁ bhavēt ||
+</details>

@@ -1,0 +1,17 @@
++++
+title = "Hampi inscription (No. 266)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.unlocated.varia.hampi-inscription-no-266`](https://indike.org/pramana/inp.epigraphy.unlocated.varia.hampi-inscription-no-266) · **Language:** `kn`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ शुभमस्तु [|] श्रीवीरभद्रने गति(हि) । ⟨२⟩ नमस्तुंगशिरश्चुंबिचंद्रचाम- ⟨३⟩ रचारवे | त्रैलोक्यनगरारं- ⟨४⟩ भ्(आ)मुलस्तंभाय शंभवे || ⟨५⟩ स्वस्ति । श्रीजयाद्भुदयशालिवा- ⟨६⟩ हनशकवरुषं १४६७ नॆय ⟨७⟩ विश्वाव[सु*]संवत्सरद ज्येष्ठ शु ११ ⟨८⟩ शुक्रदलु श्रीम(ं)न्महाराजा- ⟨९⟩ धिराज राजपरमेश्वर श्रीवी- ⟨१०⟩ रप्रताप श्रीवीरसदाशिवदेव- ⟨११⟩ महारायरु विद्यानगरद- ⟨१२⟩ ल्लि रत्नसिंह्यासनारूडरागि प्रुथ्वीरा- ⟨१३⟩ ज्यं गै·उत्तं यिरलु सदाशिव- ⟨१४⟩ रायर कार्य्यकॆ कर्त्तराद रामरा- ⟨१५⟩ जय्यनवर त(ं)म्मंदिरु प्रधा- ⟨१६⟩ नि ऎऱदिंमराजय्य- ⟨१७⟩ नवर दळवायि जंगमै- ⟨१८⟩ य्यनवरु सदाशिवदेवम- ⟨१९⟩ [हा]रायरि[गू] रामराजै- ⟨२०⟩ य्यनवरिगू प्रधानि ऎऱ- ⟨२१⟩ दिंमराजय्यनवरिगू पु(ं)- ⟨२२⟩ ण्यवागबेकॆंदु क्ड़्ष्णापुरद पेटॆय ⟨२३⟩ हिरियकालुवॆय छत्रद बळियलू ⟨२४⟩ कटिस्तंथा मुदुवीरंणन प्रतिष्टयनू ⟨२५⟩ माडि प्रतिष्ठाकालदलू मुदुवीरंणगॆ ⟨२६⟩ चिंनद आभरणगळु रजतादि·उपकर- ⟨२७⟩ णगळनू समर्पि[सि] देवर श्रीकार्य्यगळि- ⟨२८⟩ गॆ दीपाराधनॆ फ[ला]पूपादि नित्यनैवेद्यगळि- ⟨२९⟩ गॆयू नैमित्तिक पंचपर्व रथम[हो]त्स- ⟨३०⟩ व ब्राह्मणविनियोग अंगरंगवैभो- ⟨३१⟩ गमॊदलाद विनियोगगळिगागि तत्कालद- ⟨३२⟩ ल्लि सर्वमान्यवागि समर्पि[स्त] स्वास्तॆगळु [हि]रिस- ⟨३३⟩ त्रदलु दिन १ कं अकि [सिधॆ] हॆसरु सिधॆ १ तु- ⟨३४⟩ प पडि १ ऎंणॆ पडि १ उ[पु] पडि कायि- ⟨३५⟩ मेलोगर मण ÷ होळु [१]६ वीळ्यदॆलॆ ⟨३६⟩ [२]६ निंबॆ[य]हणु ३ मॆणसु शंभार ⟨३७⟩ [स]ह क्रुष्णापुरदपेटॆयलु मूलॆवी- ⟨३८⟩ स नानाहेरु १ क्कॆ सलु·उदु कासु १ सोम- ⟨३९⟩ वारदलु अंगडि १ कॆ सलुव कासु १ ⟨४०⟩ [·अ]चुतापुरदपेटॆयलु मूलॆवीस ⟨४१⟩ ऒळहेरु १ कॆ सलु·उदु कासु १ म[ं*]- ⟨४२⟩ गळवारदलू अंगडि १ कॆ सलुव कासु १ ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ śubhamastu [|] śrīvīrabhadranē gati(hi) [|*] ⟨2⟩ namastuṁgaśiraścuṁbicaṁdracāma- ⟨3⟩ racāravē | trailōkyanagarāraṁ- ⟨4⟩ bh(ā)mulastaṁbhāya śaṁbhavē || ⟨5⟩ svasti [|*] śrījayādbhudayaśālivā- ⟨6⟩ hanaśakavaruṣaṁ 1467 neya ⟨7⟩ viśvāva[su*]saṁvatsarada jyēṣṭha śu 11 ⟨8⟩ śukradalu śrīma(ṁ)nmahārājā- ⟨9⟩ dhirāja rājaparamēśvara śrīvī- ⟨10⟩ rapratāpa śrīvīrasadāśivadēva- ⟨11⟩ mahārāyaru vidyānagarada- ⟨12⟩ lli ratnasiṁhyāsanārūḍarāgi pruthvīrā- ⟨13⟩ jyaṁ gai·uttaṁ yiralu sadāśiva- ⟨14⟩ rāyara kāryyake karttarāda rāmarā- ⟨15⟩ jayyanavara ta(ṁ)mmaṁdiru pradhā- ⟨16⟩ ni Eṟadiṁmarājayya- ⟨17⟩ navara daḷavāyi jaṁgamai- ⟨18⟩ yyanavaru sadāśivadēvama- ⟨19⟩ [hā]rāyari[gū] rāmarājai- ⟨20⟩ yyanavarigū pradhāni Eṟa- ⟨21⟩ diṁmarājayyanavarigū pu(ṁ)- ⟨22⟩ ṇyavāgabēkeṁdu kṛṣṇāpurada pēṭeya ⟨23⟩ hiriyakāluveya chatrada baḷiyalū ⟨24⟩ kaṭistaṁthā muduvīraṁṇana pratiṣṭayanū ⟨25⟩ māḍi pratiṣṭhākāladalū muduvīraṁṇage ⟨26⟩ ciṁnada Ābharaṇagaḷu rajatādi·upakara- ⟨27⟩ ṇagaḷanū samarpi[si] dēvara śrīkāryyagaḷi- ⟨28⟩ ge dīpārādhane pha[lā]pūpādi nityanaivēdyagaḷi- ⟨29⟩ geyū naimittika paṁcaparva rathama[hō]tsa- ⟨30⟩ va brāhmaṇaviniyōga Aṁgaraṁgavaibhō- ⟨31⟩ gamodalāda viniyōgagaḷigāgi tatkālada- ⟨32⟩ lli sarvamānyavāgi samarpi[sta] svāstegaḷu [hi]risa- ⟨33⟩ tradalu dina 1 kaṁ Aki [sidhe] hesaru sidhe 1 tu- ⟨34⟩ pa paḍi 1 Eṁṇe paḍi 1 U[pu] paḍi kāyi- ⟨35⟩ mēlōgara maṇa ÷ hōḷu [1]6 vīḷyadele ⟨36⟩ [2]6 niṁbe[ya]haṇu 3 meṇasu śaṁbhāra ⟨37⟩ [sa]ha kruṣṇāpuradapēṭeyalu mūlevī- ⟨38⟩ sa nānāhēru 1 kke salu·udu kāsu 1 sōma- ⟨39⟩ vāradalu Aṁgaḍi 1 ke saluva kāsu 1 ⟨40⟩ [·a]cutāpuradapēṭeyalu mūlevīsa ⟨41⟩ Oḷahēru 1 ke salu·udu kāsu 1 ma[ṁ*]- ⟨42⟩ gaḷavāradalū Aṁgaḍi 1 ke saluva kāsu 1 [||*]
+</details>

@@ -1,0 +1,17 @@
++++
+title = "Srivaikuntham inscription (No. 738)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.unlocated.varia.srivaikuntham-inscription-no-738`](https://indike.org/pramana/inp.epigraphy.unlocated.varia.srivaikuntham-inscription-no-738) · **Language:** `ta`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ स्वस्ति श्री ॥ तिरुवऴुतिवळनाट्टु ब्रह्मदे यम् चिवैकु[न्]तमाऩ राजॆ न्त्र च्च[तु*] र्वेदि मङ्कलत्तु म हास भै यॊ मॊलै ⟨२⟩ उत्तर देश त्तु स्वस्तिग्राम त्तु पराशरगोत्र त्तु सोम ना थ पण्टितर् मकऩ् अऩन्तचिवपण्टितऱ्क्कु श्रीविरपाण्टिय दे वऱ्कु या- ⟨३⟩ ण्टु १५ - वतु कात्तिकैमात[त्*]तु १३ - तियतियुम् अपरपक्ष त्तु सप्तमि युम् वियाऴक्किऴमैयुम् पॆऱ्ऱ म कत्तुनाळ् उ दकपूर्व कम्[आ*]क धर्मदा ऩम् पण्णि कुटुत्[त] ⟨४⟩ निलमावतु इवूऱ् वटकिऴ्पिटाकै व र कुणमङ्कलत्तु अळ्ळम्पळ्ळक्कट्टळै कॊतुकुलवाय्क्कालुक्कु तॆऱ्कु मुतऱ्क् काल्•••• पॆरुवतिक्कु मॆऱ्- ⟨५⟩ कुम् मुतल् पाटक तमणैपटि निलम् नालुमाविल् म्[ऎ]क्कटैय निलम् [इर]ण्टुमा इन्निलम् इरण्टुमावुम् इतकिमतिमुतल् इवूऱ् श्रीकैलासमु[ट्]ऐय नाय- ⟨६⟩ ऩाऱ् कॊयिलिल् नायऩाऱ् अऴकाण्टार् ऎऴुन्त[रु*]ळिवित्त अऴ[क*]प्पॆरुमाळ् नायकऱ्क्कु अमुतुपटि चात्तुप्पटि उळ्ळिट्ट नि[त्*]तम् निमन्तङ्कळुक्कु नायऩाऱ् इ- ⟨७⟩ निलम् इरण्टुमाविल् कटमै अन्तरायम् कुटुत्तरुळिऩमैयिल् नाङ्कळुम् इनिलम् इरण्[टु]मावुम् इवऱ्क्कु उ द क पूर्व माक दा ऩम् पण्णिऩ- ⟨८⟩ मैयिल् इनिलत्तुक्कु कऱ्पूरविलै कारियवाराऴ्च्चियुम् सभा विऩियॊ ग मुम् मऱ्ऱुम् ऎप्पॆऱ्पट्ट वरिकळुम् तविन्तॊम् इप्पटिक्कु ⟨९⟩ इनियॊ ग म् पिटिपाटाक कॊण्टु तमक्कु दा ना दा न क्रयविक्र यङ्कळुक्कु उरिच्चाक उद क पूर्व माक इ न्नि लम् अऩु भ विक्क इवै काराम्पिच्[ऎ]ट्टु ⟨१०⟩ श्रीक्ड़्ष्ण ऩ् ऎऴुत्तु इवै किराञ्चि तिरुवरङ्क देवभ ट्[ट*]ऩ् ऎऴुत्तु इवै कार[म्*]पिचॆट्टु ड़्षि कॆ शभ ट्टसॊमयाजि ऎऴुत्तु इवै पिचि[ण्]टि श्रीक्ड़्- ⟨११⟩ [ष्ण] भ [ट्*]टसॊमयाजि ऎऴुत्तु इवै पिचिण्टि चॊम[ना]तऩ् ऎऴुत्तु इवै कारम्पिचॆट्टु अरुळाळपॆरुमाळ् ऎऴुत्तु इवै किराञ्चि पर
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ svasti śrī [||*] tiruvaḻutivaḷanāṭṭu brahmadē yam civaiku[n]tamāṉa rāje ntra cca[tu*] rvēdi maṅkalattu ma hāsa bhai yo molai ⟨2⟩ Uttara dēśa ttu svastigrāma ttu parāśaragōtra ttu sōma nā tha paṇṭitar makaṉ Aṉantacivapaṇṭitaṟkku śrīvirapāṇṭiya dē vaṟku yā- ⟨3⟩ ṇṭu 15 - vatu kāttikaimāta[t*]tu 13 - tiyatiyum Aparapakṣa ttu saptami yum viyāḻakkiḻamaiyum peṟṟa ma kattunāḷ U dakapūrva kam[ā*]ka dharmadā ṉam paṇṇi kuṭut[ta] ⟨4⟩ nilamāvatu Ivūṟ vaṭakiḻpiṭākai va ra kuṇamaṅkalattu Aḷḷampaḷḷakkaṭṭaḷai kotukulavāykkālukku teṟku mutaṟk kāl•••• peruvatikku meṟ- ⟨5⟩ kum mutal pāṭaka tamaṇaipaṭi nilam nālumāvil m[e]kkaṭaiya nilam [ira]ṇṭumā Innilam Iraṇṭumāvum Itakimatimutal Ivūṟ śrīkailāsamu[ṭ]aiya nāya- ⟨6⟩ ṉāṟ koyilil nāyaṉāṟ Aḻakāṇṭār Eḻunta[ru*]ḷivitta Aḻa[ka*]pperumāḷ nāyakaṟkku Amutupaṭi cāttuppaṭi Uḷḷiṭṭa ni[t*]tam nimantaṅkaḷukku nāyaṉāṟ I- ⟨7⟩ nilam Iraṇṭumāvil kaṭamai Antarāyam kuṭuttaruḷiṉamaiyil nāṅkaḷum Inilam Iraṇ[ṭu]māvum Ivaṟkku U da ka pūrva māka dā ṉam paṇṇiṉa- ⟨8⟩ maiyil Inilattukku kaṟpūravilai kāriyavārāḻcciyum sabhā viṉiyo ga mum maṟṟum Eppeṟpaṭṭa varikaḷum tavintom Ippaṭikku ⟨9⟩ Iniyo ga m piṭipāṭāka koṇṭu tamakku dā nā dā na krayavikra yaṅkaḷukku Uriccāka Uda ka pūrva māka I nni lam Aṉu bha vikka Ivai kārāmpic[e]ṭṭu ⟨10⟩ śrīkṛṣṇa ṉ Eḻuttu Ivai kirāñci tiruvaraṅka dēvabha ṭ[ṭa*]ṉ Eḻuttu Ivai kāra[m*]piceṭṭu ṛṣi ke śabha ṭṭasomayāji Eḻuttu Ivai pici[ṇ]ṭi śrīkṛ- ⟨11⟩ [ṣṇa] bha [ṭ*]ṭasomayāji Eḻuttu Ivai piciṇṭi coma[nā]taṉ Eḻuttu Ivai kārampiceṭṭu Aruḷāḷaperumāḷ Eḻuttu Ivai kirāñci para
+</details>

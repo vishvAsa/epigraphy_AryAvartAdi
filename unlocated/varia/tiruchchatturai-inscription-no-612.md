@@ -1,0 +1,17 @@
++++
+title = "Tiruchchatturai inscription (No. 612)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.unlocated.varia.tiruchchatturai-inscription-no-612`](https://indike.org/pramana/inp.epigraphy.unlocated.varia.tiruchchatturai-inscription-no-612) · **Language:** `ta`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ स्वस्ति श्री ॥ कॊइराज राजदे व्(आ)राऩ कॊ- ⟨२⟩ विरा जकॆचरिप न्म [ऱ्*]कु याण्टु ७ आवतु किऴाऱ्क्कूऱ्ऱ- ⟨३⟩ त्तु निऱैमतियि श्व रमाऩ नटुविऱ्ऱळि तॆवर् ⟨४⟩ निवन्तम् क्[ऎ]ट्टरुळि इ दे वर्क्कु उळ्ळुरिलॆयु मि देव- ⟨५⟩ र्क्कु तिरुवमुतुक्कु निलञ् चॆय्तु(क्) कुटुक्कवॆऩ्- ⟨६⟩ ऱु श्रीकार्य [म् चॆ]य्किऩ्[ऱ] मिऩवऩ् विळत्तूर्ना- ⟨७⟩ ट्टुक्कॊऩुक्कु अ[रुळिच्]चॆय्य तिरुवमुतुक्कु ⟨८⟩ निलनिव[न्तञ्] चॆय्तपटि ऒरुना[ळै]क्कु तिरुव- ⟨९⟩ मु(तु)तरिचि नालुपॊतुक्कुम् अरिचि•• क्कि ⟨१०⟩ नॆ[ल्*]लु(क्) कुऱु[णि*] कूलि एऱ्ऱु • ताक•• पण्टा•• ⟨११⟩ तम् [न्]ऎल्लु कम् कऱियमुतुक्[कु]•• ⟨१२⟩ क् [क्]आयमुतुक्कुम् तयिरमुतुक्कु[म् नॆय्यमु]- ⟨१३⟩ तुक्कुम् विऱकु[क्*]कुम् आक नॆल्लु••• ⟨१४⟩ क्कु मु[न्*]नाऴि उरियुम् आक निचतम् नॆल्लु ⟨१५⟩ वुप आक आण्टुवरै नॆल्लु••••• ⟨१६⟩ •• क्किऩुक्कु निलनिवन्तञ् चॆय्त निलत्तुक्कुक् किऴ्- ⟨१७⟩ पा[ऱ्*]क् कॆल्लै नटुविऱ्ऱळि उट्च्चिऱुवाय्[क्*]का- ⟨१८⟩ लुक्कु मॆऱ्क्कुम् तॆऩ्पाऱ् कॆल्लै इराजराज- ⟨१९⟩ वाय्क्कालिऩ् तॆऩ्करै नटुविऱ्ऱळि कूत्तिकळ् ⟨२०⟩ नि(ल)ल[त्*]तुक्कुम् च[वै]क्कु पङ्कुक्कुम् इराजराज[ऩ्] ऎरि ⟨२१⟩ वा(आ)य्क्कालुक्कु वटक्कुम् मॆपाल् कॆल्लै ⟨२२⟩ इरायूर् धन्म र् पळिपटै निल[त्*]तुक्कु किऴक्कुम् वटपार्क् कॆल्लै•• ⟨२३⟩ न्तुरुळियिऩ् वटकरैक् कुळमुम् इतऩ्मॆलैच् चॆय्युम् मट•• ⟨२४⟩ न्तुरुळिक्कु तॆ[ऱ्*]क्कुम् [इच् ऐ] त्त पॆरुनाऩ् कॆल्लैयिल् अकप्पट्ट नि र्निल- ⟨२५⟩ मुम् पुऩ्चॆयुम् तॊट्टग्(क)कळुम् मिकुतिक् कुऱैमै उट्पट ⟨२६⟩ निलम् उऱायिल् काणिक्कटऩ् आण्टुवरै नॆल्लु २०० ⟨२७⟩ ४७ क्कुम् इरुनूऱ्ऱु ना[ऱ्*]प्पत्तॆऴुकलऩॆत् तूणि[प्*] पतक्कु•• ⟨२८⟩ म् इनिलम्(क्) काणिक्कटनाक कॊण्टु तिरुवमु(त)तु अ[ट्*]टक्कटवॊम् इत•• ⟨२९⟩ ळिप्पट्टु उटैयॊम् इतु प न्मा हॆ श्वर रक्षै ||—
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ svasti śrī [||*] koirāja rājadē v(ā)rāṉa ko- ⟨2⟩ virā jakecaripa nma [ṟ*]ku yāṇṭu 7 Āvatu kiḻāṟkkūṟṟa- ⟨3⟩ ttu niṟaimatiyi śva ramāṉa naṭuviṟṟaḷi tevar ⟨4⟩ nivantam k[e]ṭṭaruḷi I dē varkku Uḷḷurileyu mi dēva- ⟨5⟩ rkku tiruvamutukku nilañ ceytu(k) kuṭukkaveṉ- ⟨6⟩ ṟu śrīkārya [m ce]ykiṉ[ṟa] miṉavaṉ viḷattūrnā- ⟨7⟩ ṭṭukkoṉukku A[ruḷic]ceyya tiruvamutukku ⟨8⟩ nilaniva[ntañ] ceytapaṭi Orunā[ḷai]kku tiruva- ⟨9⟩ mu(tu)tarici nālupotukkum Arici•• kki ⟨10⟩ ne[l*]lu(k) kuṟu[ṇi*] kūli Ēṟṟu • tāka•• paṇṭā•• ⟨11⟩ tam [n]ellu kam kaṟiyamutuk[ku]•• ⟨12⟩ k [k]āyamutukkum tayiramutukku[m neyyamu]- ⟨13⟩ tukkum viṟaku[k*]kum Āka nellu••• ⟨14⟩ kku mu[n*]nāḻi Uriyum Āka nicatam nellu ⟨15⟩ vupa Āka Āṇṭuvarai nellu••••• ⟨16⟩ •• kkiṉukku nilanivantañ ceyta nilattukkuk kiḻ- ⟨17⟩ pā[ṟ*]k kellai naṭuviṟṟaḷi Uṭcciṟuvāy[k*]kā- ⟨18⟩ lukku meṟkkum teṉpāṟ kellai Irājarāja- ⟨19⟩ vāykkāliṉ teṉkarai naṭuviṟṟaḷi kūttikaḷ ⟨20⟩ ni(la)la[t*]tukkum ca[vai]kku paṅkukkum Irājarāja[ṉ] Eri ⟨21⟩ vā(ā)ykkālukku vaṭakkum mepāl kellai ⟨22⟩ Irāyūr dhanma r paḷipaṭai nila[t*]tukku kiḻakkum vaṭapārk kellai•• ⟨23⟩ nturuḷiyiṉ vaṭakaraik kuḷamum Itaṉmelaic ceyyum maṭa•• ⟨24⟩ nturuḷikku te[ṟ*]kkum [ic ai] tta perunāṉ kellaiyil Akappaṭṭa ni rnila- ⟨25⟩ mum puṉceyum toṭṭag(ka)kaḷum mikutik kuṟaimai Uṭpaṭa ⟨26⟩ nilam Uṟāyil kāṇikkaṭaṉ Āṇṭuvarai nellu 200 ⟨27⟩ 47 kkum Irunūṟṟu nā[ṟ*]ppatteḻukalaṉet tūṇi[p*] patakku•• ⟨28⟩ m Inilam(k) kāṇikkaṭanāka koṇṭu tiruvamu(ta)tu A[ṭ*]ṭakkaṭavom Ita•• ⟨29⟩ ḷippaṭṭu Uṭaiyom Itu pa nmā he śvara rakṣai ||—
+</details>

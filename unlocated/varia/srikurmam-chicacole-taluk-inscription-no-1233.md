@@ -1,0 +1,17 @@
++++
+title = "Srikurmam Chicacole Taluk inscription (No. 1233)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.unlocated.varia.srikurmam-chicacole-taluk-inscription-no-1233`](https://indike.org/pramana/inp.epigraphy.unlocated.varia.srikurmam-chicacole-taluk-inscription-no-1233) · **Language:** `kn`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ [स्व]स्ति ॥ शाकाब्दे लोकरत्नावनिशशिगणिते ⟨२⟩ व्रिश्चिकं याति भानौ शुक्ले कंद्दर्प्पतिथ्या(ं) म्मु- ⟨३⟩ दुसलिसचिवा भानुदेवाभिव्रिद्यै | कॊन्नग्रामे ⟨४⟩ प्रदद्या त्कमठपुरपते[ः*] ब्रध्नवाटे प्रमाणं ⟨५⟩ भूभागं तच्च पंच्चाम्रितमणिसमये यॆन्निवे- ⟨६⟩ द्यं तदुत्थं | तांबूलद्वयसंयुतं परिर्य्यलं च्छ- ⟨७⟩ कं च्च सापूपकं निष्कैकेन सवन्वितं भगवत[ः*] श्री- ⟨८⟩ कार्य्यसंसिद्धये । विप्रेभ्यो विरचय्य पंच्चदश- ⟨९⟩ संख्या नायकास्यभ्यदादाज्ञामाप्य मुनीश्वरो नरह- ⟨१०⟩ रि[ः*] श्रीभानुदेवश्रितुः ॥ ब्राह्मणनामानि लिख्यंत्ते | ⟨११⟩ कौंड्डिन्यगोत्रे कॊम्मनसोमयाजिनः भारद्वाजगोत्रे ⟨१२⟩ नामुपुडियशासि यॆज्ञेश्वरप्पनकूर्म्मनाथपट्टपेरु- ⟨१३⟩ मांडिदासिमेरु·अप्पननामानः | काश्यपगोत्रे ⟨१४⟩ श्रीक्रि[ष्ण]दासितिरुवॆंगळदासि[ना*]मानौ | कौंडिन्यगो- ⟨१५⟩ त्रे कऱ्ऱिपुरायिनायकातल्लॆमंच्चिनमानौ | हरि- ⟨१६⟩ तगोत्रे कू[र्*]म्मनाथशर्म्म वत्सगोत्रे अन्नेशर्म्म- ⟨१७⟩ काश्यपगोत्रे स्थानापतिरेकः | ⟨१८⟩ कपिगोत्रे सूर्य्यदेवभट्टोपाध्यायाः प्पु- ⟨१९⟩ राणपाठकाः पूतिमाषगोत्रे शाषनाधि- ⟨२०⟩ कारी कामदेव सेनाधीश्वराः | एते वीरश्रीभानु- ⟨२१⟩ देवाज्ञया नराहरिश्रीचरणप्रतिष्टिता पंच्चद- ⟨२२⟩ श वैष्णवनायका अपरे त्रिंशन्नायकाश्च पंचो- ⟨२३⟩ त्तरचत्वारिंशत् ब्राह्मणा सर्व्वैस्सम्मीळ्य सकल- ⟨२४⟩ श्रीकार्य्याणि निर्व्वत्याचंद्रार्क्कं सुखमनुभवंत्तु ॥ ⟨२५⟩ स्वदत्तां परदत्तां वा यो हरेतु वसुंधरां । षष्टिं ⟨२६⟩ वरुषसहस्राणि विष्टायां जा[य*]ते क्रिमि[ः ||*] ⟨२७⟩ उद्ध्रित्य कुदुपिग्रामं पू[र्*]व्वलुप्तं मुनीश्वरः । भां- ⟨२८⟩ डागारे तु यॆद्देयमेभिस्तस्याददात्स्वयं ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ [sva]sti [||*] śākābdē lōkaratnāvaniśaśigaṇitē ⟨2⟩ vriścikaṁ yāti bhānau śuklē kaṁddarppatithyā(ṁ) mmu- ⟨3⟩ dusalisacivā bhānudēvābhivridyai | konnagrāmē ⟨4⟩ pradadyā tkamaṭhapurapatē[ḥ*] bradhnavāṭē pramāṇaṁ ⟨5⟩ bhūbhāgaṁ tacca paṁccāmritamaṇisamayē yennivē- ⟨6⟩ dyaṁ tadutthaṁ | tāṁbūladvayasaṁyutaṁ pariryyalaṁ ccha- ⟨7⟩ kaṁ cca sāpūpakaṁ niṣkaikēna savanvitaṁ bhagavata[ḥ*] śrī- ⟨8⟩ kāryyasaṁsiddhayē [|*] viprēbhyō viracayya paṁccadaśa- ⟨9⟩ saṁkhyā nāyakāsyabhyadādājñāmāpya munīśvarō naraha- ⟨10⟩ ri[ḥ*] śrībhānudēvaśrituḥ [||*] brāhmaṇanāmāni likhyaṁttē | ⟨11⟩ kauṁḍḍinyagōtrē kommanasōmayājinaḥ bhāradvājagōtrē ⟨12⟩ nāmupuḍiyaśāsi yejñēśvarappanakūrmmanāthapaṭṭapēru- ⟨13⟩ māṁḍidāsimēru·appananāmānaḥ | kāśyapagōtrē ⟨14⟩ śrīkri[ṣṇa]dāsitiruveṁgaḷadāsi[nā*]mānau | kauṁḍinyagō- ⟨15⟩ trē kaṟṟipurāyināyakātallemaṁccinamānau | hari- ⟨16⟩ tagōtrē kū[r*]mmanāthaśarmma vatsagōtrē Annēśarmma- ⟨17⟩ kāśyapagōtrē sthānāpatirēkaḥ | ⟨18⟩ kapigōtrē sūryyadēvabhaṭṭōpādhyāyāḥ ppu- ⟨19⟩ rāṇapāṭhakāḥ pūtimāṣagōtrē śāṣanādhi- ⟨20⟩ kārī kāmadēva sēnādhīśvarāḥ | Ētē vīraśrībhānu- ⟨21⟩ dēvājñayā narāhariśrīcaraṇapratiṣṭitā paṁccada- ⟨22⟩ śa vaiṣṇavanāyakā Aparē triṁśannāyakāśca paṁcō- ⟨23⟩ ttaracatvāriṁśat brāhmaṇā sarvvaissammīḷya sakala- ⟨24⟩ śrīkāryyāṇi nirvvatyācaṁdrārkkaṁ sukhamanubhavaṁttu [||*] ⟨25⟩ svadattāṁ paradattāṁ vā yō harētu vasuṁdharāṁ [|*] ṣaṣṭiṁ ⟨26⟩ varuṣasahasrāṇi viṣṭāyāṁ jā[ya*]tē krimi[ḥ ||*] ⟨27⟩ Uddhritya kudupigrāmaṁ pū[r*]vvaluptaṁ munīśvaraḥ [|*] bhāṁ- ⟨28⟩ ḍāgārē tu yeddēyamēbhistasyādadātsvayaṁ [||*]
+</details>

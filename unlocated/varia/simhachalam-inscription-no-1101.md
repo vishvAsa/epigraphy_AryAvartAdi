@@ -1,0 +1,17 @@
++++
+title = "Simhachalam inscription (No. 1101)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.unlocated.varia.simhachalam-inscription-no-1101`](https://indike.org/pramana/inp.epigraphy.unlocated.varia.simhachalam-inscription-no-1101) · **Language:** `kn`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ स्वस्ति श्री | अव्यात् करींद्ररिपुभूध(द)रनायकस्स श्रीपल्लवा- ⟨२⟩ ख्यकुलजातमहीपवर्यं | सौ·उभाग्यदेवमनिषं (|) शततं न्ड़्सिंह्य- ⟨३⟩ पुत्र[ं] कलत्रसहितं द्विजपारिजातं ॥ श्रीशकवरुषंबुलु १३४२ गुनें- ⟨४⟩ टि ज्येष्ठ सुक्ल १० मि भुदवरानम वीरगोटपु पुरुषोत्तमराजुल कॊड्कु भा- ⟨५⟩ रद्वाजगोत्रुंडैन सौभाग्यदेवराजुलु तमकु शुक्ड़्तंगानु श्रीनर- ⟨६⟩ सिंह्यनातुनिकि नित्यंनु समर्प्पिंचॆन अमुदुपडि बीयमु तु ४ कै पॆ- ⟨७⟩ टिन त्रॆंगाडचॆऱुवु वॆनक जलक्षेत्रं पुट्लु रॆंडु २ इ आरंगि[ं*]पनु वॆं- ⟨८⟩ डि तल्य १ ल ऎतु विस्य १ पल १८ वॆंडि तंब पल ९ इ मादेवि वॆंडि कु- ⟨९⟩ डुकलु २ ल पल ६ तंबगर्य्य २ ल विस्य ४ पल १४ इ आरगिं[पि]न प्रसादं बु- ⟨१०⟩ जिंचि उभयदुपल कॊलुवंगलरु सिंगिनतगोपुनायंडु गॊड १ मंचिने- ⟨११⟩ निदासि गॊड १ नुंकलसिंगुनंब्यळु गॊडु १ अव्यनंबळनरिसन गॊड १ सियम- ⟨१२⟩ हसेनपति दिव्यकॊ १ नरशि·अप्पय दिव्यको १ पॆरणि नरिसिनायडु अलावटं १ वल्लभन- ⟨१३⟩ ंभ्यळसिंगर अरिगिरिनि आलवट १ पद्मनिदि वॆंडि टंकलु • २० ल कॊलुपुलु ४ ंटि दोस्सासि [त]- ⟨१४⟩ न गरायनिब[ंध*] १ मेग[पु] अर्च्चनगरय निबंध १ पुरुषसूत्रमु सिंगिनायक तमिनाय- ⟨१५⟩ डु कु १ कंचिनडु कु १ ग प[ं]ड्रॆ[ं]डु कॊलुपुलु असंद्रार्क्कस्ता·इगा कॊलुवंगलारु ⟨१६⟩ इ कॊमरिक सौ·उरम्म द(ं)त्तं ⟨१७⟩ प्रतिदिवसमु सन्निधि वॆलुगु- ⟨१८⟩ टकु अखंडदीप १ नॆ·इ नॆलकु ⟨१९⟩ पु ७ || गो·इंदुना·इनि कॊड्कु अन्न- ⟨२०⟩ मगोच्रना पॆटिन मोदा[लु] ५० इतनि[कि] ⟨२१⟩ कुडुजीतानकु पॆटिन त्रॆंगाड ज- ⟨२२⟩ लक्षेत्र पु(ं)टडु १ दीपद[ं]ड्य १ अ ⟨२३⟩ [·ऎ]त्तु विस्य इ दीप • • आचंद्रा- ⟨२४⟩ र्क्कस्ता·इगानु पॆटंगलांडु इ ⟨२५⟩ धर्म्मु श्रीवैष्णव रक्ष श्री- ⟨२६⟩ श्रीश्री
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ svasti śrī | Avyāt karīṁdraripubhūdha(da)ranāyakassa śrīpallavā- ⟨2⟩ khyakulajātamahīpavaryaṁ | sau·ubhāgyadēvamaniṣaṁ (|) śatataṁ nṛsiṁhya- ⟨3⟩ putra[ṁ] kalatrasahitaṁ dvijapārijātaṁ [||*] śrīśakavaruṣaṁbulu 1342 gunēṁ- ⟨4⟩ ṭi jyēṣṭha sukla 10 mi bhudavarānama vīragōṭapu puruṣōttamarājula koḍku bhā- ⟨5⟩ radvājagōtruṁḍaina saubhāgyadēvarājulu tamaku śukṛtaṁgānu śrīnara- ⟨6⟩ siṁhyanātuniki nityaṁnu samarppiṁcena Amudupaḍi bīyamu tu 4 kai pe- ⟨7⟩ ṭina treṁgāḍaceṟuvu venaka jalakṣētraṁ puṭlu reṁḍu 2 I Āraṁgi[ṁ*]panu veṁ- ⟨8⟩ ḍi talya 1 la Etu visya 1 pala 18 veṁḍi taṁba pala 9 I mādēvi veṁḍi ku- ⟨9⟩ ḍukalu 2 la pala 6 taṁbagaryya 2 la visya 4 pala 14 I Āragiṁ[pi]na prasādaṁ bu- ⟨10⟩ jiṁci Ubhayadupala koluvaṁgalaru siṁginatagōpunāyaṁḍu goḍa 1 maṁcinē- ⟨11⟩ nidāsi goḍa 1 nuṁkalasiṁgunaṁbyaḷu goḍu 1 Avyanaṁbaḷanarisana goḍa 1 siyama- ⟨12⟩ hasēnapati divyako 1 naraśi·appaya divyakō 1 peraṇi narisināyaḍu Alāvaṭaṁ 1 vallabhana- ⟨13⟩ ṁbhyaḷasiṁgara Arigirini Ālavaṭa 1 padmanidi veṁḍi ṭaṁkalu • 20 la kolupulu 4 ṁṭi dōssāsi [ta]- ⟨14⟩ na garāyaniba[ṁdha*] 1 mēga[pu] Arccanagaraya nibaṁdha 1 puruṣasūtramu siṁgināyaka tamināya- ⟨15⟩ ḍu ku 1 kaṁcinaḍu ku 1 ga pa[ṁ]ḍre[ṁ]ḍu kolupulu Asaṁdrārkkastā·igā koluvaṁgalāru ⟨16⟩ I komarika sau·uramma da(ṁ)ttaṁ ⟨17⟩ pratidivasamu sannidhi velugu- ⟨18⟩ ṭaku Akhaṁḍadīpa 1 ne·i nelaku ⟨19⟩ pu 7 || gō·iṁdunā·ini koḍku Anna- ⟨20⟩ magōcranā peṭina mōdā[lu] 50 Itani[ki] ⟨21⟩ kuḍujītānaku peṭina treṁgāḍa ja- ⟨22⟩ lakṣētra pu(ṁ)ṭaḍu 1 dīpada[ṁ]ḍya 1 A ⟨23⟩ [·e]ttu visya I dīpa • • Ācaṁdrā- ⟨24⟩ rkkastā·igānu peṭaṁgalāṁḍu I ⟨25⟩ dharmmu śrīvaiṣṇava rakṣa śrī- ⟨26⟩ śrīśrī
+</details>
