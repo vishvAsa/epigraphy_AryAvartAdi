@@ -8,11 +8,14 @@ volume = "v1919"
 
 > **Source**: `vv-pdfs:itihAsaH/india/epigraphy/arie_1919.pdf` (Google Drive OCR).
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Source: `vv-pdfs:itihAsaH/india/epigraphy/arie_1919.pdf`; OCR: Google Drive OCR.
-> - Done: deterministic OCR cleanup.
-> - Pending: contextual proofreading of epigraphical tables, names, and diacritics.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Source: `vv-pdfs:itihAsaH/india/epigraphy/arie_1919.pdf`; OCR: Google Drive OCR.
+- Done: deterministic OCR cleanup.
+- Pending: contextual proofreading of epigraphical tables, names, and diacritics.
+</details>
 
 C.-Stone inscriptions copied in 1919.
 Language and alphabet.
