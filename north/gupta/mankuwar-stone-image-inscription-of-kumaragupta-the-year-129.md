@@ -8,6 +8,13 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+ॐ नमो बुधान । भगवतो सम्यक्-सम्बुद्धस्य स्व-मत्-आविरुद्धस्य इयं प्रतिमा प्रतिष्ठापिता भिक्षु-बुद्धमित्रेण
+
+संवत् १०० २० ९ महाराज-श्री-कुमारगुप्तस्य राज्ये ज्येष्ठ-मास दि १० ८ सर्व्व-दुःक्ख-प्रहाण्(ण्)-आर्त्थम् [॥*]
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Om Namo Budhāna [|*] Bhagavato samyak-sambuddhasya sva-mat-āviruddhasya iyaṁ pratimā pratiṣṭhāpitā bhikṣu-Buddhamitreṇa
 
 Saṁvat 100 20 9 mahārāja-śrī-Kumāraguptasya rājye Jyeṣṭha-māsa di 10 8 sarvva-duḥkkha-prahāṇ(ṇ)-ārttham [॥*]

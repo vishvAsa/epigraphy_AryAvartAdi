@@ -8,6 +8,21 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+संवत(त्) [९]५८ प्रथम आयढ सु दि ३
+
+सु(सू)त्रहा(धा)र जगदे[व*]गृहीतद्रमा(म्माः) ३० त[था]
+
+[गृ]हीतद(द्र)मा(म्माः) १० पू[ज]गृहीतद्रमा(म्माः) १०
+
+[त][था] वंद[धा]लि गृ[ही]तद्रा(द्रम्माः) १० रौ-
+
+कागृहीत द्रा(द्रम्माः) १........
+
+.[कहंरा(?)]........ [The lower part of the stone is broken off and lost].
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 saṃvata(t) [9]58 prathama āyaḍha su di 3
 
 su(sū)trahā(dhā)ra jagade[va*]gṛhītadramā(mmāḥ) 30 ta[thā]

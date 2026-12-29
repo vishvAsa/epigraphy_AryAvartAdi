@@ -256,7 +256,7 @@ Rāṃgā[bh]ōju.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-आछार्य-श्री-देवेन्द्रधर श्रीश्य (शिस्ह्य)-कुमुदछन्द्र
+आचार्य-श्री-देवेन्द्रधर श्रीश्य (शिष्य)-कुमुदचन्द्र
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

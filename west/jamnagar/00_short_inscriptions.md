@@ -66,7 +66,7 @@ Udēpāla.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(१) श्री महादेवजी (२) सत छ्हे
+(१) श्री महादेवजी (२) सत छे
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -192,7 +192,7 @@ Udaranasa.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्री सुलछ्छ्हनवरद.
+श्री सुलच्छनवरद.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

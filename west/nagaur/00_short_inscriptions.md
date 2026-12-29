@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-वछ्ह-रासि[.].
+वछ-रासि[.].
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

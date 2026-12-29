@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(१) .. क रूपाकारिन सव मालं पटिपजया .. (२) [पछ्-आनत]रिय-कारकानं छ गतिं गछ्हेयु यो इत्व्.
+(१) .. क रूपाकारिन सव मालं पटिपजया .. (२) [पच्-आनत]रिय-कारकानं च गतिं गछेयु यो इत्व्.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-व स्वेतो हस्ति सर्वलोकसुक्ब्âहरो न्âम.
+व स्वेतो हस्ति सर्वलोकसुक्बाहरो नाम.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

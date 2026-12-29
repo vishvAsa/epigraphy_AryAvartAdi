@@ -736,7 +736,7 @@ Saghilasa.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[छ्हु]नीय य-दानं.
+[छु]नीय य-दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -960,7 +960,7 @@ Ujēniyā Vāsulāyā dānaṁ.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-बुर, रायकि, य भिछ्छुनिय
+बुर, रायकि, य भिच्चुनिय
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1030,7 +1030,7 @@ pathūpaṇi . . . . .
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-१. ņउ-काय २. छार.
+१. णु-काय २. छार.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2416,7 +2416,7 @@ Yugakasa dana.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[उ]जेनिय धम्मयसया मतु भिछ्हुनिय दानं.
+[उ]जेनिय धम्मयसया मतु भिछुनिय दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

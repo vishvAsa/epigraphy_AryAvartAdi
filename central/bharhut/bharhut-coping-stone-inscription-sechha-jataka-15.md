@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-ओन् प्. ७६, रेअद्स् सेछ्ह-जतक, ओर्, अस् इत् wओउल्द् बे
+ओन् प्. ७६, रेअद्स् सेछ-जतक, ओर्, अस् इत् wओउल्द् बे
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

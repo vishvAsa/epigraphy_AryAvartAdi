@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[न]गरखितस छ मातु छ कमुछुकये दानं.
+[न]गरखितस च मातु च कमुचुकये दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

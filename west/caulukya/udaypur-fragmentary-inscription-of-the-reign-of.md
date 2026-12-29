@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(ल्. १).—[संवत् १२२० वर्स्ह्ê पौ*]स्ह-सुदि १५ गुरौ ॥
+(ल्. १).—[संवत् १२२० वर्स्हे पौ*]स्ह-सुदि १५ गुरौ ॥
 
-(ल्. ११).—स्ôमग्रहण-पर्व्वणि.
+(ल्. ११).—सोमग्रहण-पर्व्वणि.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

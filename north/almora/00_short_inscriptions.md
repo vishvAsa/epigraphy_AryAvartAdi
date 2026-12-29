@@ -102,7 +102,7 @@ L.1 Śrī-Grāmahēri
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-ल्.१ श्री-नेत्त्रहरिस्ह । वाछ्छ्हराजस्य
+ल्.१ श्री-नेत्त्रहरिष । वाच्छराजस्य
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

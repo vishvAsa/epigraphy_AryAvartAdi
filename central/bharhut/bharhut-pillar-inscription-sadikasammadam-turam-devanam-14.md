@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-_स्âडिकसंमदं
+_साडिकसंमदं
 
-तुरं देव्âनं_,
+तुरं देवानं_,
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

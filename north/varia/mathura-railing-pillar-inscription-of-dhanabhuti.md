@@ -16,11 +16,11 @@ unicode_script = "devanagari"
 
 धनभूतिस दान[ं] वेदिका
 
-तोरणानि छ रतनगृइह्[ए] स-
+तोरणानि च रतनगृह्[ए] स-
 
 र्वबुधपुजाये सहा मातापि-
 
-तिही सहा [छ] छतु[ही] परिस्हाही
+तिही सहा [च] चतु[ही] परिशाही
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

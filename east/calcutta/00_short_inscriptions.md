@@ -52,7 +52,7 @@ Lati[śrī].
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्री-कछ्छ्हाकायाः.
+श्री-कच्छाकायाः.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

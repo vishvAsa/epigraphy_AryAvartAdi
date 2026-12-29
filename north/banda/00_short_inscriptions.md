@@ -52,7 +52,7 @@ Rājaputra śrī kula Rājaputra śrī [Nā]kā.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-राउत श्री वछ्हराज परिवारै सह.
+राउत श्री वछराज परिवारै सह.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

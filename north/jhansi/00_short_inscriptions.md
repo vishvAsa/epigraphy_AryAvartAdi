@@ -335,7 +335,7 @@ Rabha[ ] Paju[va]. (ii) Reads : Suhā ṇū Siyatā.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छ्हितपै.
+छितपै.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

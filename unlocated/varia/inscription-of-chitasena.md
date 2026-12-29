@@ -8,11 +8,11 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-सोउथ् wअल्ल् :
+South wall :
 
 १ [वासि]ठिपुतस
 
-लेफ़्त् wअल्ल् :
+Left wall :
 
 सिरि-छितसेनस पवत-वाथवेन वाणिजकेन [पुसक-पुतेन] फगुने(न) लाता-घरा
 

@@ -28,7 +28,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(ल्. १).—संवत् १०११ भ्âद्रपद्ê(द)-बदि ११ सु(शु)क्र-दिन.
+(ल्. १).—संवत् १०११ भाद्रपदे(द)-बदि ११ सु(शु)क्र-दिन.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -78,7 +78,7 @@ va di 9 Śanau dine śrī-Śrīpathāyāṁ, &c.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(ल्. १).—संवत् १५५३ वर्स्ह्ê श्र्âवण-वदि १३ रवौ.
+(ल्. १).—संवत् १५५३ वर्स्हे श्रावण-वदि १३ रवौ.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

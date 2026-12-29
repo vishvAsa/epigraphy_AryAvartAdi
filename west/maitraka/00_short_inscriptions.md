@@ -38,7 +38,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(ल्. ६०).— सं ३०० ७० ५ ज्य्êस्ह्ठ-ब ५.
+(ल्. ६०).— सं ३०० ७० ५ ज्येस्ह्ठ-ब ५.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -52,7 +52,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(ल्. ५९).— सं ३०० ७० ६ म्âर्ग्गशिर-शु १० ५.
+(ल्. ५९).— सं ३०० ७० ६ मार्ग्गशिर-शु १० ५.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -66,7 +66,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(ल्. ६५).— सं ३०० ८० २ म्âर्ग्गशिर-शु ६.
+(ल्. ६५).— सं ३०० ८० २ मार्ग्गशिर-शु ६.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -80,7 +80,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(ल्. ६१).— सं ४०० ३ वैश्âख-शु[द्ध १० ३ ?].
+(ल्. ६१).— सं ४०० ३ वैशाख-शु[द्ध १० ३ ?].
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -163,7 +163,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-.... संपत्तो सुधीरो एन्छ्हा.
+.... संपत्तो सुधीरो एन्छा.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -568,7 +568,7 @@ vādayanti suśrāvyaṃ .... in line 4.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(लिने १) ...... (लिने २) ह नय भरि[आगाला].
+(line 1) ...... (line 2) ह नय भरि[आगाला].
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

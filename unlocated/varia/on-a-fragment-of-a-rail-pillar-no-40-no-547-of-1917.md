@@ -8,11 +8,11 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-. . [स] छदस छ मातुय . . .
+. . [स] चदस च मातुय . . .
 
 . . नं नवकमिका डधानडारि . . .
 
-. . णो धम-कधिको अय-डारडो छ
+. . णो धम-कधिको अय-डारडो च
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

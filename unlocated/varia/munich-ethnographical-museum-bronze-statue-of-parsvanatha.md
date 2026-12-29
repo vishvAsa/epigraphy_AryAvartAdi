@@ -8,6 +8,17 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+स° १५०३ वर्षे माघ वदि ४ शुक्रे उ° गोषिट्क आह्ला भा° (भार्या) सिंगारदे सुत सू-
+
+द्(?)आकेन भा° (भार्या) सूह्(?)अवदे स° (सहितेन) आत्म-श्रेयसे श्री-पार्श्वनाथ-बिंबं कारि° प्र°
+
+(कारितं प्रतिष्ठापितं) जा(ई)रापल्लीय-श्री-सालिभद्र-सूरि-पट्टे श्री-उदयचन्द्र-सूरिभि(ः) । ।
+
+शुभं भवतु । ।
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Sa° 1503 varṣe māgha vadi 4 śukre u° goṣiṭka Āhlā bhā° (bhāryā) Siṁgārade suta Sū-
 
 d(?)ākena bhā° (bhāryā) Sūh(?)avade sa° (sahitena) ātma-śreyase śrī-Pārśvanātha-biṁbaṁ kāri° pra°

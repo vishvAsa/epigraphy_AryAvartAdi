@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-सुप्âवसो यखो.
+सुपावसो यखो.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-बिब्[इ]क्[â]नदिकट बुधिनो गहपतिनो
+बिब्[इ]क्[आ]नदिकट बुधिनो गहपतिनो
 
-द्âनं.
+दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

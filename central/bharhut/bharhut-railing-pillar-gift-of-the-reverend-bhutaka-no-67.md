@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 करहकट
 
-अय-भुतकस थभो द्âनं.
+अय-भुतकस थभो दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

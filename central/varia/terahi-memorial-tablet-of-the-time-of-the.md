@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(ल्. १).—सं [ल्ल्?] ९६० भ्âद्रपद-वदि ४ सनन् ॥
+(ल्. १).—सं [ल्ल्?] ९६० भाद्रपद-वदि ४ सनन् ॥
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

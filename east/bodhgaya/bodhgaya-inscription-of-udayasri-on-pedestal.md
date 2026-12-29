@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-१. कारितो भगवान् एष सैंहलेन्ôदयश्रिया / दुःखाम्भोनिधि-निर्मग्न-जगद्-उद्ध=र= २. ण्êच्छया [//]
+१. कारितो भगवान् एष सैंहलेनोदयश्रिया / दुःखाम्भोनिधि-निर्मग्न-जगद्-उद्ध=र= २. णेच्छया [//]
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -116,7 +116,7 @@ Translation: Strong anger (the name of a guardian deity).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-कवोसिअ-छ्हत्रपस ग्रनक्प्वक-छ्हत्रप-पुत्रस
+कवोसिअ-छत्रपस ग्रनक्प्वक-छत्रप-पुत्रस
 
 दन-मुखो
 </details>
@@ -161,7 +161,7 @@ Sam 3 100 20 20 20 20 4 Prothavadasa masasa divasammi panchami 4 1
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-कवोशिअ-छ्हत्रपस ग्रणक्प्वक-छ्हत्रप-पुत्रस
+कवोशिअ-छत्रपस ग्रणक्प्वक-छत्रप-पुत्रस
 
 दन-मु<ह्>ओ
 </details>

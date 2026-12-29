@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-भदंत-वलकस भनकस द्âन थभो.
+भदंत-वलकस भनकस दान थभो.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

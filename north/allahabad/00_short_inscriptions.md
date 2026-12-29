@@ -312,7 +312,7 @@ Haṁsa-jātakaṁ.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[न]गरखितस छ मातु छकमुछुकये दानं.
+[न]गरखितस च मातु चकमुचुकये दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

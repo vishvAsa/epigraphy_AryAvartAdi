@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-घरिणिया समिनिकाया छ्हाया...
+घरिणिया समिनिकाया छाया...
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

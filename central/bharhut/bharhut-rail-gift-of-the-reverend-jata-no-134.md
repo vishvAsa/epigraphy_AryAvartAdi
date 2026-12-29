@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-अय-ज्âतस पेटकिनो सुछि द्âनं.
+अय-जातस पेटकिनो सुछि दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

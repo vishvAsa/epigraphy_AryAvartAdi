@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-नदुतरय द्âन सुछि.
+नदुतरय दान सुछि.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

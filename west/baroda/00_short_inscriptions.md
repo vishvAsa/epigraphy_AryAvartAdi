@@ -61,7 +61,7 @@ Ma[sa]-kumāra-śrī-[si]ira-
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(१) महेश्वर-नायक कर्वुरा कर्वुछ्हाडा (२) ......ल्लौ.
+(१) महेश्वर-नायक कर्वुरा कर्वुछाडा (२) ......ल्लौ.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

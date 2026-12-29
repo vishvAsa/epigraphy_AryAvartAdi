@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(१) श्री-देव[जः] (२) श्री-शङ्करगण (३) विक्रम-छण्ड (४) श्री-शङ्करगण (५) दीव्घाछार्य
+(१) श्री-देव[जः] (२) श्री-शङ्करगण (३) विक्रम-चण्ड (४) श्री-शङ्करगण (५) दीव्घाचार्य
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

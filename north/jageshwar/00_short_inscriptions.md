@@ -197,7 +197,7 @@ Ma[ṁ]galachaṇḍa
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्री-छा(छ)लविग्रह
+श्री-चा(च)लविग्रह
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -275,7 +275,7 @@ Vichī [81] va 24
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्री-नेत्त्रहरिस्ह । वाछ्छ्हराजस्य
+श्री-नेत्त्रहरिष । वाच्छराजस्य
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

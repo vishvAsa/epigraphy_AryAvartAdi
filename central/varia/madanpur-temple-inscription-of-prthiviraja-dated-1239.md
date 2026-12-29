@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[एदिचिओ᳓ एन् प्रेपरचिओ᳓; हेरे अफ़्तेर् चुन्निन्घम् wइथ् चोर्रेच्तिओन्स्] १) औम्. अर्ण्णोराजस्य पौत्रेण श्री। २) सोमेस्वर सुनुना। जेजाक ३) भुक्तिदेशोयं पृथ्वीराजेन। ४) लुनितः ॥ सं १२३९
+[Edició en preparació; here after Cunningham with corrections] १) औम्. अर्ण्णोराजस्य पौत्रेण श्री। २) सोमेस्वर सुनुना। जेजाक ३) भुक्तिदेशोयं पृथ्वीराजेन। ४) लुनितः ॥ सं १२३९
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

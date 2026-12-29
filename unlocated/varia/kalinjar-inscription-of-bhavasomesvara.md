@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति श्रीकीर्त्तिवासदेवः । [लिने २] भावसोमेश्वरगुरवः प्र [लिने ३] णमति ॥ [लिने ४] छिछा[सुत्तध्वं] [लिने ५] स +++ तं दे [लिने ६] [सले]ण ++ [लिने ७] तं देवः ॥
+स्वस्ति श्रीकीर्त्तिवासदेवः । [line 2] भावसोमेश्वरगुरवः प्र [line 3] णमति ॥ [line 4] चिचा[सुत्तध्वं] [line 5] स +++ तं दे [line 6] [सले]ण ++ [line 7] तं देवः ॥
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

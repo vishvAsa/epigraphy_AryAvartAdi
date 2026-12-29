@@ -8,6 +8,13 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+विजयसेनस्यह्[य*] ।
+
+किरणभोजक्[अ?]
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Vijayasenasyạh[ya*] ।
 
 Kiraṇabhojak[a?]

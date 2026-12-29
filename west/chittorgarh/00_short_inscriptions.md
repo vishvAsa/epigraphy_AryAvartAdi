@@ -1270,7 +1270,7 @@ Kunthaḥ | Tōmaraḥ | Tūṇaḥ | Śaktiśālmalīḥ |
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-कणकः । कर्त्तरी छ्हुरिका । करवालः ।
+कणकः । कर्त्तरी छुरिका । करवालः ।
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2446,7 +2446,7 @@ Bēṇā.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छ्हीतक.
+छीतक.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -3664,7 +3664,7 @@ Parāshētama.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-पाम[वा]छ्हौत.
+पाम[वा]छौत.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -4308,7 +4308,7 @@ Udhā.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[सूत्र] जालप-सुत-छ्छतर.
+[सूत्र] जालप-सुत-च्चतर.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

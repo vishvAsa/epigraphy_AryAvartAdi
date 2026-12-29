@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-सव ८० गिम १ [दि]व ५ केतन[ं] वछ्हपुत-भोजस भोजपिलिस छ ॥
+सव ८० गिम १ [दि]व ५ केतन[ं] वछपुत-भोजस भोजपिलिस च ॥
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

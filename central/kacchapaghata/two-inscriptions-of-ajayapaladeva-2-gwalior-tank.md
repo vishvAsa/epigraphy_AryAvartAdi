@@ -20,7 +20,7 @@ unicode_script = "devanagari"
 
 केशव्-आंग-रुहेण्=आ[त्र दिवि]र्-आम्भोज-भास्वता
 
-अलेखि वीरपालेन नृइप्-आदिस्ह्टेन धीमता ॥ [२*]
+अलेखि वीरपालेन नृप्-आदिस्ह्टेन धीमता ॥ [२*]
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

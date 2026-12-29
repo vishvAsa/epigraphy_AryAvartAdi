@@ -8,6 +8,19 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+ल्. १अ. नमो अरहतानं फगुयशस
+
+२अ. नतकस भयाये शिवयशा-
+
+३अ. — — फ़्— — त् — — —त् — काये
+
+१ब्. आयागपटो कारितो
+
+२ब्. अरहतपुजाये ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 L. 1a. namo arahatānaṃ phaguyaśasa
 
 2a. natakasa bhayāye śivayaśā-

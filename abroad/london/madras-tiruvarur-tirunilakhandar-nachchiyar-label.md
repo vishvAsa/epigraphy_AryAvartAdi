@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-तिरुवरूर् तिरुनीलखण्डर् नाछ्छियार्.
+तिरुवरूर् तिरुनीलखण्डर् नाच्चियार्.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

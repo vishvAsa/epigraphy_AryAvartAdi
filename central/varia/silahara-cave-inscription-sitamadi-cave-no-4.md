@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-सिवानंदि-पनतिकेन सिवदत-नतिकेन सिवमित-पुतेन वछ्हेन मोगलिपुतेन
+सिवानंदि-पनतिकेन सिवदत-नतिकेन सिवमित-पुतेन वछेन मोगलिपुतेन
 
-मूलदेवेन अमछेन सिलागहा कारिता.
+मूलदेवेन अमचेन सिलागहा कारिता.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

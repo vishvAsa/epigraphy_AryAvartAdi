@@ -131,7 +131,7 @@ Bālapura.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छरिवक्रण्रिश्छध.
+चरिवक्रण्रिश्चध.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -145,7 +145,7 @@ Charivakraṇriśchadha.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(लिने १) . . . [त त एत] (लिने २) . [विरुनेता].
+(line 1) . . . [त त एत] (line 2) . [विरुनेता].
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -201,7 +201,7 @@ Upachā[ra]tapa.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(लिने १) सुत्रधार हकश (लिने २) श्री पणसधरस्य.
+(line 1) सुत्रधार हकश (line 2) श्री पणसधरस्य.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

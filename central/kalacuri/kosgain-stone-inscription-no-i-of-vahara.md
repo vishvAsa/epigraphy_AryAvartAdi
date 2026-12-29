@@ -8,45 +8,45 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-siddhiḥ || śrīgaṇeśāya namaḥ || pārvvatyāḥ stanaparvva[te] ९ ९ vatātkrīḍācalau (le) krīḍataśśuṇḍādaṇḍa-karaṇḍamaṇḍanamabhūdambhonidhissānvaya[:*] | sā bhūmitsakalārajobhavadaho kumbhasthale nistale vā-(vā)lopyeṣa nijā ९
+सिद्धिः ॥ श्रीगणेशाय नमः ॥ पार्व्वत्याः स्तनपर्व्व[ते] ९ ९ वतात्क्रीडाचलौ (ले) क्रीडतश्शुण्डादण्ड-करण्डमण्डनमभूदम्भोनिधिस्सान्वय[:*] । सा भूमित्सकलारजोभवदहो कुम्भस्थले निस्तले वा-(वा)लोप्येष निजा ९
 
-tīmanusaraṃ lambo(mbo)daraḥ pātu va[:*] ||1|| ānandāmbu(mbu)dhi-९- nayanayorāni[ṅka]ne darśayandevyā se(sa)smitamīkṣitassacakitanbhūtairnavoḍhāyā rāgataḥ | bhaktānugrahakāraṇaṅkimapi tasyeda-mparandaivatamapāyānnaḥ parame[śva]-
+तीमनुसरं लम्बो(म्बो)दरः पातु व[:*] ॥१॥ आनन्दाम्बु(म्बु)धि-९- नयनयोरानि[ङ्क]ने दर्शयन्देव्या से(स)स्मितमीक्षितस्सचकितन्भूतैर्नवोढाया रागतः । भक्तानुग्रहकारणङ्किमपि तस्येद-म्परन्दैवतमपायान्नः परमे[श्व]-
 
-rastsa bhagavānddanducūḍāmaṇiḥ ||2|| yā śaśvannavarātri[ṣu*] pratidinampu(mpū)jāvidhāneśśubhairekaiko-ttaravṛddhitaḥ paśugaṇairakṣeraṇaikaiḥ phalaiḥ | santuṣṭā jananī jagattrayahitā sadyaḥ prasannā ca sā durgā vāhara-[bhū]pa-
+रस्त्स भगवान्द्दन्दुचूडामणिः ॥२॥ या शश्वन्नवरात्रि[षु*] प्रतिदिनम्पु(म्पू)जाविधानेश्शुभैरेकैको-त्तरवृद्धितः पशुगणैरक्षेरणैकैः फलैः । सन्तुष्टा जननी जगत्त्रयहिता सद्यः प्रसन्ना च सा दुर्गा वाहर-[भू]प-
 
-teścirataraṃ pāyādapāyājjagat ||3|| nīhārāṃśurabhūtsura[sura*]gaṇai[:*] kṣīrodadhermanthanānmandārā-disahodarastrijagatīsantāpanivvapiṃkaḥ | saddṛttassakalaḥ kalābhirabhitassammīlayandevatāssarvvajñābharaṇa-mva(mba)bhūva tadayaṃ
+तेश्चिरतरं पायादपायाज्जगत् ॥३॥ नीहारांशुरभूत्सुर[सुर*]गणै[:*] क्षीरोदधेर्मन्थनान्मन्दारा-दिसहोदरस्त्रिजगतीसन्तापनिव्वपिंकः । सद्दृत्तस्सकलः कलाभिरभितस्सम्मीलयन्देवतास्सर्व्वज्ञाभरण-म्व(म्ब)भूव तदयं
 
-sarvvajñacūḍāmaṇiḥ ||4|| tadvaṃśejani haihayaḥ kṣitipa[tirmū*]rttaḥ pratāpānalastasmādapyanu bhūmipaḥ kṛtamatiḥ pradyumna evāparaḥ | ānamrākhilabhūmipapravilasanmaulīnrdanīlaprabhābhṛṅgaśreṇiniṣevi-
+सर्व्वज्ञचूडामणिः ॥४॥ तद्वंशेजनि हैहयः क्षितिप[तिर्मू*]र्त्तः प्रतापानलस्तस्मादप्यनु भूमिपः कृतमतिः प्रद्युम्न एवापरः । आनम्राखिलभूमिपप्रविलसन्मौलीन्र्दनीलप्रभाभृङ्गश्रेणिनिषेवि-
 
-tāṃdhrikamalaḥ śrīkārtavīryyo'rjunaḥ ||5|| tatassihvaṇa[bhūpā*]lo [ḍaṃ]dhīrastadanaṃtaraṃ(ram) | tatopi madanabra(bra)hmā rāmacaṃdrastatobhavat ||6|| ratnasenastato rājā rāmacaṃdrā[tmajobhavat |] guṇaḍāyī nāma tatpatni(tnī) guṇālaṅkāra-
+तांध्रिकमलः श्रीकार्तवीर्य्योऽर्जुनः ॥५॥ ततस्सिह्वण[भूपा*]लो [डं]धीरस्तदनंतरं(रम्) । ततोपि मदनब्र(ब्र)ह्मा रामचंद्रस्ततोभवत् ॥६॥ रत्नसेनस्ततो राजा रामचंद्रा[त्मजोभवत् ।] गुणडायी नाम तत्पत्नि(त्नी) गुणालङ्कार-
 
-bhāsurā ||7|| hariścandraścandraḥ kṣititalamitassatyani ᴗ– ᴗ– dāraśūraḥ parapurapurārātiratulaḥ | kumāraḥ kimma(mmā)raḥ kimatha saha[de]va[ssa] nakulaḥ kumārastasyāsīdakhilaripuhā vāhara-nṛpaḥ ||8|| sa-
+भासुरा ॥७॥ हरिश्चन्द्रश्चन्द्रः क्षितितलमितस्सत्यनि ᴗ– ᴗ– दारशूरः परपुरपुरारातिरतुलः । कुमारः किम्म(म्मा)रः किमथ सह[दे]व[स्स] नकुलः कुमारस्तस्यासीदखिलरिपुहा वाहर-नृपः ॥८॥ स-
 
-ntyajya svāni ṭhāṇānyahaha bhayabharabhrāntacittāḥ paṭhā[ṇāḥ*] – raṃ kṣoṇampannāḥ pracalati saba(ba)le vāharendrakṣitīndre | śaṅkātonthe nijāsūnvasugaṇamaparityājyarājya[ñca] hitvā svargandurgaṃ śrayante prati[bha]–
+न्त्यज्य स्वानि ठाणान्यहह भयभरभ्रान्तचित्ताः पठा[णाः*] – रं क्षोणम्पन्नाः प्रचलति सब(ब)ले वाहरेन्द्रक्षितीन्द्रे । शङ्कातोन्थे निजासून्वसुगणमपरित्याज्यराज्य[ञ्च] हित्वा स्वर्गन्दुर्गं श्रयन्ते प्रति[भ]–
 
-[ṭa]dalanoddaṇḍacaṇḍapratāpāḥ ||9|| citraṃ ratnapurādamīha ᴗ ᴗ – – tesasamamba(mba)ndhankṛtvā svaira-vihāriṇo vanagajānādhāraṇe[:] [svecchayā]| ānīya svapurantataḥ kaliyuge karṇaḥ prayacchatyasāvarthibhyaḥ sasuvarṇa-
+[ट]दलनोद्दण्डचण्डप्रतापाः ॥९॥ चित्रं रत्नपुरादमीह ᴗ ᴗ – – तेससमम्ब(म्ब)न्धन्कृत्वा स्वैर-विहारिणो वनगजानाधारणे[:] [स्वेच्छया]। आनीय स्वपुरन्ततः कलियुगे कर्णः प्रयच्छत्यसावर्थिभ्यः ससुवर्ण-
 
-kaṃ nṛpavaraḥ śrīvāharendrakṣmāpatiḥ [||10||] yassampakvaprati[kā] [ttika*]mpratidinaṃ snātvā dadātyā-darādgodānañca tataḥ śṛṇoti mahitampuṇyampurāṇādikaṃ(kam) | dīpānāmapi lakṣamakṣayaphalaprāptyai prayacchatyasau durgā-
+कं नृपवरः श्रीवाहरेन्द्रक्ष्मापतिः [॥१०॥] यस्सम्पक्वप्रति[का] [त्तिक*]म्प्रतिदिनं स्नात्वा ददात्या-दराद्गोदानञ्च ततः शृणोति महितम्पुण्यम्पुराणादिकं(कम्) । दीपानामपि लक्षमक्षयफलप्राप्त्यै प्रयच्छत्यसौ दुर्गा-
 
-yā nikaṭe mahānayamata[ḥ*] śrīvāharakṣmāpatiḥ ||11|| yadvā – – ᴗ koṭiprakharakhurapuṭaprauḍh[tā]-nekā[cū]līmālokyā – ᴗ – – [pyari]saridbhava[ttī]rabhāṅnīrapūrā | tatrāpyāsannaratnolakā ra-ṇaśirasi hatāḥ śatravaḥ putra-
+या निकटे महानयमत[ः*] श्रीवाहरक्ष्मापतिः ॥११॥ यद्वा – – ᴗ कोटिप्रखरखुरपुटप्रौढ्[ता]-नेका[चू]लीमालोक्या – ᴗ – – [प्यरि]सरिद्भव[त्ती]रभाङ्नीरपूरा । तत्राप्यासन्नरत्नोलका र-णशिरसि हताः शत्रवः पुत्र-
 
-hīnā yasya [śrīvāha]rendrakṣitipatiratulassoyamāste mahī[ndraḥ||] 12|| kurvvannambu(mbu)mucāma-pānnidhirivātithyaṃ [sadai]vāniśaṃ nānādhānyaghanaighasaṃhatitṛṇastomādisaṅgrāhakaḥ | durgaḥ svarga ivā-paraḥ kṣititale-
+हीना यस्य [श्रीवाह]रेन्द्रक्षितिपतिरतुलस्सोयमास्ते मही[न्द्रः॥] १२॥ कुर्व्वन्नम्बु(म्बु)मुचाम-पान्निधिरिवातिथ्यं [सदै]वानिशं नानाधान्यघनैघसंहतितृणस्तोमादिसङ्ग्राहकः । दुर्गः स्वर्ग इवा-परः क्षितितले-
 
-sādhyo mahā[nu]śrataḥ*] – – – ᴗ ᴗ – ᴗ – vijayate śrīvāharakṣmā[patiḥ*] ||13|| pārāvāro munīndrādabhibhavavibhava – ᴗ – – ᴗ mānaiḥ – – – – ᴗ – dhaṃ vasugaṇamakhilañcātra saṃsthāpya durge kosa-ṅgenekamaṅge sakalari-
+साध्यो महा[नु]श्रतः*] – – – ᴗ ᴗ – ᴗ – विजयते श्रीवाहरक्ष्मा[पतिः*] ॥१३॥ पारावारो मुनीन्द्रादभिभवविभव – ᴗ – – ᴗ मानैः – – – – ᴗ – धं वसुगणमखिलञ्चात्र संस्थाप्य दुर्गे कोस-ङ्गेनेकमङ्गे सकलरि-
 
-pugaṇaṃ [sā]ṅgamaṅgaṃ pra[madhya*] – – – – ᴗ – – mayamapi paritassaṃbhramanva(nva)ndhrabhīti ||14|| siṃhadvāraṃ karmmatī[ntraṃ ?] ᴗ – – mādau jitvā sindhu – lī – maulī(līm)| yenānītā rājyalakṣmīḥ pareṣāmāste soyammādhavastasya mantrī ||
+पुगणं [सा]ङ्गमङ्गं प्र[मध्य*] – – – – ᴗ – – मयमपि परितस्संभ्रमन्व(न्व)न्ध्रभीति ॥१४॥ सिंहद्वारं कर्म्मती[न्त्रं ?] ᴗ – – मादौ जित्वा सिन्धु – ली – मौली(लीम्)। येनानीता राज्यलक्ष्मीः परेषामास्ते सोयम्माधवस्तस्य मन्त्री ॥
 
-15|| avalaṃbya(bya) nideśa – ᴗ – –, ᴗ ᴗ – vāharabhūpaterudāraḥ |(|) [hṛta*]vāniha mādhavapradhāna[ḥ*] kaṭhināntaḥkaraṇaḥ paṭhāṇabhūmi(mim) ||16|| yenānītaṃ svarṇamuṣṭraiḥ paṭhāṇānjitvā yuddhe ghātavonye gajāśvaṃ (śvam) | gāvassaṃkhyā-
+१५॥ अवलंब्य(ब्य) निदेश – ᴗ – –, ᴗ ᴗ – वाहरभूपतेरुदारः ।(।) [हृत*]वानिह माधवप्रधान[ः*] कठिनान्तःकरणः पठाणभूमि(मिम्) ॥१६॥ येनानीतं स्वर्णमुष्ट्रैः पठाणान्जित्वा युद्धे घातवोन्ये गजाश्वं (श्वम्) । गावस्संख्या-
 
-ti(tī)tasaṃkhyā mahiṣyassoyaṃ mantrī mādhavo[mā]tyasiṃhaḥ ||[17||*] – – śāstrairnītiṃtassū-kṣamadharmamvu (mbu) dhvā sammya(mya) vo(gvo) dhayanvāharendram | sarvvatrāyaṃ sāmavādaḥ purodhā vidvānāste devada[tta] stripāṭhī ||18|| śāntā] ya [ṛtū] śā-
+ति(ती)तसंख्या महिष्यस्सोयं मन्त्री माधवो[मा]त्यसिंहः ॥[१७॥*] – – शास्त्रैर्नीतिंतस्सू-क्षमधर्मम्वु (म्बु) ध्वा सम्म्य(म्य) वो(ग्वो) धयन्वाहरेन्द्रम् । सर्व्वत्रायं सामवादः पुरोधा विद्वानास्ते देवद[त्त] स्त्रिपाठी ॥१८॥ शान्ता] य [ऋतू] शा-
 
-line nijayaśaḥstambhāya sambhāvine [|*] kosaṅgasya ca mā ∪- ∪∪∪ - [de*] vyāḥ praśasteḥ kṛte | karṇottānatagāganāthaviduṣe śrīvāharakṣmāpatiḥ prādānmattamataṅgabhaṅganipuṇammattebhamatyunnatam ||19||
+लिने निजयशःस्तम्भाय सम्भाविने । कोसङ्गस्य च मा ∪- ∪∪∪ - [दे*] व्याः प्रशस्तेः कृते । कर्णोत्तानतगागनाथविदुषे श्रीवाहरक्ष्मापतिः प्रादान्मत्तमतङ्गभङ्गनिपुणम्मत्तेभमत्युन्नतम् ॥१९॥
 
-praśastimraśastāmalekhīdudā [rassa] dā rāmadāso mu[dā*] - ∪-- [| *] ∪--pa kāyasthavaṃśaprasūtaḥ suto mohanasya prasiddhaḥ pṛthivyām ||20|| asti śrīmāñjagannāthaḥ kāya [stha] kuladīpakaḥ | vāharendra-
+प्रशस्तिम्रशस्तामलेखीदुदा [रस्स] दा रामदासो मु[दा*] - ∪-- [। *] ∪--प कायस्थवंशप्रसूतः सुतो मोहनस्य प्रसिद्धः पृथिव्याम् ॥२०॥ अस्ति श्रीमाञ्जगन्नाथः काय [स्थ] कुलदीपकः । वाहरेन्द्र-
 
-sya viśvāsabhūmi [rviśvopakārakaḥ] ||21|| vādāhavavi--∪ 5 ∪∪∪∪ ∪ paṇḍitaḥ | nāganāthaḥ sudhīretāmpraśastimattanonmudā ||22|| || śrīmanmanmathasūtradhāratanayo śrīchītakūbhāṇḍanāvāstāṃ mānasa (?) dā-
+स्य विश्वासभूमि [र्विश्वोपकारकः] ॥२१॥ वादाहववि--∪ ५ ∪∪∪∪ ∪ पण्डितः । नागनाथः सुधीरेताम्प्रशस्तिमत्तनोन्मुदा ॥२२॥ ॥ श्रीमन्मन्मथसूत्रधारतनयो श्रीछीतकूभाण्डनावास्तां मानस (?) दा-
 
-[ya] ko va(ba) huguṇavyāpārapāraṅgamau | kokāsānvayasa ∪- ∪∪∪ -- [kri] yāpaṇḍitau teṣāṃ māṇaḍanasaṃjñakastamasṛjadramyaṃ praśastyakṣaram ||23|| sañjākasūtradhāra [ :*] chitakū (kuḥ|) māṃḍanaśca la (le) khadāsa [:] [||*]
+[य] को व(ब) हुगुणव्यापारपारङ्गमौ । कोकासान्वयस ∪- ∪∪∪ -- [क्रि] यापण्डितौ तेषां माणडनसंज्ञकस्तमसृजद्रम्यं प्रशस्त्यक्षरम् ॥२३॥ सञ्जाकसूत्रधार [ :*] छितकू (कुः।) मांडनश्च ल (ले) खदास [:] ॥
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

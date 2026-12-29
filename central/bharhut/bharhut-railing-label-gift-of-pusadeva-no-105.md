@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-ध[ं]मगुत-मतु पुसदेवय द्âनं.
+ध[ं]मगुत-मतु पुसदेवय दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

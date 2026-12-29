@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(ल्. १).—शक्-âब्द्âः ११६५.
+(ल्. १).—शक्-आब्दाः ११६५.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

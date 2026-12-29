@@ -10,6 +10,15 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+श्री-प्रयगं वर्[ए ?]उत्तम्(?)[प् ?]ओधकी(?)ः
+
+सुत्तधार्[अ ?] अखंण्डतः
+
+सुत्तधार्[अ ?] यय्यो ?[अ ?] उभ ? दय [॥ *]
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Śrī-Prayagaṁ var[e ?]uttam(?)[p ?]odhakī(?)ḥ
 
 Suttadhār[a ?] akhaṁṇḍataḥ
@@ -37,7 +46,7 @@ Suttadhār[a ?] yayyo ?[a ?] ubha ? daya [॥ *]
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[नन्द]दत्तप्रस्âदो लोल्î . . . . . . . . . . . . . . . .
+[नन्द]दत्तप्रसादो लोली . . . . . . . . . . . . . . . .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -79,7 +88,7 @@ Oṁ Ke[Ki*]raṇe[śv]arit(?)ila(?)kedali(?)va . . . sya [∥*]
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-किरणे[श्व]रिश्र्[î*]क[र्*]त्त्â [∥*]
+किरणे[श्व]रिश्र्[ई*]क[र्*]त्ता [∥*]
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -101,6 +110,13 @@ Kiraṇe[śva]riśr[î*]ka[r*]ttâ [∥*]
 - **Pramāṇa:** [`inp.epigraphy.north.pabhosa.further-pabhosa-inscriptions-nos-ix-and-x`](https://indike.org/pramana/inp.epigraphy.north.pabhosa.further-pabhosa-inscriptions-nos-ix-and-x) · **Language:** `sa` · **Date:** 699
 
 <details open><summary>मूलम् (देवनागरी)</summary>
+
+विजयसेनस्यः[य*] ।
+
+किरणभोजक्[अ?]
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
 
 Vijayasenasyạḥ[ya*] ।
 

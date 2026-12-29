@@ -56,7 +56,7 @@ Dhanabhūtisa rājano putasa kamārasa Vādhapālasa [dānaṁ]
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-यवमझकियम् ज्âतकं.
+यवमझकियम् जातकं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -85,7 +85,7 @@ The jâtaka (which treats) of the yavamadhyaka.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-वितुर-पुनकिय ज्âतकम्.
+वितुर-पुनकिय जातकम्.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

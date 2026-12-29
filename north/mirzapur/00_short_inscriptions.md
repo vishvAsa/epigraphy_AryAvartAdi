@@ -912,7 +912,7 @@ Line 1 Rāvaka Line 2 Rāḷala.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छ्हेदीभगत केश्री. असि, वोल्. xxइ, प्. १२९, नो. २३.
+छेदीभगत केश्री. असि, वोल्. xxइ, प्. १२९, नो. २३.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -926,7 +926,7 @@ Chhēdībhagata Kēśrī. ASI, Vol. XXI, P. 129, No. 23.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्री-भोजदेव स्[उ]छी [छी] रर जय.
+श्री-भोजदेव स्[उ]ची [ची] रर जय.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -24,7 +24,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-⟨१⟩ श्रीमतु पंच- ⟨२⟩ वणिगॆ बगॆ वैशाक्ड़्त ⟨३⟩ मठं ||
+⟨१⟩ श्रीमतु पंच- ⟨२⟩ वणिगॆ बगॆ वैशाकृत ⟨३⟩ मठं ||
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

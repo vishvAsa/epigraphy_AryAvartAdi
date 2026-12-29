@@ -94,5 +94,10 @@ Karahakaṭa Utara-Gadhikasa thabhō dā[naṁ].
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+[अ] तिमितिमि[ं]गिल-कुछिम्हा [वस्]उ[ग्]उत्[ओ] मोचितो मह्[आ]देव्[ए]नं [।*]
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 [A] timitimi[ṁ]gila-kuchhimhā [Vas]u[g]ut[o] mochito Mah[ā]dev[e]naṁ [।*]
 </details>

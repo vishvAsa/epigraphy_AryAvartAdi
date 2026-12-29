@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-पद्मारविन्-द इन् लिने ६. रेफ़ेर्स् तो थे रेग्नल् येअर् ओफ़् थे किन्ग् (देतैल्स् लोस्त्).
+पद्मारविन्-द in line 6. रेफ़ेर्स् तो थे रेग्नल् येअर् ओफ़् थे किन्ग् (details lost).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

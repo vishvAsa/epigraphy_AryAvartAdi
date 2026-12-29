@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-भगवतो कोन्âगमेनस बोधि.
+भगवतो कोनागमेनस बोधि.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

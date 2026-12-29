@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-तिरमितिम्गिलकुछ्हिम्ह वसुगुतो माछितो महदेवानं
+तिरमितिम्गिलकुछिम्ह वसुगुतो माचितो महदेवानं
 
-(तिमितिमिंगिलकुछ्छ्हिम्हा वसुगुत्तो मोछितो महादेवेन)
+(तिमितिमिंगिलकुच्छिम्हा वसुगुत्तो मोचितो महादेवेन)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

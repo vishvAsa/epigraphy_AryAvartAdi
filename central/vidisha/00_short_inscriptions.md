@@ -227,7 +227,7 @@ Chhapta.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छ्हताजा.
+छताजा.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -241,7 +241,7 @@ Chhatājā.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छ्हि . ण.
+छि . ण.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -264,7 +264,7 @@ Chhi vi.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छ्हिहाणा.
+छिहाणा.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -287,7 +287,7 @@ Chhitu.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छ्हेतसा.
+छेतसा.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -301,7 +301,7 @@ Chhētasā.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छ्ही[र].
+छी[र].
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -315,7 +315,7 @@ Chhī[ra].
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छ्हीहा.
+छीहा.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -329,7 +329,7 @@ Chhīhā.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छ्हीत.
+छीत.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -343,7 +343,7 @@ Chhīta.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छ्हीत.
+छीत.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -357,7 +357,7 @@ Chhīta.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-धताछ्हा.
+धताछा.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -371,7 +371,7 @@ Dhatāchhā.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-धाछ्ह्ह.
+धाछ्ह.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -889,7 +889,7 @@ Hēdhā.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-कछ्हिप कका.
+कछिप कका.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -954,7 +954,7 @@ Ku gaṁ.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-क्वेछ्हा.
+क्वेछा.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1352,7 +1352,7 @@ Suddhadēva.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-सेछ्ह.
+सेछ.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1477,7 +1477,7 @@ Tatāva.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-तवं छ्हीतु.
+तवं छीतु.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1500,7 +1500,7 @@ Thachha.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-ताहाछ्ही.
+ताहाछी.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1528,7 +1528,7 @@ Tākā.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-तेवाछ्ही.
+तेवाछी.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1606,7 +1606,7 @@ Vālī gaṁ.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[भा]छ्हाल.
+[भा]छाल.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1881,7 +1881,7 @@ Bijala.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छ्ह छ्हा.
+छ छा.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1895,7 +1895,7 @@ Chha chhā.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छ्हि छ्हा.
+छि छा.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1936,7 +1936,7 @@ Chhitu with a symbol.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छ्हा छ्हा.
+छा छा.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2788,7 +2788,7 @@ Lachha[ma].
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-लछ्हवा.
+लछवा.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -3022,7 +3022,7 @@ Line 1 Sahadēva Nāgu Viradhana Ratuna Vēvāṇa Dhadhu Kaligha Sahadēvaguru 
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-वद्गल वि १६ छ्हितु वि ४ गं.
+वद्गल वि १६ छितु वि ४ गं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -4356,7 +4356,7 @@ Virudēva.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-वाछ्ह.
+वाछ.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -4370,7 +4370,7 @@ Vāchha.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-वाछ्ह.
+वाछ.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -4384,7 +4384,7 @@ Vāchha.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-वाछ्हर.
+वाछर.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -4449,7 +4449,7 @@ Vāsālā.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छ्हातू णम्.
+छातू णम्.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -4626,7 +4626,7 @@ gaṁ lĩ.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-गं वाछ्ह ३.
+गं वाछ ३.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -4831,7 +4831,7 @@ tā.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-वछ्ह सौदेवी.
+वछ सौदेवी.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -5008,7 +5008,7 @@ Sālhā Ṭhā.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[छ्ह(ह)णा].
+[छ(ह)णा].
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -5285,7 +5285,7 @@ Bhōgu Ṭhāṁ°.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छ्ह[ता]सा.
+छ[ता]सा.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -5299,7 +5299,7 @@ Chha[tā]sā.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छ्हने.
+छने.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -5322,7 +5322,7 @@ Chhatasa (?).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छ्हि [त्रारा] ७.
+छि [त्रारा] ७.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -5345,7 +5345,7 @@ Chhi tu.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छ्हिमता ठां.
+छिमता ठां.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -5377,7 +5377,7 @@ Chhu.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छ्हु ऊ.
+छु ऊ.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -5391,7 +5391,7 @@ Chhu ū.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छ्हुल्हण.
+छुल्हण.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -5405,7 +5405,7 @@ Chhulhaṇa.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छ्हेप[रु?].
+छेप[रु?].
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -5419,7 +5419,7 @@ Chhēpa[ru?].
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छ्हीतु .
+छीतु .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -5433,7 +5433,7 @@ Chhītu .
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छ्हीतु .
+छीतु .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -6278,7 +6278,7 @@ Jāsi[dā]nā.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-जेछ्ही?
+जेछी?
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -6506,7 +6506,7 @@ Kō[llaṇa ?].
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-कोछ्हू.
+कोछू.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -6946,7 +6946,7 @@ Line 1. Rã[haṇa]. Line 2.Sōmākēṇa dra 2 || dra 3 || 3.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[वाछ्हा].
+[वाछा].
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -7188,7 +7188,7 @@ Mahīdā.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-मनाछ्ही.
+मनाछी.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -7421,7 +7421,7 @@ Mōṁmna.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-नं छ्ह.
+नं छ.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -8349,7 +8349,7 @@ Vika[cha] Ṭhā°.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-वाछ्ह.
+वाछ.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -8363,7 +8363,7 @@ Vāchha.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-वाछ्हा.
+वाछा.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -8377,7 +8377,7 @@ Vāchhā.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-वालछ्ही .
+वालछी .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -8419,7 +8419,7 @@ Yā[ru] Ṭhāṁ°.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[ छ्ह]ने .
+[ छ]ने .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -8516,7 +8516,7 @@ Yā[ru] Ṭhāṁ°.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[छ्ह]ने.
+[छ]ने.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -8530,7 +8530,7 @@ Yā[ru] Ṭhāṁ°.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[छ्हहण्ण].
+[छहण्ण].
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -8544,7 +8544,7 @@ Yā[ru] Ṭhāṁ°.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[छ्हु]छ्हू.
+[छु]छू.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -8558,7 +8558,7 @@ Yā[ru] Ṭhāṁ°.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[छ्हुण्व].
+[छुण्व].
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -9344,7 +9344,7 @@ udai.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-ठा जसध[र] [छ्हव ?].
+ठा जसध[र] [छव ?].
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -10045,7 +10045,7 @@ Chhala.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छ्हंद्वेद द्वीज स्हुत परभदा.
+छंद्वेद द्वीज स्हुत परभदा.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -11340,7 +11340,7 @@ La.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-लछ्ही.
+लछी.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -12441,7 +12441,7 @@ Masalaṇa.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-मताछ्ही.
+मताछी.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -13504,7 +13504,7 @@ Vahulādāhaḍa.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-ववलिछ्हेदी.
+ववलिछेदी.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -13518,7 +13518,7 @@ Vavalichhēdī.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-विजल छ्हां . ल.
+विजल छां . ल.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -13582,7 +13582,7 @@ Vijatū.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-वाछ्ह २.
+वाछ २.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -13596,7 +13596,7 @@ Vāchha 2.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-वाछ्हा.
+वाछा.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -13610,7 +13610,7 @@ Vāchhā.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-वालछ्ही.
+वालछी.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -13624,7 +13624,7 @@ Vālachhī.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-वांछ्हा.
+वांछा.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

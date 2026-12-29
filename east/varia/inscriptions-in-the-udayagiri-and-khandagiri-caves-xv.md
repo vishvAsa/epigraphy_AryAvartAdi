@@ -8,13 +8,13 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[पर्त् १:] श्रीधर छ्हत्र [पर्त् २:]
+[Part 1:] श्रीधर छत्र [Part 2:]
 
-ॐ श्री-आछार्य-कुलछन्द्रस्य तस्य
+ॐ श्री-आचार्य-कुलचन्द्रस्य तस्य
 
-शिस्ह्य-खल्ल-सुभछन्द्रस्य
+शिष्य-खल्ल-सुभचन्द्रस्य
 
-छ्हात्र विजो
+छात्र विजो
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

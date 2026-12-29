@@ -51,7 +51,7 @@ Makka (or Mukka) Shāh.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(बेलोw थ्रेए हुमन् फ़िगुरेस् इन् रेलिएफ़्): श्री श्री-राम-लक्स्ह्मण-सीतायै नमो[ः].
+(below three human figures in relief): श्री श्री-राम-लक्स्ह्मण-सीतायै नमो[ः].
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

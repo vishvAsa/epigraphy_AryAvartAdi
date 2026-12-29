@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-सोउथ् wअल्ल् :
+South wall :
 
 [वासि]ठिपुतस लेफ़्त् wअल्ल् :
 

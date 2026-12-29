@@ -8,6 +8,15 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+अ. सिधं स ४ ग्रि १ दि २० वारणातो गणातो अर्यहट्टकियातो कुलतो वजणगरित[ए शा] — —
+
+ब्. पुश्यमित्रस्य शिशिनि सयिसिहायै शिशिनि सिहमित्रस्य सढचरि — — —
+
+च्. ॰दाति सहा ग्रहचेटेन ग्रहदासेन — —
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 A. sidhaṃ sa 4 gri 1 di 20 vāraṇāto gaṇāto aryahaṭṭakiyāto kulato vajaṇagarita[e śā] — —
 
 B. puśyamitrasya śiśini sayisihāyai śiśini sihamitrasya saḍhacari — — —

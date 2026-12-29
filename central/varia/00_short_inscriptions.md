@@ -115,7 +115,7 @@ kata
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-पुसदतये नगरिकय भिछ्हुनिये . . ..
+पुसदतये नगरिकय भिछुनिये . . ..
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -282,11 +282,11 @@ L. 1. [Saṁ]vat 1360 [rā ?]-śrī-Harirāja-
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(ब्) सुसुप्âलो कोड᳓यो
+(ब्) सुसुपालो कोड᳓यो
 
 वेटिको अ-
 
-र्âमको.
+रामको.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -328,7 +328,7 @@ Ajatasatu Bhagavato vaṁdate,
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(ब्) वेजयंतो प्âस्âदो;
+(ब्) वेजयंतो पासादो;
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -349,7 +349,7 @@ dress of the Blessed-one,” and “the Vejayanta
 
 सविन विनायकान अर कासप-
 
-गोत उपदिय अर छ वछ्हि
+गोत उपदिय अर च वछि
 
 सुविजयित विनायक.
 </details>

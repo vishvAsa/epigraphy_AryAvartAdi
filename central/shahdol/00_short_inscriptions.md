@@ -192,7 +192,7 @@ Jisti.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-कलत्र-वाछ्ह्हिलिकस्या-मूर्त्ति[ः].
+कलत्र-वाछ्हिलिकस्या-मूर्त्ति[ः].
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

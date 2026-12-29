@@ -192,7 +192,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्री-छ्हत्त्र-संवरा.
+श्री-छत्त्र-संवरा.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1204,7 +1204,7 @@ Sha(Kha)racha 4005.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-अपछ्हरे ॥
+अपछरे ॥
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1246,7 +1246,7 @@ Ashleshā-nakshatra-dēvatā.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-भरणी-नछ्हत्र[२].
+भरणी-नछत्र[२].
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1269,7 +1269,7 @@ Budha.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छ्हु[अ]त् देव्[]र*.
+छु[अ]त् देव्[]र*.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1325,7 +1325,7 @@ Jamunājī.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-जेस्ह्ट-नछ्हत्र १८.
+जेष्ट-नछत्र १८.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1618,7 +1618,7 @@ Vāyava.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-॥ अस्वी-नछ्हात्र-दव ॥
+॥ अस्वी-नछात्र-दव ॥
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1646,7 +1646,7 @@ Vāyava.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-॥ महा-लछ्हमी ॥
+॥ महा-लछमी ॥
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

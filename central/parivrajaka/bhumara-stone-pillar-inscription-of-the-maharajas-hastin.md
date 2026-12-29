@@ -8,6 +8,27 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+स्वस्ति महादेव-पाद्[आ]-
+
+नुद्ध्यातो(त)-महाराज-हस्ति-
+
+राज्ये आम्ब्लोदे महाराज-
+
+शर्व्वनाथ-भोगे इन्दन-
+
+नप्त्रा वासु-ग्रामिक-पुत्त्र-
+
+शिवदासेन वल-य-
+
+ष्टि उच्छ्रितः [॥*] महा-माघे
+
+सम्ब(म्व)त्सरे कार्त्तिक-मास
+
+दिवस १० ९ [॥*]
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Svasti Mahādeva-pād[ā]-
 
 nuddhyāto(ta)-mahārāja-Hasti-

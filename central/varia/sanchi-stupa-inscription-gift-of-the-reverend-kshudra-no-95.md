@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 अय-छुलस सुतंतिकस भोगवढ-
 
-नियस द्âनं.
+नियस दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

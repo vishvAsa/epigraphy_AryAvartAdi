@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छेकुलन-सघमितस थभो द्âनं
+छेकुलन-सघमितस थभो दानं
 
 भगवतो कसपस बोधि.
 </details>

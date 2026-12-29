@@ -108,7 +108,7 @@ Pusarakhitasa bhikhunō dānaṁ.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छेदी पद्माः ॥ सद्गुणि सावितीः(त्रीः)॥ छेदीमाङ्गः ॥.
+चेदी पद्माः ॥ सद्गुणि सावितीः(त्रीः)॥ चेदीमाङ्गः ॥.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

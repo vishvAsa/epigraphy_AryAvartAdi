@@ -66,7 +66,7 @@ sthitiddharmōvira in line 1.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्री पालक छ र छ.
+श्री पालक च र च.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स सोपगथिय भिछ्हुनिये दानं.
+स सोपगथिय भिछुनिये दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

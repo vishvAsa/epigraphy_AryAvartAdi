@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-भदत-समकस थभो द्âनं.
+भदत-समकस थभो दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-ल्.१ सव ८० गि-प १ दिव ६ केतन[ं] वछ्हपुत-भोजस भोजपिलिस छ ॥
+ल्.१ सव ८० गि-प १ दिव ६ केतन[ं] वछपुत-भोजस भोजपिलिस च ॥
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -24,7 +24,7 @@ L.1 Sava 80 Gi-pa 1 diva 6 ketana[ṁ] Vachhaputa-Bhojasa Bhojapilisa cha [||*]
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-ल्.१ सव ८० गिम १ [दि]व ५ केतन[ं] वछ्हपुत-भोजस भोजपिलिस छ ॥
+ल्.१ सव ८० गिम १ [दि]व ५ केतन[ं] वछपुत-भोजस भोजपिलिस च ॥
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -38,7 +38,7 @@ L.1 Sava 80 Gima 1 [di]va 5 ketana[ṁ] Vachhaputa-Bhojasa Bhojapilisa cha [||*]
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-ल्.१ ........ केतन[ं*] वछ्ह-पुतन भोजस भोजपिलिस छ ॥
+ल्.१ ........ केतन[ं*] वछ-पुतन भोजस भोजपिलिस च ॥
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

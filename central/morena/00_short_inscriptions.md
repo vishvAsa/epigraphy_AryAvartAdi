@@ -66,7 +66,7 @@ Sutadhā paprasi.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[छे]घट-अछ्हुण (?)
+[चे]घट-अछुण (?)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

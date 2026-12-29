@@ -1015,7 +1015,7 @@ Om! Belonging to the Secretary General and salary holder (vārta) Sujāta Prabhu
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[उ]झिक्âये द्âन.
+[उ]झिकाये दान.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1053,7 +1053,7 @@ Sa[ṁ]ghala-samanasa a . . . .
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-. . . . . . . . [म्]इक[स द्âनं].
+. . . . . . . . [म्]इक[स दानं].
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1086,7 +1086,7 @@ dhamagutasa pusiniyā ca dāna [|*]
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-भदंतस अय-भुतरखितस खुजतिदुकियस द्âनं.
+भदंतस अय-भुतरखितस खुजतिदुकियस दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1105,9 +1105,9 @@ The gift of the lord, the reverend Bhûtarakshita, from Kubjatinduka(?).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-दभिनिक्âय महमुखिस धितु बधिक-
+दभिनिकाय महमुखिस धितु बधिक-
 
-य भिछ्हुनिय द्âनं.
+य भिछुनिय दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

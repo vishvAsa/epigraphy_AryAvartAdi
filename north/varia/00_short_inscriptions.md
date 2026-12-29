@@ -24,6 +24,15 @@ Kōbhathasēṇa.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+(Right side) [म*][नि]भद् पुगरिका * * * रजो ज ?)* (।*)
+
+(Between the legs) अठ * * * * पि * (।*)
+
+(Left side) कुनिकतेवासिना गोमितकेन कतो (॥*)
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 (Right side) [ma*][ni]bhad pugarikā * * * rajo ja ?)* (|*)
 
 (Between the legs) अठ * * * * पि * (।*)
@@ -84,7 +93,7 @@ Yakha Sa (?) rvaṭanandi.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-अछछ्हन्îविक.
+अचछनीविक.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -118,7 +127,7 @@ Inscription (IN01101) on a metal seal with a figure of Lakṣmī (note: image re
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-गते (यखे?) लेछ्छ्हई (वि) ४०, ४.
+गते (यखे?) लेच्छई (वि) ४०, ४.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -137,7 +146,7 @@ Gate (yakhe?) Lechchhaī (vi) 40, 4.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-यखे सं वजिन्âं ७०
+यखे सं वजिनां ७०
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -318,7 +327,7 @@ Hasbiyallāhū (Allāh is Sufficient for me).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(इन्स्च्र्. १, लिने १).—सं १४४३ ज्[य्*]êस्ह्ठ-सुदि ५ गुरौ.
+(Inscr. 1, line 1).—सं १४४३ ज्[य्*]एस्ह्ठ-सुदि ५ गुरौ.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -332,7 +341,7 @@ Hasbiyallāhū (Allāh is Sufficient for me).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(ल्. १).— संवत् १४६६ वर्स्ह्ê छैत्र-सुदि ७ शन्[औ] ।
+(ल्. १).— संवत् १४६६ वर्स्हे छैत्र-सुदि ७ शन्[औ] ।
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -392,7 +401,7 @@ Dargāh-i-Ṣābirī.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-नीलकण्ठ-छ्छ्हविः / श्रीकान्तः.... इन् थे २न्द् लिने.
+नीलकण्ठ-च्छविः / श्रीकान्तः.... इन् थे २न्द् लिने.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -406,7 +415,7 @@ Nīlakaṇṭha-chchhaviḥ / Śrīkāntaḥ.... in the 2nd line.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-बो[धिगु]तस द्âनं.
+बो[धिगु]तस दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

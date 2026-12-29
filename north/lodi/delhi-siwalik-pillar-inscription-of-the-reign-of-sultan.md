@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(ल्. १).—संवत् १५८१ व° छैत्र-वदि १३ भौम-दिन्ê.
+(ल्. १).—संवत् १५८१ व° छैत्र-वदि १३ भौम-दिने.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

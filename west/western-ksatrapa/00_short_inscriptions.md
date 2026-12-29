@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 १. वर्स्ह
 
-२३३ श्रावņअ बहुले ६ २. कुमारदेवपुत्रस्य
+२३३ श्रावण बहुले ६ २. कुमारदेवपुत्रस्य
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -28,7 +28,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-—राज्ञो महाक्ष . . . . [छै]त्रशुक्लपक्स्हस्य दिवसे पञ्छमे ५.
+—राज्ञो महाक्ष . . . . [चै]त्रशुक्लपक्षस्य दिवसे पञ्चमे ५.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

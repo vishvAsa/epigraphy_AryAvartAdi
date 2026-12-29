@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(अबोवे) रजतिरजस त्रतरस (बेलोw) गुदुफरस. रेव्. ब्लन्क्.
+(above) रजतिरजस त्रतरस (below) गुदुफरस. रेव्. ब्लन्क्.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

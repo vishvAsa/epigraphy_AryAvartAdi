@@ -8,11 +8,11 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-ॐ श्री-आछार्य-कुलछन्द्रस्य तस्य
+ॐ श्री-आचार्य-कुलचन्द्रस्य तस्य
 
-शिस्ह्य-खल्ल-सुभछौद्रस्य
+शिष्य-खल्ल-सुभचौद्रस्य
 
-छ्हात्र विजो
+छात्र विजो
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 करहकट-निगमस
 
-द्âन.
+दान.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -83,7 +83,7 @@ The enclosure (called) Daṇḍanishkrama (?).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-दिघतपसि सिसे अनुस्âसति.
+दिघतपसि सिसे अनुसासति.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -131,7 +131,7 @@ The jâtaka (entitled) “the antelope of the saint.”
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-उ ..... जनको र्âज सिवल देवि.
+उ ..... जनको राज सिवल देवि.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -160,7 +160,7 @@ The arrow-maker. King Janaka. Queen Sivala (Sīvalī).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-मघ्âदेविय जतके.
+मघादेविय जतके.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -189,7 +189,7 @@ The jâtaka (which treats) of Makhâdêva.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-सेछ्ह-जतक.
+सेछ-जतक.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -246,7 +246,7 @@ The cat jâtaka, (also called) the cock jâtaka.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-अबोदे छ्âतियं.
+अबोदे छातियं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -979,7 +979,7 @@ The pillar (is) the gift of (I)sirakhita (Ṛishirakshita).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-सपगुतये भिछ्हुनिय्[ए] दानं
+सपगुतये भिछुनिय्[ए] दानं
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1225,7 +1225,7 @@ The Jātaka of the deer.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छितुप्âद-सिल.
+छितुपाद-सिल.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1263,7 +1263,7 @@ The gift of Kuñjarâ from Chudaṭhîla.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-अबोदे छ्âतियं.
+अबोदे छातियं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1281,6 +1281,11 @@ abode châtiyaṁ.
 - **Pramāṇa:** [`inp.epigraphy.central.bharhut.bharhut-coping-stone-inscription-chitu-pada-sila-21`](https://indike.org/pramana/inp.epigraphy.central.bharhut.bharhut-coping-stone-inscription-chitu-pada-sila-21) · **Language:** `pra`
 
 <details open><summary>मूलम् (देवनागरी)</summary>
+
+ओन् प्. ९४, wहेरे इत् इस् गिवेन् अस् छितु-पाद-सिल, अन्द्
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
 
 on p. 94, where it is given as chitu-pâda-sila, and
 </details>
@@ -1363,9 +1368,9 @@ The gift of Sakaṭadêvâ, a Kôḍyânî, from Pâṭaliputra.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[ब]हुहथिक âसन
+[ब]हुहथिक आसन
 
-[भग]वतो मह्âदेवस.
+[भग]वतो महादेवस.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1386,7 +1391,7 @@ The seat of the blessed Mahâdêva (under the banyan tree) Bahuhastika.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-सिरिम्â देवत.
+सिरिमा देवत.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1405,7 +1410,7 @@ The goddess Śrîmatî.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-वेदिस्â फगुदेवस द्âनम्.
+वेदिसा फगुदेवस दानम्.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1466,7 +1471,7 @@ The enclosure (called) Trikôṭika.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-इदस्âल-गुह.
+इदसाल-गुह.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1485,7 +1490,7 @@ The Indraśâla cave.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-अजक्âलको यखो.
+अजकालको यखो.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1504,7 +1509,7 @@ The Yaksha Âdyakâlaka.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-ब्रम्हदेवो म्âनवको.
+ब्रम्हदेवो मानवको.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1533,7 +1538,7 @@ The youth Brahmadêva.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-हंस-ज्âतक.
+हंस-जातक.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1552,7 +1557,7 @@ The swan jâtaka.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-इसिस्[इंगिय ज्â]त[क].
+इसिस्[इंगिय जा]त[क].
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1590,7 +1595,7 @@ The Yaksha Suchilôma.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-एरपतो [न्â]गरज्â.
+एरपतो [ना]गरजा.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1609,7 +1614,7 @@ Airâvata, the king of serpents.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-जेतवन अन्âधपेडिको देति कोटि-संथतेन केत्â.
+जेतवन अनाधपेडिको देति कोटि-संथतेन केता.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1630,7 +1635,7 @@ Anâthapiṇḍika gives Jêtavana, (which) he has bought by a layer of crores (
 
 अलं-
 
-बुस्â अछ्हर्â.
+बुसा अछरा.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1651,7 +1656,7 @@ The \textit{Apsaras} \textbf{Alambushâ}.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-मिसकोसि अछ्हर्â.
+मिसकोसि अछरा.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1680,9 +1685,9 @@ The \textit{Apsaras} \textbf{Miśrakêśi}.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-पदुम्âवति
+पदुमावति
 
-अछ्हर्â.
+अछरा.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1703,7 +1708,7 @@ The \textit{Apsaras} \textbf{Padmâvatî}.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-सभद्[â] अछ्हर्[â].
+सभद्[आ] अछर्[आ].
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1846,7 +1851,7 @@ Ka[ṁ]ḍariki.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-र्âज्â पसेनजि
+राजा पसेनजि
 
 कोसलो.
 </details>
@@ -1900,7 +1905,7 @@ The jâtaka (entitled) "yaṁ brâhmaṇô avâdêsi."
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-न्âग-ज्âतक.
+नाग-जातक.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -1931,7 +1936,7 @@ The elephant jâtaka.
 
 विजपि
 
-विज्âधरो.
+विजाधरो.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2004,7 +2009,7 @@ The Yaksha Virûḍhaka.
 
 उतरम् दिस [तिनि स]-
 
-वतनि सिस्â[नि].
+वतनि सिसा[नि].
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2025,9 +2030,9 @@ In the northern direction, [three covered] heads (?).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्âडिक-संमदं
+साडिक-संमदं
 
-तुरं देव्âनं.
+तुरं देवानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2075,7 +2080,7 @@ rāmako.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-भदत-महिलस थभो द्âनं.
+भदत-महिलस थभो दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2094,7 +2099,7 @@ A pillar, the gift of the reverend Mahila.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-अय-गोरखितस थभो द्âनं.
+अय-गोरखितस थभो दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2115,7 +2120,7 @@ A pillar, the gift of the reverend Gôrakshita.
 
 (ब्) अलं-
 
-बुस्â अछ्हर्â,
+बुसा अछरा,
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2219,7 +2224,7 @@ diśaṁ shaṭ kâmâvacharasya hâsyâni_, i. e., “to the southern (or lower
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(ब्) एरपतो [*न्â*]गरज्â.
+(ब्) एरपतो [*ना*]गरजा.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2257,7 +2262,7 @@ Kaḍariki (Kaṇḍariki).
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(अ) मिसकेसि अछ्हर्â,
+(अ) मिसकेसि अछरा,
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2288,9 +2293,9 @@ is Miśrakeśî apsarâ, i. e., “the Apsaras Miśra-
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(च्) पदुम्âवति
+(च्) पदुमावति
 
-अछ्हर्â,
+अछरा,
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2311,7 +2316,7 @@ Padmâvatî apsarâ, i. e., “the Apsaras Padmâ-
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(ब्) र्âज्â पसेनजि
+(ब्) राजा पसेनजि
 
 कोसलो ;
 </details>
@@ -2334,7 +2339,7 @@ Râjâ Prasenajit Kausalaḥ, i. e., “King Prase-
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(द्) सुभद्â अछ्हर्â,
+(द्) सुभदा अछरा,
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2382,9 +2387,9 @@ Subhadrâ apsarâ, i. e., “the Apsaras Subha-
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-. . . . तो भिखुनिय्â थभो
+. . . . तो भिखुनिया थभो
 
-द्âनं.
+दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2405,7 +2410,7 @@ A pillar, the gift of the nun . . . . .
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-धमरखितस द्âनं.
+धमरखितस दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2424,7 +2429,7 @@ The gift of Dharmarakshita.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-भोजकटक्âय दिगनगय्[ए] भिछ्हुनिय द्âनं.
+भोजकटकाय दिगनगय्[ए] भिछुनिय दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2443,7 +2448,7 @@ The gift of the nun Diṅnâgâ from Bhôjakaṭa.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-न्âगये भिछ्हुनिये द्âनं.
+नागये भिछुनिये दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2472,7 +2477,7 @@ The gift of the nun Nâgâ.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-अय-इसिदिनस भ्âणकस द्âनं.
+अय-इसिदिनस भाणकस दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2514,7 +2519,7 @@ The gift of the trooper Sulabdha (from) Bimbikânandikaṭa.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छद्â यखि.
+छदा यखि.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2543,7 +2548,7 @@ The Yakshî Chandrâ.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-धमगुतस द्âनं थभो.
+धमगुतस दानं थभो.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2562,9 +2567,9 @@ A pillar, the gift of Dharmagupta.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-पुसस थंभो द्âनं
+पुसस थंभो दानं
 
-मिग-ज्âतकं.
+मिग-जातकं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2666,7 +2671,7 @@ The Yaksha Kuvêra.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-अज्âतसतु भगवतो वंदते.
+अजातसतु भगवतो वंदते.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2685,9 +2690,9 @@ Ajâtaśatru worships the Blessed one.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-वेजयंतो प्â-
+वेजयंतो पा-
 
-स्âदे.
+सादे.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2739,7 +2744,7 @@ The gift of Atimukta.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-अविसनस द्âनं.
+अविसनस दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2758,7 +2763,7 @@ The gift of Avishaṇṇa.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[अ]विसनस द्âनं.
+[अ]विसनस दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2796,7 +2801,7 @@ The gift of Bharaṇidêva, the son of Śrî.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-वेदिस्âतो भुतरखितस द्âनं.
+वेदिसातो भुतरखितस दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2815,7 +2820,7 @@ The gift of Bhû́tarakshita from Vaidiśa.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-बुधरखितस पछनेक्âयिकस द्âनं.
+बुधरखितस पछनेकायिकस दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2834,7 +2839,7 @@ The gift of Buddharakshita, who is versed in the five Nikâyas.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छुलनस द्âनं.
+छुलनस दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2853,7 +2858,7 @@ The gift of Chullana.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-देवरखितस द्âनं.
+देवरखितस दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2872,7 +2877,7 @@ The gift of Dêvarakshita.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-घोस्âये द्âनं.
+घोसाये दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2891,7 +2896,7 @@ The gift of Ghôshâ.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-न्[अं]द्[इ]नगरिकय इददेव्âय द्âनं.
+न्[अं]द्[इ]नगरिकय इददेवाय दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2939,7 +2944,7 @@ The gift of Indradêvâ from Purikâ.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-जेठभद्रस द्âनं.
+जेठभद्रस दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2958,7 +2963,7 @@ The gift of Jyêshṭhabhadra.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-मितदेव्âये द्âनं.
+मितदेवाये दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2977,7 +2982,7 @@ The gift of Mitradêvâ.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[मु]डस द्âनं.
+[मु]डस दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -2996,7 +3001,7 @@ The gift of Muṇḍa.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-समिदत्âय द्âनं.
+समिदताय दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -3034,7 +3039,7 @@ The gift of a Yakshî by Krôḍâ.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-संघमितस बोधिछकस द्âनं.
+संघमितस बोधिछकस दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -3053,7 +3058,7 @@ The gift of a bôdhichakra by Saṁghamitra.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-. . . . . कय भिछ्हुनिय द्âनं.
+. . . . . कय भिछुनिय दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -3091,7 +3096,7 @@ The gift of the mother of Śrêshṭhaka, from Purikâ.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-भुतये भिछ्हुनिये द्âनं.
+भुतये भिछुनिये दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -3110,7 +3115,7 @@ The gift of the nun Bhûtâ.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-बुधरखित्âये द्âनं भिछ्हुनिये.
+बुधरखिताये दानं भिछुनिये.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -3129,7 +3134,7 @@ The gift of the nun Buddharakshitâ.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-फगुदेव्âये भिछ्हुनिये द्âनं.
+फगुदेवाये भिछुनिये दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -3148,7 +3153,7 @@ The gift of the nun Phalgudêvâ.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-अय-अपिकिनकस द्âनं.
+अय-अपिकिनकस दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -3215,7 +3220,7 @@ The gift of the reverend Śyâmaka from Sthavirakûṭa.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-बुधरखितस रुपक्âरकस द्âनं.
+बुधरखितस रुपकारकस दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -3244,7 +3249,7 @@ The gift of the sculptor Buddharakshita.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-सिरिमस द्âनं.
+सिरिमस दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -3282,7 +3287,7 @@ The gift of Śyâmâ from Purikâ.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-इसिदतस द्âनं.
+इसिदतस दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -3301,7 +3306,7 @@ The gift of Ṛishidatta.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-इसिरखितस द्âनं.
+इसिरखितस दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -3320,7 +3325,7 @@ The gift of Ṛishirakshita.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-सिरिसपद इसिरखित्âय द्âनं.
+सिरिसपद इसिरखिताय दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -3387,9 +3392,9 @@ The Yakshiṇî Sudarśanâ.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-भदत-बुधरखितस स[तु]पद्â[न]-
+भदत-बुधरखितस स[तु]पदा[न]-
 
-स द्âनम् थभो.
+स दानम् थभो.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -3410,7 +3415,7 @@ A pillar, the gift of the reverend Buddharakshita, who is versed in the sciences
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-मितस सुछि द्âनं.
+मितस सुछि दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -3429,7 +3434,7 @@ A rail, the gift of Mitra.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-सघिलस द्âन सुछि.
+सघिलस दान सुछि.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -3448,7 +3453,7 @@ A rail, the gift of Saṁghila.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-यखिलस सुछि द्âन.
+यखिलस सुछि दान.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -3467,7 +3472,7 @@ A rail, the gift of Yakshila.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-अय-पुन्âवसुनो सुछि द्âनं.
+अय-पुनावसुनो सुछि दानं.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -3486,7 +3491,7 @@ A rail, the gift of the reverend Punarvasu.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-इस्âनस द्âन.
+इसानस दान.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -3515,7 +3520,7 @@ The gift of Îsâna.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-इस्âनस द्âन.
+इसानस दान.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

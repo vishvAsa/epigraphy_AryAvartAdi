@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(अ) पुरथिम [दि]स सुध्â-
+(अ) पुरथिम [दि]स सुधा-
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

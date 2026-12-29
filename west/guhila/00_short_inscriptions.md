@@ -38,7 +38,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(ल्. २).— श्र्îमद्-विक्रमतः १४९६ संख्य-वर्स्ह्ê.
+(ल्. २).— श्रीमद्-विक्रमतः १४९६ संख्य-वर्स्हे.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

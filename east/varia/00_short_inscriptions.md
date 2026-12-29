@@ -33,7 +33,7 @@ Sabhūtino (3) lēṇaṁ
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छूलकमस (१) कोथाजेया (२) छ
+चूलकमस (१) कोथाजेया (२) च
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -65,7 +65,7 @@ Sabhūtino (3) lēnam
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छूलक्रमस पसातो कोठाजेय्[आ] छ
+चूलक्रमस पसातो कोठाजेय्[आ] च
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -107,7 +107,7 @@ The temple of Kamma and Halakshiṇa.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-कुमारो वदुखस लेņअम्
+कुमारो वदुखस लेणम्
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -139,7 +139,7 @@ naya (2) cha (3) pasādo (4)
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छुलक्रमस पसातो कोथाजेय्[अ] छ
+चुलक्रमस पसातो कोथाजेय्[अ] च
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -298,7 +298,7 @@ Mahāmadāsa (1) bāriyāya (2) Nākiyasa (3) lēṇaṁ
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छूलकमस (१) कोठाजेया (२) छ
+चूलकमस (१) कोठाजेया (२) च
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -359,7 +359,7 @@ Pādamulikasa Kusumasa (1) lēna[m] phi (?) (2)
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(१) . . . . . . . . . . . . दोहद (२) समनणं लेņअं
+(१) . . . . . . . . . . . . दोहद (२) समनणं लेणं
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

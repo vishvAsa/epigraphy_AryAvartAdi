@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-लटुव्â-ज्âतक.
+लटुवा-जातक.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

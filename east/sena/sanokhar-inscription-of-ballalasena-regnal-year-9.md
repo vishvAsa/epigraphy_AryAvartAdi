@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 सिद्धम् प्रमेसर-इत्य्-आदि-श्री-वललसेण-समत ९ ॥ ताम्वर-खोलि दत ॥ भट्टारक-
 
-श्री-दमछादितदेवपदाना ॥ मठ-पति छिहोकस्य ॥.
+श्री-दमचादितदेवपदाना ॥ मठ-पति चिहोकस्य ॥.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

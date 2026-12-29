@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-घछ्हेर अधरा[ल].
+घछेर अधरा[ल].
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

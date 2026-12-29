@@ -8,6 +8,15 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+ये धर्मा हेतुप्रभवा हेतु[ं] तेषां तथा[ग]तो ह्य्=अवदत् [।*] तेषा[ं] च यो निरो[ध*] एव[ं] वादी महाश्रव(म)[ण]ः ॥ [दे]यध[र्]मोयं प्रवर-महाजानुजायि[नः]
+
+परम्-ओपासक-कायस्थ-श्रि-सुभक्त[स्य]ल्सुत-श्रि-सत्क(क्त)-दव्वा(दौवा)रिका(क) देनुवाया [य*]द्=अत्त(त्त्र) पुण्यं [त]द्=भवत्व्=आ[च्]आर्य्-ओपा[ध्या]य-मातापित्रि(त्रि)-पूर्व्व[ङ्ग]मं [क्रि]-
+
+त्वा सकल-सत्व-रा[शेर्]=अनु[त्त]र-ज्ञा[न्-आ*]वाप्त[ये=स्तु]
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Yē dharmā hētuprabhavā hētu[ṁ] tēshāṁ Tathā[ga]tō hy=avadat [।*] tēshā[ṁ] cha yō nirō[dha*] ēva[ṁ] vādī Mahāśrava(ma)[ṇa]ḥ || [Dē]yadha[r]mōyaṁ pravara-mahājānujāyi[naḥ]
 
 param-ōpāsaka-kāyastha-śri-Subhakta[sya]lsuta-śri-Satka(kta)-davvā(dauvā)rikā(ka) Dēnuvāyā [Ya*]d=atta(ttra) puṇyaṁ [ta]d=bhavatv=ā[ch]āry-ōpā[dhyā]ya-mātāpitri(tri)-pūrvva[ṅga]maṁ [kri]-
