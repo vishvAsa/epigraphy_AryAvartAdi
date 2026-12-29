@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[मेत्रेस् : वेर्से १ वंशस्थविल ; वेर्सेस् २, ३ अनुष्टुभ् ; वेर्से ४ पुष्पिताग्रा.]
+[Metres : verse 1 Vaṁśasthavila ; verses 2, 3 Anushṭubh ; verse 4 Pushpitāgrā.]
 
 सिद्धम् स्वस्ति ॥ जटाधरः खण्ड-शशाङ्क-शेखरः कपाल-माला(लः) सित-भस्म-धूसरः ।
 

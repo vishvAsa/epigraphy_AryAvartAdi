@@ -1204,7 +1204,7 @@ Sha(Kha)racha 4005.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-अपछरे ॥
+अपछरे ||
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

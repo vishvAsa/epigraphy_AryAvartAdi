@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[मेत्रेस् : वेर्से १ रथोद्धता ; वेर्से २ अनुष्टुभ् ; वेर्से ३ उपजाति.]
+[Metres : Verse 1 Rathōddhatā ; verse 2 Anushṭubh ; verse 3 Upajāti.]
 
 [ॐ] ॥ स्वस्ति ॥ संवत् [१३१२] वर्स्हे भाद्रपद-मासे शुक्ल-प[क्षे] [१२] द्वादश्यां तिथौ सोमे श्रवण-नक्षत्रे
 

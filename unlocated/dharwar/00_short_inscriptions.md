@@ -304,7 +304,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-⟨१⟩ हुलिगेऱेय ⟨२-४⟩ wओर्न् ओउत्
+⟨१⟩ हुलिगॆऱॆय ⟨२-४⟩ wऒर्न् ऒउत्
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

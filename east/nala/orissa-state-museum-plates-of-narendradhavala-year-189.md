@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[मेत्रेस्: वेर्सेस् १-५ अनुस्ह्टुभ्; वेर्से ६ पुस्ह्पिताग्रा] फ़िर्स्त् प्लते
+[Metres: Verses 1-5 Anushṭubh; verse 6 Pushpitāgrā] फ़िर्स्त् प्लते
 
 सिद्धं स्वस्ति ॥ श्री-भीमपुराद्गवतश्=छराछर-गुरु(रोः) शशा-
 

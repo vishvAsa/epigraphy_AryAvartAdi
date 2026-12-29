@@ -52,7 +52,7 @@ Pālasa rājña ba.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-गोआलाअय धीता मित्राये (ओफ़् मित्रा, दौघ्तेर् ओफ़् गोआला).
+गोआलाअय धीता मित्राये (ऒफ़् मित्रा, दौघ्तॆर् ऒफ़् गोआला).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

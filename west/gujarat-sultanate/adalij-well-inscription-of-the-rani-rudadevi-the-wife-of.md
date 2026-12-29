@@ -56,7 +56,7 @@ unicode_script = "devanagari"
 
 According to an account prepared for Sir A. Cunningham, the inscription contains the
 
-नमेस् ओफ़् सिन्धुराज, दामि [इ.], सन्देवर (?), दामि [इइ.], महीपाल, देवीदास, सूर्यदास,
+नमेस् ओफ़् सिन्धुराज, दामि [I.], सन्देवर (?), दामि [II.], महीपाल, देवीदास, सूर्यदास,
 
 अन्द् ओफ़् हिस् सोन् शक्तिसिंह अन्द् ग्रन्द्सोन् मदन.
 

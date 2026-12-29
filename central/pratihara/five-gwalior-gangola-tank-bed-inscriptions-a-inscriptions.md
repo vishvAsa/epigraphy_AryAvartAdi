@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[मेत्रे : वेर्से १ शार्दूलविक्रीडित ; वेर्से २ इन्द्रवज्रा ; वेर्सेस् ३-४ अनुष्टुभ्.]
+[Metre : Verse 1 Śārdūlavikrīḍita ; verse 2 Indravajrā ; verses 3-4 Anushṭubh.]
 
 सिद्धम् ॥ श्रीमद्-विग्रहराज-वीर-नृपतेः कान्तस्य सु-श्रेयसे
 

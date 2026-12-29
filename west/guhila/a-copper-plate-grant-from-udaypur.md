@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 श्री राम्जि.
 
-(लन्चे ओफ़् सलुम्ब्र).
+(Lance of Salumbra).
 
 सह—(थे राणाऽस् मोनोग्रम्).
 

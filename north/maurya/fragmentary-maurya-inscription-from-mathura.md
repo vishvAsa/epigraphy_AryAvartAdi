@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[मेत्रेस् : वेर्सेस् १, ५ अनुष्टुभ् ; वेर्सेस् २-४ शार्दूलविक्रीडित.]
+[Metres : verses 1, 5 Anushṭubh ; verses 2-4 Śārdūlavikrīḍita.]
 
 . . . . ॥ सिद्धम् न[मः ।] काल्-आञ्जन-रजः-पुञ्ज-द्युत[ये] . .
 

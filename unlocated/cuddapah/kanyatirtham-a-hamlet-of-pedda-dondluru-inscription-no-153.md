@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[इ फ़चे.] ⟨१⟩ • • • • • ⟨२⟩ • • • • • ⟨३⟩ न्द्रः यस्या ⟨४⟩ दन(न्य) मि [इइ फ़चे.] ⟨१⟩ • • • • • ⟨२⟩ करुणा • षु ⟨३⟩ • • • • •
+[I face.] ⟨१⟩ • • • • • ⟨२⟩ • • • • • ⟨३⟩ न्द्रः यस्या ⟨४⟩ दन(न्य) मि [II face.] ⟨१⟩ • • • • • ⟨२⟩ करुणा • षु ⟨३⟩ • • • • •
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

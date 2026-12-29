@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-ओब्वेर्से [मेत्रेस् : वेर्सेस् १-२ स्रग्धरा ; वेर्सेस् ३-६ अनुष्टुभ्.]
+ओब्वेर्से [Metres : verses 1-2 Sragdharā ; verses 3-6 Anushṭubh.]
 
 सिद्धम् स्वस्ति [।] आवधोधत-द्विप-गण्ड-स्थल-गलद्-अविरल-मद-
 

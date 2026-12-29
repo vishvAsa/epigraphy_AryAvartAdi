@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[मेत्रेस्: वेर्से १ *रथोद्धता* ; वेर्से २ *शार्दूलविक्रीडित* ; वेर्से ३ *अनुष्टुभ्*.]
+[Metres: Verse 1 *Rathōddhatā* ; Verse 2 *Śārdūlavikrīḍita* ; Verse 3 *Anushṭubh*.]
 
 सिद्धम् ॥ ॐ नमः शिवाय ॥ मालवे-
 

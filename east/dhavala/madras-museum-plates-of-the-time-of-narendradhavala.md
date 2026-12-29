@@ -72,7 +72,7 @@ unicode_script = "devanagari"
 
 वणिक(क्)-पाण्डि । सुत-पद्मनाभ । शासन ऊदगिरितम्=इति
 
-[अ नुम्बेर् ओफ़् दण्डस् तोगेथेर् wइथ् अ लोतुस् इन्दिचतिन्ग् थे एन्द्]
+[A number of daṇḍas together with a lotus indicating the end]
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

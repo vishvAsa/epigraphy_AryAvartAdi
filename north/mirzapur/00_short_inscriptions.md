@@ -912,7 +912,7 @@ Line 1 Rāvaka Line 2 Rāḷala.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-छेदीभगत केश्री. असि, वोल्. xxइ, प्. १२९, नो. २३.
+छेदीभगत केश्री. असि, वॊल्. xxइ, प्. १२९, नॊ. २३.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

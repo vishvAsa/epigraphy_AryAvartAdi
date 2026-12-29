@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[ मेत्रेस् : वेर्सेस् १, ३ अन्द् ४ आर्या ; वेर्से २ वसन्ततिलका ; वेर्सेस् ५-९ अनुस्ह्टुभ्. ]
+[ Metres : Verses 1, 3 and 4 Āryā ; verse 2 Vasantatilakā ; verses 5-9 Anushṭubh. ]
 
 ॐ नमः सि(शि)वाय । गङ्गा यत्र पताका हैमवती साल[भं]जिका यत्र ।
 

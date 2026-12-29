@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[मेत्रेस् : वेर्सेस् १-२ वंशस्थ ; वेर्से ३ अनुस्ह्टुभ्.]
+[Metres : verses 1-2 Vaṁśastha ; verse 3 Anushṭubh.]
 
 ∪ — ∪ — — ∪ ∪ — ∪ — ∪ — न याति धीर्=य्यत्त्र मनो न भार[त्]ई । परं वपु — ∪ ∪ — ∪ — ∪ — ∪ — ∪ —
 

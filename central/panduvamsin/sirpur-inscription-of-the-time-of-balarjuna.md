@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[मेत्रेस् : वेर्सेस् १, ६ स्रग्धरा ; वेर्से २ आर्या ; वेर्से ३ शार्दूलविक्रीडित ; वेर्सेस् ४, ७ अनुष्टुभ् ; वेर्से ५ वसन्ततिलका.]
+[Metres : verses 1, 6 Sragdharā ; verse 2 Āryā ; verse 3 Śārdūlavikrīḍita ; verses 4, 7 Anushṭubh ; verse 5 Vasantatilakā.]
 
 [ॐ] । मुक्त-श्री-क[ल्प]-जातः सते(त)तम्=अपि करैः स्पृश्यमानः सुधांशो(धांशो)र्= नो वा म्लानः कदा-
 
